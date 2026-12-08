@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-09T02:52:23",
+    "observed": "2026-12-09T02:54:31",
     "utc_offset": "+08:00",
-    "gpu": "19, 1174, 32607, 45",
+    "gpu": "19, 1174, 32607, 43",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -9491,7 +9491,7 @@
     },
     "ft25-asd-progress": {
       "atlas": "CC200",
-      "inner_fold": 1,
+      "inner_fold": 2,
       "method": "encoder-tenth",
       "outer_fold": 1,
       "rate": 0.0001,
