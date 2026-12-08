@@ -1,6 +1,6 @@
 {
   "status": {
-    "observed": "2026-12-09T03:21:54",
+    "observed": "2026-12-09T03:24:00",
     "utc_offset": "+08:00",
     "gpu": "15, 1278, 32607, 46",
     "Y1": {
@@ -9491,10 +9491,10 @@
     },
     "ft25-asd-progress": {
       "atlas": "CC200",
-      "inner_fold": 2,
+      "inner_fold": 1,
       "method": "last-gps",
       "outer_fold": 1,
-      "rate": 0.0002,
+      "rate": 0.0001,
       "state": "fitting"
     },
     "ft25-asd-first-lr": {
