@@ -9,6 +9,12 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 
 - Y1-noYaleABCD25-result
 - Y1-verified
+- bottleneck-aal116-adhd
+- bottleneck-aal116-asd
+- bottleneck-aal116-ucla
+- bottleneck-native-adhd
+- bottleneck-native-asd
+- bottleneck-native-ucla
 - bottleneck-smoke
 - brain-gfm-dev-adhd-frozen
 - brain-gfm-dev-adhd-prompt
@@ -36,6 +42,7 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 - fixed-overlap-s14-adhd
 - fixed-overlap-s14-asd
 - fixed-overlap-s14-ucla
+- ft25-ucla-paired
 - interaction
 - residual-adhd-euclidean
 - residual-adhd-tangent
@@ -48,6 +55,7 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 - residual-ucla-tangent
 - ft25-ucla-first-lr
 - ft25-ucla-warmup-cpu-smoke
+- ft25-adhd-first-lr
 - ft25-adhd-warmup-cpu-smoke
 - ft25-asd-warmup-cpu-smoke
 - rand-ft25-ucla-warmup-cpu-smoke
