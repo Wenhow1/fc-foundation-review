@@ -9,6 +9,7 @@
 - [现场 PPT 第 7 版，51 页](1208-meeting-v7.pptx)
 - [下游五折和外部测试结果索引](docs/meetings/2026-12-08/results/README.md)
 - [会后追问与补实验](docs/meetings/2026-12-08/results/追问排查.md)与[汇总 CSV](docs/meetings/2026-12-08/results/追问排查.csv)
+- [任务单 14 重建 FC](docs/meetings/2026-12-08/results/重建FC.md)、[TG1 切空间目标](docs/meetings/2026-12-08/results/TG1.md)、[外部泛化总览](docs/meetings/2026-12-08/results/外部泛化总览.md)
 - [任务单 25 回执](docs/meetings/2026-12-08/task25/README.md)与[最新聚合数值](docs/meetings/2026-12-08/results/任务单25汇总.json)
 - [BrainGFM 与其他发表模型的同队列对照](docs/meetings/2026-12-08/results/对照可行性.md)
 - [多图谱方法文献核对](docs/meetings/2026-12-04/literature/01-multi-atlas-fusion.md)与[未见图谱比较](docs/meetings/2026-12-04/literature/02-unseen-atlas-input.md)
