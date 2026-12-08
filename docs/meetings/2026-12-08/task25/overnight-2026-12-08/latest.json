@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-09T07:34:53",
+    "observed": "2026-12-09T07:36:58",
     "utc_offset": "+08:00",
-    "gpu": "16, 1282, 32607, 45",
+    "gpu": "12, 1282, 32607, 43",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -9490,17 +9490,17 @@
       "outside_people": 0
     },
     "ft25-asd-progress": {
-      "atlas": "CC200",
-      "inner_fold": 3,
-      "method": "last-gps",
-      "outer_fold": 5,
-      "rate": 5e-05,
+      "atlas": "AAL116",
+      "inner_fold": 2,
+      "method": "encoder-tenth",
+      "outer_fold": 1,
+      "rate": 0.001,
       "state": "fitting"
     },
     "ft25-asd-first-lr": {
       "actual": [
-        1.0526315789473684e-05,
-        1.0526315789473685e-06
+        9.900990099009901e-06,
+        9.900990099009902e-07
       ],
       "head_peak": 0.001,
       "peak": [
@@ -9508,7 +9508,7 @@
         0.0001
       ],
       "step": 1,
-      "steps_per_epoch": 95,
+      "steps_per_epoch": 101,
       "warmup_epochs": 1
     },
     "ft25-asd-warmup-cpu-smoke": {
