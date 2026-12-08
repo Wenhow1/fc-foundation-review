@@ -12,6 +12,6 @@ for name, tensor in state.items():
     print(name, tuple(tensor.shape), tensor.dtype)
 ```
 
-结合[模型构造](scripts/task9/train14.py)、[检查点绑定](scripts/task9/frozen_checkpoint.py)和[评价入口](source-guide.md)阅读。导出逐项核对原存档中的同名模型张量。模型文件只含白名单内的张量，没有优化器、每轮历史、随机数状态、样本或批次清单、逐人特征、对比队列内容。更多种子和对照按传输完成逐件核验上传，下载可用性以 Release 文件列表为准。
+结合[模型构造](scripts/task9/train14.py)、[检查点绑定](scripts/task9/frozen_checkpoint.py)和[评价入口](source-guide.md)阅读。导出逐项核对原存档中的同名模型张量。模型文件只含白名单内的张量，没有优化器、每轮历史、随机数状态、样本或批次清单、逐人特征、对比队列内容。本批 19 份已全部上传，[逐件下载与 SHA-256 核验回执](model-weights-downloads.md)列出所有入口。
 
-[本批导出目录](model-weights-catalog.json)提供 19 份来源校验通过的 E20 张量文件的模型名称、种子、累计步数、张量数、轮廓维度和 SHA-256。目录也记录本次查询未拿到 E20 的 Y1。目录记录的是导出核验，已公开的资产以 Release 列表为准。
+[本批导出目录](model-weights-catalog.json)提供 19 份来源校验通过的 E20 张量文件的模型名称、种子、累计步数、张量数、轮廓维度和 SHA-256。目录也记录本次查询未拿到 E20 的 Y1。每个 Release 文件已按[下载清单](model-weights-downloads.md)核验。
