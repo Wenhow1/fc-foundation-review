@@ -1,12 +1,12 @@
 {
   "status": {
-    "observed": "2026-12-08T21:57:18",
+    "observed": "2026-12-08T21:57:35",
     "utc_offset": "+08:00",
-    "gpu": "100, 4163, 32607, 65",
+    "gpu": "35, 4163, 32607, 58",
     "Y1": {
       "epoch": 19,
-      "updates": 4400,
-      "time": 1796738219.3383577
+      "updates": 4425,
+      "time": 1796738253.4229763
     },
     "BrainGFM_prompt": {
       "asd": {
@@ -15,7 +15,7 @@
         "external_complete": false,
         "outer_fold": 2,
         "inner_fold": 3,
-        "epochs": 34
+        "epochs": 35
       },
       "adhd": {
         "development_folds_complete": 0,
@@ -45,10 +45,104 @@
   },
   "receipts": {
     "fixed-overlap-progress": {
-      "n": 718,
+      "n": 277,
       "seed": 11,
-      "state": "fitting",
-      "task": "asd"
+      "state": "encoding",
+      "task": "adhd"
+    },
+    "fixed-overlap-s11-asd": {
+      "checkpoint": "555ebacc9d367d02ce9fdcfd24fe501d29841b31cfe9571c2fe95ab6e96c94f3",
+      "metrics_order": [
+        "AUC",
+        "ACC",
+        "BA",
+        "SEN",
+        "SPE"
+      ],
+      "panels": {
+        "all": {
+          "ci95": [
+            [
+              -0.018680865051638598,
+              3.0673556909480604e-05
+            ],
+            [
+              -0.015049598488427018,
+              0.004156825696740671
+            ],
+            [
+              -0.014875577982389128,
+              0.004282944996180285
+            ],
+            [
+              -0.016974789915966387,
+              0.011764705882352941
+            ],
+            [
+              -0.02108680792891319,
+              0.005228981544771019
+            ]
+          ],
+          "delta": [
+            -0.00856413353412877,
+            -0.005441662730278463,
+            -0.005266977604438949,
+            -0.002605042016806669,
+            -0.00792891319207123
+          ],
+          "fixed": [
+            0.7573820118794788,
+            0.6979702256269482,
+            0.6971442332112214,
+            0.6773181043994496,
+            0.7169703620229935
+          ],
+          "fold_counts": [
+            145,
+            146,
+            142,
+            141,
+            144
+          ],
+          "main": [
+            0.7659461454136076,
+            0.7034118883572267,
+            0.7024112108156604,
+            0.6799231464162563,
+            0.7248992752150647
+          ],
+          "n": 718,
+          "selected": [
+            {
+              "C": 10.0,
+              "alpha": 0.25
+            },
+            {
+              "C": 10.0,
+              "alpha": 0.5
+            },
+            {
+              "C": 10000.0,
+              "alpha": 0.0
+            },
+            {
+              "C": 1.0,
+              "alpha": 0.0
+            },
+            {
+              "C": 100.0,
+              "alpha": 0.0
+            }
+          ]
+        }
+      },
+      "seed": 11,
+      "task": "asd",
+      "views": {
+        "AAL116": 718,
+        "CC200": 718
+      },
+      "weights": "equal available support for ADHD auxiliary atlas residuals"
     },
     "overnight-gpu": {
       "updated": "2026-12-08T21:51:22.678516",
@@ -524,6 +618,12 @@
       "current": 277,
       "fold": 5,
       "stage": "adhd-euclidean",
+      "total": 277
+    },
+    "residual-progress-adhd-tangent": {
+      "current": 56,
+      "fold": 1,
+      "stage": "adhd-tangent",
       "total": 277
     },
     "residual-progress-asd-euclidean": {
