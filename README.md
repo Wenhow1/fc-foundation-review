@@ -4,6 +4,7 @@
 
 组会日期为 2026 年 12 月 8 日。结果和会议记录从原项目 main 的 07b052bd 导出。现场 PPT 是原第 7 版，会后数值以汇总页为准。
 
+- [11 月 10 日至 12 月 8 日研究历程与老师指导](research-history.md)
 - [项目背景、方法、口径和已验收结果](project-overview.md)
 - [12 月 8 日组会纪要](docs/meetings/2026-12-08/recording/README.md)与[会后研究方向](docs/meetings/2026-12-08/recording/next-week.md)
 - [现场 PPT 第 7 版，51 页](1208-meeting-v7.pptx)
