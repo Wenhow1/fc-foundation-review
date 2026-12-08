@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-08T22:14:26",
+    "observed": "2026-12-08T22:15:41",
     "utc_offset": "+08:00",
-    "gpu": "15, 1516, 32607, 52",
+    "gpu": "95, 2633, 32607, 56",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -16,7 +16,7 @@
         "external_complete": false,
         "outer_fold": 4,
         "inner_fold": 1,
-        "epochs": 21
+        "epochs": 57
       },
       "adhd": {
         "development_folds_complete": 0,
@@ -408,8 +408,13 @@
       "weights": "equal available support for ADHD auxiliary atlas residuals"
     },
     "overnight-gpu": {
-      "updated": "2026-12-08T22:03:32.309480",
+      "updated": "2026-12-08T22:15:18.761920",
       "deadline": "2026-12-09T09:00:00",
+      "ft25_protocol": {
+        "lr_warmup_epochs": 1,
+        "linear_probe_epochs": 0,
+        "supersedes": "FT25-ucla run begun at 22:03 without LR warmup"
+      },
       "tickets": {
         "FT25-ucla": {
           "phase": "train",
@@ -1379,10 +1384,40 @@
     "ft25-ucla-progress": {
       "atlas": "Power264",
       "inner_fold": 1,
-      "method": "last-gps",
+      "method": "encoder-tenth",
       "outer_fold": 1,
       "rate": 0.001,
       "state": "fitting"
+    },
+    "ft25-ucla-first-lr": {
+      "actual": [
+        4.347826086956522e-05,
+        4.347826086956522e-06
+      ],
+      "head_peak": 0.001,
+      "peak": [
+        0.001,
+        0.0001
+      ],
+      "step": 1,
+      "steps_per_epoch": 23,
+      "warmup_epochs": 1
+    },
+    "ft25-ucla-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
+    },
+    "ft25-adhd-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
     }
   }
 }

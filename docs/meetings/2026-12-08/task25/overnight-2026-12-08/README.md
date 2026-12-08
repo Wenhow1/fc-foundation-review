@@ -18,3 +18,6 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 - residual-coverage-ucla
 - residual-ucla-euclidean
 - residual-ucla-tangent
+- ft25-ucla-first-lr
+- ft25-ucla-warmup-cpu-smoke
+- ft25-adhd-warmup-cpu-smoke
