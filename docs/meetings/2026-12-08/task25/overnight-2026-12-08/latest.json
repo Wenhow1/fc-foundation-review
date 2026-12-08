@@ -1,12 +1,12 @@
 {
   "status": {
-    "observed": "2026-12-08T21:59:39",
+    "observed": "2026-12-08T22:01:44",
     "utc_offset": "+08:00",
-    "gpu": "41, 4163, 32607, 57",
+    "gpu": "56, 4163, 32607, 61",
     "Y1": {
       "epoch": 20,
-      "updates": 4500,
-      "time": 1796738368.998393
+      "updates": 4600,
+      "time": 1796738501.9928253
     },
     "BrainGFM_prompt": {
       "asd": {
@@ -15,7 +15,7 @@
         "external_complete": false,
         "outer_fold": 2,
         "inner_fold": 3,
-        "epochs": 40
+        "epochs": 45
       },
       "adhd": {
         "development_folds_complete": 0,
@@ -45,10 +45,8 @@
   },
   "receipts": {
     "fixed-overlap-progress": {
-      "n": 171,
       "seed": 11,
-      "state": "encoding",
-      "task": "ucla"
+      "state": "complete"
     },
     "fixed-overlap-s11-adhd": {
       "checkpoint": "555ebacc9d367d02ce9fdcfd24fe501d29841b31cfe9571c2fe95ab6e96c94f3",
@@ -311,6 +309,100 @@
       "views": {
         "AAL116": 718,
         "CC200": 718
+      },
+      "weights": "equal available support for ADHD auxiliary atlas residuals"
+    },
+    "fixed-overlap-s11-ucla": {
+      "checkpoint": "555ebacc9d367d02ce9fdcfd24fe501d29841b31cfe9571c2fe95ab6e96c94f3",
+      "metrics_order": [
+        "AUC",
+        "ACC",
+        "BA",
+        "SEN",
+        "SPE"
+      ],
+      "panels": {
+        "all": {
+          "ci95": [
+            [
+              -0.06857916666666666,
+              0.025333333333333333
+            ],
+            [
+              -0.035126050420168066,
+              0.04621848739495798
+            ],
+            [
+              -0.014666666666666665,
+              0.0721999999999998
+            ],
+            [
+              0.02,
+              0.16
+            ],
+            [
+              -0.07433333333333333,
+              0.02366666666666667
+            ]
+          ],
+          "delta": [
+            -0.018966666666666687,
+            0.005546218487394894,
+            0.0273333333333331,
+            0.07999999999999996,
+            -0.02533333333333332
+          ],
+          "fixed": [
+            0.8207333333333333,
+            0.7719327731092437,
+            0.704,
+            0.54,
+            0.868
+          ],
+          "fold_counts": [
+            35,
+            34,
+            34,
+            34,
+            34
+          ],
+          "main": [
+            0.8397,
+            0.7663865546218488,
+            0.6766666666666669,
+            0.4600000000000001,
+            0.8933333333333333
+          ],
+          "n": 171,
+          "selected": [
+            {
+              "C": 10.0,
+              "alpha": 1.0
+            },
+            {
+              "C": 100.0,
+              "alpha": 0.25
+            },
+            {
+              "C": 1000.0,
+              "alpha": 0.75
+            },
+            {
+              "C": 1000.0,
+              "alpha": 0.25
+            },
+            {
+              "C": 10.0,
+              "alpha": 1.0
+            }
+          ]
+        }
+      },
+      "seed": 11,
+      "task": "ucla",
+      "views": {
+        "AAL116sphere": 171,
+        "Power264": 171
       },
       "weights": "equal available support for ADHD auxiliary atlas residuals"
     },
@@ -791,8 +883,8 @@
       "total": 277
     },
     "residual-progress-adhd-tangent": {
-      "current": 56,
-      "fold": 1,
+      "current": 112,
+      "fold": 2,
       "stage": "adhd-tangent",
       "total": 277
     },
@@ -802,6 +894,12 @@
       "stage": "asd-euclidean",
       "total": 757
     },
+    "residual-progress-asd-tangent": {
+      "current": 152,
+      "fold": 1,
+      "stage": "asd-tangent",
+      "total": 757
+    },
     "residual-progress-ucla-euclidean": {
       "current": 171,
       "fold": 5,
@@ -809,8 +907,8 @@
       "total": 171
     },
     "residual-progress-ucla-tangent": {
-      "current": 103,
-      "fold": 3,
+      "current": 137,
+      "fold": 4,
       "stage": "ucla-tangent",
       "total": 171
     },
