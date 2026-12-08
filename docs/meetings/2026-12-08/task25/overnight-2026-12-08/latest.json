@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-08T22:15:41",
+    "observed": "2026-12-08T22:17:12",
     "utc_offset": "+08:00",
-    "gpu": "95, 2633, 32607, 56",
+    "gpu": "96, 2705, 32607, 60",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -12,11 +12,11 @@
     "BrainGFM_prompt": {
       "asd": {
         "development_folds_complete": 3,
-        "inner_folds_complete": 9,
+        "inner_folds_complete": 10,
         "external_complete": false,
         "outer_fold": 4,
-        "inner_fold": 1,
-        "epochs": 57
+        "inner_fold": 2,
+        "epochs": 20
       },
       "adhd": {
         "development_folds_complete": 0,
@@ -1383,7 +1383,7 @@
     },
     "ft25-ucla-progress": {
       "atlas": "Power264",
-      "inner_fold": 1,
+      "inner_fold": 3,
       "method": "encoder-tenth",
       "outer_fold": 1,
       "rate": 0.001,
@@ -1412,6 +1412,38 @@
       "outside_people": 0
     },
     "ft25-adhd-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
+    },
+    "ft25-asd-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
+    },
+    "rand-ft25-ucla-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
+    },
+    "rand-ft25-adhd-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
+    },
+    "rand-ft25-asd-warmup-cpu-smoke": {
       "epochs": 2,
       "methods": [
         "encoder-tenth",

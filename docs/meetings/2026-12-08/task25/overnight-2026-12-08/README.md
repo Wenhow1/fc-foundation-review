@@ -21,3 +21,7 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 - ft25-ucla-first-lr
 - ft25-ucla-warmup-cpu-smoke
 - ft25-adhd-warmup-cpu-smoke
+- ft25-asd-warmup-cpu-smoke
+- rand-ft25-ucla-warmup-cpu-smoke
+- rand-ft25-adhd-warmup-cpu-smoke
+- rand-ft25-asd-warmup-cpu-smoke
