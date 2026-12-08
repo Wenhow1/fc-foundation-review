@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-08T23:36:03",
+    "observed": "2026-12-08T23:38:08",
     "utc_offset": "+08:00",
-    "gpu": "26, 1272, 32607, 44",
+    "gpu": "19, 1272, 32607, 43",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -211,7 +211,7 @@
     "bottleneck-progress": {
       "arm": "r16h32",
       "atlas": "CC200",
-      "fold": 1,
+      "fold": 2,
       "geometry": "native",
       "state": "fitting",
       "task": "asd"
@@ -5414,10 +5414,10 @@
     },
     "ft25-ucla-progress": {
       "atlas": "Power264",
-      "inner_fold": 2,
-      "method": "encoder-tenth",
+      "inner_fold": 1,
+      "method": "last-gps",
       "outer_fold": 4,
-      "rate": 5e-05,
+      "rate": 0.001,
       "state": "fitting"
     },
     "ft25-ucla-first-lr": {
