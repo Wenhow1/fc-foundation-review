@@ -10,7 +10,9 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 - Y1-noYaleABCD25-result
 - brain-gfm-dev-adhd-prompt
 - brain-gfm-dev-asd-prompt
+- brain-gfm-external-adhd-prompt
 - brain-gfm-external-asd-prompt
+- brain-gfm-external-nyu-prompt
 - fixed-overlap-s11-adhd
 - fixed-overlap-s11-asd
 - fixed-overlap-s11-ucla
