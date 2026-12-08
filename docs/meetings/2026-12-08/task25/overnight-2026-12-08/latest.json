@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-08T22:33:47",
+    "observed": "2026-12-08T22:35:51",
     "utc_offset": "+08:00",
-    "gpu": "93, 2753, 32607, 59",
+    "gpu": "83, 2829, 32607, 59",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -1787,8 +1787,8 @@
       "total": 277
     },
     "residual-progress-adhd-tangent": {
-      "current": 112,
-      "fold": 2,
+      "current": 168,
+      "fold": 3,
       "stage": "adhd-tangent",
       "total": 277
     },
@@ -2129,7 +2129,7 @@
       "inner_fold": 2,
       "method": "last-gps",
       "outer_fold": 1,
-      "rate": 0.0001,
+      "rate": 5e-05,
       "state": "fitting"
     },
     "ft25-ucla-first-lr": {
