@@ -13,6 +13,7 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 - residual-adhd-euclidean
 - residual-adhd-tangent
 - residual-asd-euclidean
+- residual-asd-tangent
 - residual-coverage-adhd
 - residual-coverage-asd
 - residual-coverage-ucla
