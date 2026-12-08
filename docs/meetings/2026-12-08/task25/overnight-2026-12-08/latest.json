@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-08T22:58:40",
+    "observed": "2026-12-08T23:00:44",
     "utc_offset": "+08:00",
-    "gpu": "93, 4269, 32607, 65",
+    "gpu": "93, 4269, 32607, 63",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -17,11 +17,11 @@
       },
       "adhd": {
         "development_folds_complete": 4,
-        "inner_folds_complete": 12,
+        "inner_folds_complete": 14,
         "external_complete": false,
         "outer_fold": 5,
-        "inner_fold": 1,
-        "epochs": 46
+        "inner_fold": 3,
+        "epochs": 4
       },
       "ucla": {
         "development_folds_complete": 0,
@@ -537,10 +537,10 @@
       }
     },
     "fixed-overlap-progress": {
-      "n": 718,
+      "n": 277,
       "seed": 12,
       "state": "encoding",
-      "task": "asd"
+      "task": "adhd"
     },
     "fixed-overlap-s11-adhd": {
       "checkpoint": "555ebacc9d367d02ce9fdcfd24fe501d29841b31cfe9571c2fe95ab6e96c94f3",
@@ -897,6 +897,100 @@
       "views": {
         "AAL116sphere": 171,
         "Power264": 171
+      },
+      "weights": "equal available support for ADHD auxiliary atlas residuals"
+    },
+    "fixed-overlap-s12-asd": {
+      "checkpoint": "60af09871331900574fb824532d2ee5fa7149b9e3fd8f11e21e28e28d24e0c2e",
+      "metrics_order": [
+        "AUC",
+        "ACC",
+        "BA",
+        "SEN",
+        "SPE"
+      ],
+      "panels": {
+        "all": {
+          "ci95": [
+            [
+              -0.017116800318011206,
+              0.0011524083997767785
+            ],
+            [
+              -0.01506849315068493,
+              0.0041662730278696275
+            ],
+            [
+              -0.014926289654617828,
+              0.004834435688150856
+            ],
+            [
+              -0.014285714285714285,
+              0.01453781512605042
+            ],
+            [
+              -0.023752563226247435,
+              0.0025974025974025974
+            ]
+          ],
+          "delta": [
+            -0.007385351608785062,
+            -0.005460557392536702,
+            -0.005238229262996996,
+            8.403361344533344e-05,
+            -0.010560492139439548
+          ],
+          "fixed": [
+            0.7613318726296279,
+            0.6910063505800996,
+            0.6897912647688155,
+            0.6626121675146373,
+            0.7169703620229935
+          ],
+          "fold_counts": [
+            145,
+            146,
+            142,
+            141,
+            144
+          ],
+          "main": [
+            0.7687172242384129,
+            0.6964669079726363,
+            0.6950294940318125,
+            0.6625281339011919,
+            0.727530854162433
+          ],
+          "n": 718,
+          "selected": [
+            {
+              "C": 10.0,
+              "alpha": 0.25
+            },
+            {
+              "C": 10.0,
+              "alpha": 0.5
+            },
+            {
+              "C": 1000.0,
+              "alpha": 0.0
+            },
+            {
+              "C": 1.0,
+              "alpha": 0.0
+            },
+            {
+              "C": 1000.0,
+              "alpha": 0.0
+            }
+          ]
+        }
+      },
+      "seed": 12,
+      "task": "asd",
+      "views": {
+        "AAL116": 718,
+        "CC200": 718
       },
       "weights": "equal available support for ADHD auxiliary atlas residuals"
     },
@@ -2369,7 +2463,7 @@
     },
     "ft25-ucla-progress": {
       "atlas": "Power264",
-      "inner_fold": 1,
+      "inner_fold": 3,
       "method": "last-gps",
       "outer_fold": 2,
       "rate": 5e-05,
