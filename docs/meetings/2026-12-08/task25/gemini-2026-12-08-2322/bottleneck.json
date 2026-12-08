@@ -1,0 +1,10 @@
+{
+  "completed": 0,
+  "expected": 6,
+  "results": {},
+  "engineering": null,
+  "current": {
+    "scope": "development only",
+    "state": "waiting for fixed-overlap and residual CPU jobs"
+  }
+}

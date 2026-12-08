@@ -1,0 +1,12 @@
+{
+  "completed": 0,
+  "expected": 4,
+  "results": {},
+  "current": {
+    "cpu_smoke": {
+      "epochs": 2,
+      "updates": 2
+    }
+  },
+  "ticket": "queued"
+}

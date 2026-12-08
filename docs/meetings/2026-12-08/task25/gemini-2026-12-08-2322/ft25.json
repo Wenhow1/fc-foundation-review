@@ -1,0 +1,67 @@
+{
+  "completed": 0,
+  "expected": 3,
+  "results": {},
+  "paired_initialization": {},
+  "protocol": {
+    "lr_warmup_epochs": 1,
+    "linear_probe_epochs": 0,
+    "supersedes": "FT25-ucla run begun at 22:03 without LR warmup"
+  },
+  "tickets": {
+    "asd": "queued",
+    "adhd": "queued",
+    "ucla": {
+      "phase": "train",
+      "budget_mib": 2004
+    }
+  },
+  "progress": {
+    "ft25-adhd-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
+    },
+    "ft25-asd-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
+    },
+    "ft25-ucla-first-lr": {
+      "actual": [
+        4.347826086956522e-05,
+        4.347826086956522e-06
+      ],
+      "head_peak": 0.001,
+      "peak": [
+        0.001,
+        0.0001
+      ],
+      "step": 1,
+      "steps_per_epoch": 23,
+      "warmup_epochs": 1
+    },
+    "ft25-ucla-progress": {
+      "atlas": "Power264",
+      "inner_fold": 3,
+      "method": "last-gps",
+      "outer_fold": 3,
+      "rate": 0.0001,
+      "state": "fitting"
+    },
+    "ft25-ucla-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "live": {
+    "observed": "2026-12-08T23:22:04",
+    "utc_offset": "+08:00",
+    "gpu": "94, 4435, 32607, 62",
+    "Y1": {
+      "epoch": 20,
+      "updates": 4660,
+      "finished": true,
+      "finished_unix": 1796738594.492226
+    },
+    "BrainGFM_prompt": {
+      "asd": {
+        "development_folds_complete": 5,
+        "inner_folds_complete": 15,
+        "external_complete": true
+      },
+      "adhd": {
+        "development_folds_complete": 5,
+        "inner_folds_complete": 15,
+        "external_complete": true
+      },
+      "ucla": {
+        "development_folds_complete": 5,
+        "inner_folds_complete": 15,
+        "external_complete": false
+      },
+      "dispatch": {
+        "state": "running",
+        "duty": 1.0,
+        "device": "cuda",
+        "primary": "post-Y"
+      }
+    },
+    "oneview": {
+      "cpu_smoke": {
+        "epochs": 2,
+        "updates": 2
+      }
+    },
+    "F_B": "held pending fixed-overlap evidence and user approval",
+    "rejected_aggregate_names": []
+  },
+  "schedule": {
+    "updated": "2026-12-08T22:15:18.761920",
+    "deadline": "2026-12-09T09:00:00",
+    "ft25_protocol": {
+      "lr_warmup_epochs": 1,
+      "linear_probe_epochs": 0,
+      "supersedes": "FT25-ucla run begun at 22:03 without LR warmup"
+    },
+    "tickets": {
+      "FT25-ucla": {
+        "phase": "train",
+        "budget_mib": 2004
+      },
+      "FT25-adhd": "queued",
+      "FT25-asd": "queued",
+      "Rand-FT25-ucla": "queued",
+      "Rand-FT25-adhd": "queued",
+      "Rand-FT25-asd": "queued",
+      "1V-32": "queued"
+    }
+  }
+}
