@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-08T22:25:30",
+    "observed": "2026-12-08T22:27:34",
     "utc_offset": "+08:00",
-    "gpu": "93, 2705, 32607, 60",
+    "gpu": "89, 2705, 32607, 58",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -16,7 +16,7 @@
         "external_complete": false,
         "outer_fold": 5,
         "inner_fold": 2,
-        "epochs": 10
+        "epochs": 70
       },
       "adhd": {
         "development_folds_complete": 0,
@@ -1387,8 +1387,8 @@
       "total": 171
     },
     "residual-progress-ucla-tangent": {
-      "current": 171,
-      "fold": 5,
+      "current": 35,
+      "fold": 1,
       "stage": "ucla-tangent",
       "total": 171
     },
@@ -1700,10 +1700,10 @@
     },
     "ft25-ucla-progress": {
       "atlas": "Power264",
-      "inner_fold": 3,
-      "method": "encoder-tenth",
+      "inner_fold": 2,
+      "method": "last-gps",
       "outer_fold": 1,
-      "rate": 5e-05,
+      "rate": 0.001,
       "state": "fitting"
     },
     "ft25-ucla-first-lr": {
