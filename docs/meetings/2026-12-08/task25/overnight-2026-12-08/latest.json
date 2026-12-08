@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-08T23:29:50",
+    "observed": "2026-12-08T23:31:54",
     "utc_offset": "+08:00",
-    "gpu": "28, 1272, 32607, 46",
+    "gpu": "29, 1272, 32607, 45",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -5417,7 +5417,7 @@
       "inner_fold": 3,
       "method": "encoder-tenth",
       "outer_fold": 4,
-      "rate": 0.0005,
+      "rate": 0.0002,
       "state": "fitting"
     },
     "ft25-ucla-first-lr": {
