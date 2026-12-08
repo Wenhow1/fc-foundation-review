@@ -1,0 +1,15 @@
+# 12 月 8 日过夜作业
+
+AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分开登记。
+外部队列用于泛化报告。F-B 待文皓审核固定重叠参照后放行。
+
+[实时状态和已完成汇总 JSON](latest.json)
+
+已同步的汇总项
+
+- residual-adhd-euclidean
+- residual-asd-euclidean
+- residual-coverage-adhd
+- residual-coverage-asd
+- residual-coverage-ucla
+- residual-ucla-euclidean
