@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-09T00:54:15",
+    "observed": "2026-12-09T00:56:34",
     "utc_offset": "+08:00",
-    "gpu": "19, 1278, 32607, 48",
+    "gpu": "17, 1278, 32607, 47",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -9212,10 +9212,10 @@
     },
     "ft25-adhd-progress": {
       "atlas": "Power264",
-      "inner_fold": 2,
-      "method": "encoder-tenth",
+      "inner_fold": 1,
+      "method": "last-gps",
       "outer_fold": 2,
-      "rate": 5e-05,
+      "rate": 0.001,
       "state": "fitting"
     },
     "ft25-adhd-first-lr": {
