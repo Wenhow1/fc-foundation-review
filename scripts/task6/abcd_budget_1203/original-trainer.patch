@@ -1,0 +1,93 @@
+--- a/v2_train.py
++++ b/v2_train.py
+@@ -12,6 +12,7 @@
+ import numpy as np
+ import torch
+ from torch.nn import functional as F
++from budget_schedule import describe, roster_blocks, update_signature
+ from v2_model import ARMS,V2,inputs,legacy
+ from v2_pretrain_preflight import edge_mask
+ from v2_release import Abcd, GEOMETRY, development_index, development_views, load_roster
+@@ -148,6 +149,8 @@
+     if args.mode=='checks':
+         from v2_checks import check
+         check(model,data);return
++    if args.cohort != 'design-abcd' or args.arm != 'full' or args.weight != .1:
++        raise ValueError("This isolated lane accepts only the registered ABCD full recipe")
+     weight=0 if args.arm=='noSim' else args.weight
+     cfg=dict(arm=args.arm,batch=args.batch,weight=weight,seed=11,split=digest(data.split_path),
+              source={p:digest(ROOT/p) for p in ['v2_train.py','v2_model.py']},epochs=2 if args.mode=='smoke' else 20)
+@@ -180,7 +183,18 @@
+             sizes.sort(reverse=True)
+             return sizes[0] + (sizes[1] if len(sizes)>1 and args.arm!="sameAtlas" else sizes[0])
+         keys=sorted(keys,key=nodes,reverse=True)[:args.batch]
+-    nsteps=math.ceil(len(keys)/args.batch);history=[];best=math.inf;step=0
++    blocks = None
++    if args.mode in ('train', 'smoke'):
++        if args.mode == 'train' and (len(keys), args.batch, cfg['epochs']) != (12809, 16, 20):
++            raise ValueError("Formal equal-update run requires the frozen full roster and batch")
++        size = 3 if args.mode == 'smoke' else 3717
++        blocks = roster_blocks(keys, size, cfg['epochs'])
++        cfg['source']['budget_schedule.py'] = digest(ROOT/'budget_schedule.py')
++        cfg['budget'] = describe(blocks, keys, args.batch)
++        dump(d/'budget.json',cfg['budget'])
++    else:
++        size = len(keys)
++    nsteps=math.ceil(size/args.batch);history=[];best=math.inf;step=0
+     if (d/'last.pt').is_file():
+         ck=torch.load(d/'last.pt',map_location='cpu',weights_only=False)
+         assert ck['config']==cfg
+@@ -191,14 +205,20 @@
+         del ck
+     if args.mode=='train':
+         # Keep every epoch; best/last are hardlinks. Reserve space for other live work.
+-        size=sum(p.numel()*p.element_size() for p in model.parameters())*3
+-        need=size*(cfg['epochs']-len(history)+1)+3*2**30
++        checkpoint_size=sum(p.numel()*p.element_size() for p in model.parameters())*3
++        need=checkpoint_size*(cfg['epochs']-len(history)+1)+3*2**30
+         if shutil.disk_usage(d).free<need:raise RuntimeError(f'checkpoint space needed: {need} bytes')
+     for epoch in range(len(history)+1,min(args.through,cfg['epochs'])+1):
+-        start=time.monotonic();order=np.random.RandomState(11+epoch).permutation(len(keys))
++        start=time.monotonic()
++        if blocks is None:
++            order=np.random.RandomState(11+epoch).permutation(len(keys))
++            epoch_keys=[keys[i] for i in order]
++        else:
++            epoch_keys=blocks[epoch-1]
++        updates_digest=hashlib.sha256()
+         model.train();totals=np.zeros(3);count=0;z_sum=z_sq=None;z_n=0
+-        for b in range(0,len(keys),args.batch):
+-            people=[keys[i] for i in order[b:b+args.batch]]
++        for b in range(0,len(epoch_keys),args.batch):
++            people=epoch_keys[b:b+args.batch]
+             batch=[]
+             for who in people:
+                 if args.mode=='measure':
+@@ -208,6 +228,7 @@
+             step+=1
+             scale=step/nsteps if step<=nsteps else .5*(1+math.cos(math.pi*(step-nsteps)/max(1,(cfg['epochs']-1)*nsteps)))
+             opt.param_groups[0]['lr']=.00025*args.batch*scale
++            update_signature(updates_digest, step, len(people), opt.param_groups[0]['lr'])
+             opt.zero_grad(set_to_none=True)
+             if args.arm=='noSim':
+                 views,pairs,targets=zip(*batch)
+@@ -227,7 +248,7 @@
+             torch.nn.utils.clip_grad_norm_(model.parameters(),1,error_if_nonfinite=True);opt.step()
+             totals+=np.array([float(loss.detach()),float(recon.detach()),float(sim.detach())])*len(people);count+=len(people)
+             if args.mode=="train" and (b==0 or step % 25==0):
+-                dump(d/"progress.json", dict(epoch=epoch, updates=step, people_in_epoch=count, people_total=len(keys),
++                dump(d/"progress.json", dict(epoch=epoch, updates=step, people_in_epoch=count, people_total=len(epoch_keys),
+                      seconds_in_epoch=time.monotonic()-start, loss=float(loss.detach()), time=time.time()))
+             z=z.cpu().double()
+             if z.ndim==2:
+@@ -244,6 +265,10 @@
+         score=validate(model,data,data.validation[:1] if args.mode=='smoke' else data.validation)
+         record=dict(epoch=epoch,updates=step,train=(totals/count).tolist(),val_recon=score,seconds=time.monotonic()-start,
+                     z_std=float((z_sq/z_n.clamp_min(1)-(z_sum/z_n.clamp_min(1)).square()).clamp_min(0).sqrt()[(z_n[:,0]>1)].mean()))
++        if blocks is not None:
++            record.update(person_presentations=count, schedule_sha256=updates_digest.hexdigest())
++            if count != size or record['schedule_sha256'] != cfg['budget']['update_signatures'][epoch-1]:
++                raise ValueError("Applied optimizer steps, batch lengths or LR schedule changed")
+         history.append(record)
+         best=min(best,score)
+         ck=dict(config=cfg,epoch=epoch,step=step,model=model.state_dict(),optimizer=opt.state_dict(),best=best,history=history,

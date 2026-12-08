@@ -1,0 +1,6 @@
+{
+  "neurosynth_association_z_FDR01": {"url": "https://www.neurosynth.org/api/images/3574/download", "term_page": "https://www.neurosynth.org/analyses/terms/working%20memory/", "sha256":"0bdd9b9d0f47c528821e71617a93c49d807df8c7dda27138a449a4e96204e83d"},
+  "atlas": "407918a9777d3104f838a6d2b18d860e9bc268592c3edc96186e1f256b324aba",
+  "row_table": "f0816e1ab8152fe0f3528260f6cc4ce573d477a6126576959e4f9e4e886da310",
+  "sleuth_jar": "18b196e825102da5bb2b67f28c10ea34b0a1ca5710afecb28b16948837b388f8"
+}

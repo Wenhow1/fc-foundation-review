@@ -1,0 +1,14 @@
+{
+  "n": 436,
+  "split_sha256": "a8d2ab02c5a193d18f83cc6bd9fc43b6805478d915035475b7ceb5d3a71f5df0",
+  "atlas_order": ["AAL116","CC200","Power264","Power300","Glasser360"],
+  "readout_seeds": [11,23,37],
+  "raw": "off-diagonal upper triangle, Fisher-z Pearson r with clip at +/-0.999999, same per-view FC as the frozen graph encoder",
+  "node_mean": "unweighted arithmetic mean of final node vectors prior to all learned HCP pooling and projection",
+  "projected": "frozen HCP attention pooling, normalization, projection and L2 vector normalization, replicated three archived readouts",
+  "C": 1.0,
+  "threshold": 0.5,
+  "primary": "mean five outer-fold AUROC; differences paired on same people and folds; balanced accuracy secondary; no tuning",
+  "bootstrap_seed": 7711,
+  "bootstrap_draws": 2000
+}

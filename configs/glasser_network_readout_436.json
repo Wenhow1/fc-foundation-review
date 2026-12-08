@@ -1,0 +1,5 @@
+{
+  "source_result_sha256": "9dc80ac61e281a7a377fe59089640dcb0cf2d6822a109160596c9d5011654799",
+  "readouts": "Cached seed 11 epoch 10 features of the same ABIDE 436. Flatten G.T @ H where each CAB-NP indicator column sums to one. Compare with archived ROI-major flatten and global ROI mean refit under identical nested C selection and Platt calibration.",
+  "primary": "Unweighted mean of original five outer-fold AUROCs. Report paired 95% percentile intervals for network minus flat and network minus global, using the archived fold and diagnosis stratified 2000-draw bootstrap."
+}

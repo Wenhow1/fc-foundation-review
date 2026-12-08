@@ -1,0 +1,31 @@
+{
+  "nodes": [
+    116,
+    246,
+    349,
+    379,
+    416
+  ],
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "split_sha256": "770eab456213bf64ebe1732bd86b56c7ec9e297a143092983d3cb7e8e5ad188f",
+  "manifest_sha256": "5cb34fcc527f879e2d44a7247559a090c22365ff83aa81cae37e4672a3d5fccc",
+  "backbone_sha256": "e7e7a67ec1f3cf708f7874812366027f65bab51ade06e18e43a3bbc1a047c987",
+  "temperature": 0.1,
+  "batch_size": 48,
+  "epochs": 10,
+  "readout_sha256": {
+    "11": "315fde83a55a56ad48406729345ffce33d865dd3e305de960fcb2f1e393ad71a",
+    "23": "281d02cc916c1666a89fc581a3583bcbdb460fb65ad5a5438c3956955d11d31b",
+    "37": "0a0212cfd48559faf97d17596c259074d9de6fe726da601d5239c39571ca8a08"
+  },
+  "lr": 0.01,
+  "primary": "paired REST1 and REST2, same available atlas subset on both scans, symmetric retrieval; fixed final epoch",
+  "secondary": "query subset versus complete gallery, in both scan directions",
+  "training_objective": "symmetric InfoNCE; uniform over subset sizes 1..5, uniform combinations within size",
+  "weight_type": "five global atlas logits, masked softmax, initialized to zero",
+  "stage2_config_sha256": "3bdf97d6374c5945561c533fe3b4d079c12500d097a48cc5c0b8f52fdd05620d"
+}

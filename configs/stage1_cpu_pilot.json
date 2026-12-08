@@ -1,0 +1,9 @@
+{
+  "seed": 11,
+  "model": {"width": 32, "layers": 2, "heads": 4},
+  "mask_ratio": 0.5,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "epochs": 6,
+  "purpose": "bounded CPU engineering acceptance, not formal pretraining"
+}

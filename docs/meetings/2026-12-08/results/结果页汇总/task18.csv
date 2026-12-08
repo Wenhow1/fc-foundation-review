@@ -1,0 +1,351 @@
+﻿cohort,model,reference,metric,value,seed_sd,ci_low,ci_high,n_people,n_seeds,registered,status,detail,source
+,AAL116,,n,757,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/AAL116/n
+,AAL116,,regions,116,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/AAL116/regions
+,AAL116,,n_ge_t,157,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/AAL116/n_ge_t
+,AAL116,,时间点 T 最小–最大,78–296,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/AAL116/frames
+,CC200,,n,753,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/CC200/n
+,CC200,,regions,200,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/CC200/regions
+,CC200,,n_ge_t,524,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/CC200/n_ge_t
+,CC200,,时间点 T 最小–最大,78–296,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/CC200/frames
+,CC400,,n,724,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/CC400/n
+,CC400,,regions,392,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/CC400/regions
+,CC400,,n_ge_t,724,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/CC400/n_ge_t
+,CC400,,时间点 T 最小–最大,78–296,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/CC400/frames
+,Dosenbach160,,n,738,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/Dosenbach160/n
+,Dosenbach160,,regions,161,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/Dosenbach160/regions
+,Dosenbach160,,n_ge_t,255,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/Dosenbach160/n_ge_t
+,Dosenbach160,,时间点 T 最小–最大,78–296,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/Dosenbach160/frames
+,EZ,,n,755,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/EZ/n
+,EZ,,regions,116,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/EZ/regions
+,EZ,,n_ge_t,157,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/EZ/n_ge_t
+,EZ,,时间点 T 最小–最大,78–296,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/EZ/frames
+,Harvard–Oxford,,n,583,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/Harvard–Oxford/n
+,Harvard–Oxford,,regions,111,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/Harvard–Oxford/regions
+,Harvard–Oxford,,n_ge_t,15,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/Harvard–Oxford/n_ge_t
+,Harvard–Oxford,,时间点 T 最小–最大,78–296,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/Harvard–Oxford/frames
+,TT,,n,710,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/TT/n
+,TT,,regions,97,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/TT/regions
+,TT,,n_ge_t,25,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/TT/n_ge_t
+,TT,,时间点 T 最小–最大,78–296,,,,,,,已验证,,task11-noon-1207.json#/task18/coverage/TT/frames
+Pearson,全部图谱,,partial,295,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/partial
+Pearson,全部图谱,,two_partial,106,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/two_partial
+Pearson,全部图谱,,partial_delta_pp,35.32710280373832,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/partial_delta_pp
+Pearson,全部图谱,,highest_observed_single,CC200,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/highest_observed_single
+Pearson,全部图谱,,错 0 图人数,175,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/wrong_counts/0
+Pearson,全部图谱,,错 1 图人数,87,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/wrong_counts/1
+Pearson,全部图谱,,错 2 图人数,55,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/wrong_counts/2
+Pearson,全部图谱,,错 3 图人数,43,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/wrong_counts/3
+Pearson,全部图谱,,错 4 图人数,24,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/wrong_counts/4
+Pearson,全部图谱,,错 5 图人数,45,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/wrong_counts/5
+Pearson,全部图谱,,错 6 图人数,41,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/wrong_counts/6
+Pearson,全部图谱,,错 7 图人数,65,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/wrong_counts/7
+Pearson,AAL116 + CC200,,错 0 图人数,300,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/two_wrong_counts/0
+Pearson,AAL116 + CC200,,错 1 图人数,106,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/two_wrong_counts/1
+Pearson,AAL116 + CC200,,错 2 图人数,129,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/two_wrong_counts/2
+Pearson,AAL116,,acc,0.6319299368391239,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116/metrics/acc
+Pearson,AAL116,,auc,0.6631148605236097,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116/metrics/auc
+Pearson,AAL116,,balanced_acc,0.6315151435073743,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116/metrics/balanced_acc
+Pearson,AAL116,,sensitivity,0.6004816197491003,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116/metrics/sensitivity
+Pearson,AAL116,,specificity,0.6625486672656484,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116/metrics/specificity
+Pearson,AAL116,内折择优单图,ΔAUROC,-0.05681536219087091,,-0.08938830130480996,-0.022845224736352095,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116
+Pearson,AAL116_CC200_Mean,,acc,0.6804648273736619,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116_CC200_Mean/metrics/acc
+Pearson,AAL116_CC200_Mean,,auc,0.71310450700496,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116_CC200_Mean/metrics/auc
+Pearson,AAL116_CC200_Mean,,balanced_acc,0.6803307265349441,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116_CC200_Mean/metrics/balanced_acc
+Pearson,AAL116_CC200_Mean,,sensitivity,0.6610607742239263,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116_CC200_Mean/metrics/sensitivity
+Pearson,AAL116_CC200_Mean,,specificity,0.6996006788459619,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116_CC200_Mean/metrics/specificity
+Pearson,AAL116_CC200_Mean,内折择优单图,ΔAUROC,-0.006825715709520619,,-0.028302900851101022,0.015304090047977807,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/AAL116_CC200_Mean
+Pearson,BestSingleInner3,,acc,0.6763778414280972,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/BestSingleInner3/metrics/acc
+Pearson,BestSingleInner3,,auc,0.7199302227144806,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/BestSingleInner3/metrics/auc
+Pearson,BestSingleInner3,,balanced_acc,0.6761173691889564,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/BestSingleInner3/metrics/balanced_acc
+Pearson,BestSingleInner3,,sensitivity,0.6410412672787811,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/BestSingleInner3/metrics/sensitivity
+Pearson,BestSingleInner3,,specificity,0.7111934710991316,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/BestSingleInner3/metrics/specificity
+Pearson,BestSingleInner3,内折择优单图,ΔAUROC,0.0,,0.0,0.0,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/BestSingleInner3
+Pearson,CC200,,acc,0.6879840921103484,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC200/metrics/acc
+Pearson,CC200,,auc,0.726236335471148,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC200/metrics/auc
+Pearson,CC200,,balanced_acc,0.6880999399950565,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC200/metrics/balanced_acc
+Pearson,CC200,,sensitivity,0.6686402313927287,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC200/metrics/sensitivity
+Pearson,CC200,,specificity,0.7075596485973844,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC200/metrics/specificity
+Pearson,CC200,内折择优单图,ΔAUROC,0.00630611275666737,,-0.01249483065248568,0.025879851643992213,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC200
+Pearson,CC400,,acc,0.6747329080850506,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC400/metrics/acc
+Pearson,CC400,,auc,0.7225544686567729,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC400/metrics/auc
+Pearson,CC400,,balanced_acc,0.6748166953078163,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC400/metrics/balanced_acc
+Pearson,CC400,,sensitivity,0.6500252244980325,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC400/metrics/sensitivity
+Pearson,CC400,,specificity,0.6996081661176001,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC400/metrics/specificity
+Pearson,CC400,内折择优单图,ΔAUROC,0.0026242459422922693,,-0.013851007059062078,0.019229693869881388,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/CC400
+Pearson,Dosenbach160,,acc,0.6012476037515713,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Dosenbach160/metrics/acc
+Pearson,Dosenbach160,,auc,0.6425569301836761,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Dosenbach160/metrics/auc
+Pearson,Dosenbach160,,balanced_acc,0.6010138740077696,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Dosenbach160/metrics/balanced_acc
+Pearson,Dosenbach160,,sensitivity,0.5806316214307335,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Dosenbach160/metrics/sensitivity
+Pearson,Dosenbach160,,specificity,0.6213961265848058,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Dosenbach160/metrics/specificity
+Pearson,Dosenbach160,内折择优单图,ΔAUROC,-0.0773732925308045,,-0.118354740882836,-0.033697297441270965,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Dosenbach160
+Pearson,EZ,,acc,0.6041334732218174,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/EZ/metrics/acc
+Pearson,EZ,,auc,0.652651398820505,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/EZ/metrics/auc
+Pearson,EZ,,balanced_acc,0.6039331692272869,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/EZ/metrics/balanced_acc
+Pearson,EZ,,sensitivity,0.5747526317559614,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/EZ/metrics/sensitivity
+Pearson,EZ,,specificity,0.6331137066986123,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/EZ/metrics/specificity
+Pearson,EZ,内折择优单图,ΔAUROC,-0.06727882389397555,,-0.10260662667490408,-0.03251130816194177,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/EZ
+Pearson,Harvard–Oxford,,acc,0.6582571991847253,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Harvard–Oxford/metrics/acc
+Pearson,Harvard–Oxford,,auc,0.721603594106613,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Harvard–Oxford/metrics/auc
+Pearson,Harvard–Oxford,,balanced_acc,0.6581041053738057,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Harvard–Oxford/metrics/balanced_acc
+Pearson,Harvard–Oxford,,sensitivity,0.6531853496115427,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Harvard–Oxford/metrics/sensitivity
+Pearson,Harvard–Oxford,,specificity,0.6630228611360687,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Harvard–Oxford/metrics/specificity
+Pearson,Harvard–Oxford,内折择优单图,ΔAUROC,0.0016733713921324167,,-0.028876221829408057,0.03152823471967287,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Harvard–Oxford
+Pearson,ProbabilityMean,,acc,0.6636530048450344,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/ProbabilityMean/metrics/acc
+Pearson,ProbabilityMean,,auc,0.7187620931075094,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/ProbabilityMean/metrics/auc
+Pearson,ProbabilityMean,,balanced_acc,0.6635591699992365,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/ProbabilityMean/metrics/balanced_acc
+Pearson,ProbabilityMean,,sensitivity,0.6388309285978542,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/ProbabilityMean/metrics/sensitivity
+Pearson,ProbabilityMean,,specificity,0.688287411400619,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/ProbabilityMean/metrics/specificity
+Pearson,ProbabilityMean,内折择优单图,ΔAUROC,-0.0011681296069712133,,-0.02192370037369402,0.019510076041197234,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/ProbabilityMean
+Pearson,Stack,,acc,0.6825219370061549,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Stack/metrics/acc
+Pearson,Stack,,auc,0.7356350094423444,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Stack/metrics/auc
+Pearson,Stack,,balanced_acc,0.6828089347040512,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Stack/metrics/balanced_acc
+Pearson,Stack,,sensitivity,0.6912817408266909,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Stack/metrics/sensitivity
+Pearson,Stack,,specificity,0.6743361285814116,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Stack/metrics/specificity
+Pearson,Stack,内折择优单图,ΔAUROC,0.015704786727863795,,-0.0029800476814277,0.03449426885361701,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/Stack
+Pearson,TT,,acc,0.622825665678778,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/TT/metrics/acc
+Pearson,TT,,auc,0.684218909732176,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/TT/metrics/auc
+Pearson,TT,,balanced_acc,0.6226841268239716,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/TT/metrics/balanced_acc
+Pearson,TT,,sensitivity,0.6048471395419232,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/TT/metrics/sensitivity
+Pearson,TT,,specificity,0.6405211141060196,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/TT/metrics/specificity
+Pearson,TT,内折择优单图,ΔAUROC,-0.035711312982304566,,-0.07261717277555808,0.0010260452586772365,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/scores/TT
+Pearson,AAL116 / CC200,,kappa,0.560189852802035,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 CC200/kappa
+Pearson,AAL116 / CC200,,score_r,0.6456446534360216,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 CC200/score_r
+Pearson,AAL116 / CC400,,kappa,0.575883751895266,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 CC400/kappa
+Pearson,AAL116 / CC400,,score_r,0.6708692103002127,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 CC400/score_r
+Pearson,AAL116 / Dosenbach160,,kappa,0.3521280680509201,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 Dosenbach160/kappa
+Pearson,AAL116 / Dosenbach160,,score_r,0.4651517311351169,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 Dosenbach160/score_r
+Pearson,AAL116 / EZ,,kappa,0.7271356449621915,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 EZ/kappa
+Pearson,AAL116 / EZ,,score_r,0.889567639251466,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 EZ/score_r
+Pearson,AAL116 / Harvard–Oxford,,kappa,0.567752557203616,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 Harvard–Oxford/kappa
+Pearson,AAL116 / Harvard–Oxford,,score_r,0.719811109523333,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 Harvard–Oxford/score_r
+Pearson,AAL116 / TT,,kappa,0.5244515488097283,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 TT/kappa
+Pearson,AAL116 / TT,,score_r,0.6738958325092942,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/AAL116 ~1 TT/score_r
+Pearson,CC200 / CC400,,kappa,0.7460967350123473,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC200 ~1 CC400/kappa
+Pearson,CC200 / CC400,,score_r,0.8872294567857412,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC200 ~1 CC400/score_r
+Pearson,CC200 / Dosenbach160,,kappa,0.40896502671045265,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC200 ~1 Dosenbach160/kappa
+Pearson,CC200 / Dosenbach160,,score_r,0.5700342086799115,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC200 ~1 Dosenbach160/score_r
+Pearson,CC200 / EZ,,kappa,0.5337496305614707,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC200 ~1 EZ/kappa
+Pearson,CC200 / EZ,,score_r,0.6377880330558112,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC200 ~1 EZ/score_r
+Pearson,CC200 / Harvard–Oxford,,kappa,0.5418939490041862,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC200 ~1 Harvard–Oxford/kappa
+Pearson,CC200 / Harvard–Oxford,,score_r,0.6933576785373853,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC200 ~1 Harvard–Oxford/score_r
+Pearson,CC200 / TT,,kappa,0.5018353636482566,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC200 ~1 TT/kappa
+Pearson,CC200 / TT,,score_r,0.6417442862798187,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC200 ~1 TT/score_r
+Pearson,CC400 / Dosenbach160,,kappa,0.4324824519827567,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC400 ~1 Dosenbach160/kappa
+Pearson,CC400 / Dosenbach160,,score_r,0.6063663056634956,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC400 ~1 Dosenbach160/score_r
+Pearson,CC400 / EZ,,kappa,0.5324483553573311,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC400 ~1 EZ/kappa
+Pearson,CC400 / EZ,,score_r,0.6600997812084314,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC400 ~1 EZ/score_r
+Pearson,CC400 / Harvard–Oxford,,kappa,0.5671623033359254,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC400 ~1 Harvard–Oxford/kappa
+Pearson,CC400 / Harvard–Oxford,,score_r,0.7195642249728019,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC400 ~1 Harvard–Oxford/score_r
+Pearson,CC400 / TT,,kappa,0.4848850715246362,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC400 ~1 TT/kappa
+Pearson,CC400 / TT,,score_r,0.6475231975661343,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/CC400 ~1 TT/score_r
+Pearson,Dosenbach160 / EZ,,kappa,0.37156635999503873,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/Dosenbach160 ~1 EZ/kappa
+Pearson,Dosenbach160 / EZ,,score_r,0.4565260832867724,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/Dosenbach160 ~1 EZ/score_r
+Pearson,Dosenbach160 / TT,,kappa,0.31931339310010076,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/Dosenbach160 ~1 TT/kappa
+Pearson,Dosenbach160 / TT,,score_r,0.4879755699016328,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/Dosenbach160 ~1 TT/score_r
+Pearson,EZ / TT,,kappa,0.48013132904403644,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/EZ ~1 TT/kappa
+Pearson,EZ / TT,,score_r,0.5965819028804776,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/EZ ~1 TT/score_r
+Pearson,Harvard–Oxford / Dosenbach160,,kappa,0.3846992576660542,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/Harvard–Oxford ~1 Dosenbach160/kappa
+Pearson,Harvard–Oxford / Dosenbach160,,score_r,0.5052682082679647,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/Harvard–Oxford ~1 Dosenbach160/score_r
+Pearson,Harvard–Oxford / EZ,,kappa,0.5639445761330413,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/Harvard–Oxford ~1 EZ/kappa
+Pearson,Harvard–Oxford / EZ,,score_r,0.6926793263671003,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/Harvard–Oxford ~1 EZ/score_r
+Pearson,Harvard–Oxford / TT,,kappa,0.42870882969941615,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/Harvard–Oxford ~1 TT/kappa
+Pearson,Harvard–Oxford / TT,,score_r,0.6518022604211158,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pairwise/Harvard–Oxford ~1 TT/score_r
+Pearson,全部图谱,,condition_a,是,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/condition_a
+Pearson,全部图谱,,condition_b,否,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/condition_b
+Pearson,全部图谱,,pass_both,否,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Pearson/pass_both
+Tangent,全部图谱,,partial,307,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/partial
+Tangent,全部图谱,,two_partial,109,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/two_partial
+Tangent,全部图谱,,partial_delta_pp,37.00934579439252,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/partial_delta_pp
+Tangent,全部图谱,,highest_observed_single,CC200,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/highest_observed_single
+Tangent,全部图谱,,错 0 图人数,173,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/wrong_counts/0
+Tangent,全部图谱,,错 1 图人数,99,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/wrong_counts/1
+Tangent,全部图谱,,错 2 图人数,62,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/wrong_counts/2
+Tangent,全部图谱,,错 3 图人数,41,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/wrong_counts/3
+Tangent,全部图谱,,错 4 图人数,35,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/wrong_counts/4
+Tangent,全部图谱,,错 5 图人数,31,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/wrong_counts/5
+Tangent,全部图谱,,错 6 图人数,39,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/wrong_counts/6
+Tangent,全部图谱,,错 7 图人数,55,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/wrong_counts/7
+Tangent,AAL116 + CC200,,错 0 图人数,309,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/two_wrong_counts/0
+Tangent,AAL116 + CC200,,错 1 图人数,109,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/two_wrong_counts/1
+Tangent,AAL116 + CC200,,错 2 图人数,117,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/two_wrong_counts/2
+Tangent,AAL116,,acc,0.6480749470028256,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116/metrics/acc
+Tangent,AAL116,,auc,0.7162693697007423,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116/metrics/auc
+Tangent,AAL116,,balanced_acc,0.6474479961605378,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116/metrics/balanced_acc
+Tangent,AAL116,,sensitivity,0.6177970605051627,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116/metrics/sensitivity
+Tangent,AAL116,,specificity,0.677098931815913,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116/metrics/specificity
+Tangent,AAL116,内折择优单图,ΔAUROC,-0.05618173557580497,,-0.08935577723777158,-0.022648865439750365,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116
+Tangent,AAL116_CC200_Mean,,acc,0.7097419938012426,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116_CC200_Mean/metrics/acc
+Tangent,AAL116_CC200_Mean,,auc,0.7721780031089045,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116_CC200_Mean/metrics/auc
+Tangent,AAL116_CC200_Mean,,balanced_acc,0.7092462426174967,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116_CC200_Mean/metrics/balanced_acc
+Tangent,AAL116_CC200_Mean,,sensitivity,0.6742851377257593,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116_CC200_Mean/metrics/sensitivity
+Tangent,AAL116_CC200_Mean,,specificity,0.7442073475092343,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116_CC200_Mean/metrics/specificity
+Tangent,AAL116_CC200_Mean,内折择优单图,ΔAUROC,-0.0002731021676427581,,-0.01385698564827707,0.012928356619529766,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/AAL116_CC200_Mean
+Tangent,BestSingleInner3,,acc,0.7002082486547307,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/BestSingleInner3/metrics/acc
+Tangent,BestSingleInner3,,auc,0.7724511052765473,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/BestSingleInner3/metrics/auc
+Tangent,BestSingleInner3,,balanced_acc,0.699926227018347,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/BestSingleInner3/metrics/balanced_acc
+Tangent,BestSingleInner3,,sensitivity,0.6780694850839135,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/BestSingleInner3/metrics/sensitivity
+Tangent,BestSingleInner3,,specificity,0.7217829689527802,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/BestSingleInner3/metrics/specificity
+Tangent,BestSingleInner3,内折择优单图,ΔAUROC,0.0,,0.0,0.0,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/BestSingleInner3
+Tangent,CC200,,acc,0.709554043047254,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC200/metrics/acc
+Tangent,CC200,,auc,0.7779717202311245,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC200/metrics/auc
+Tangent,CC200,,balanced_acc,0.7092204268785844,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC200/metrics/balanced_acc
+Tangent,CC200,,sensitivity,0.6818430699895739,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC200/metrics/sensitivity
+Tangent,CC200,,specificity,0.736597783767595,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC200/metrics/specificity
+Tangent,CC200,内折择优单图,ΔAUROC,0.00552061495457723,,-0.004753668763102748,0.015517120894479325,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC200
+Tangent,CC400,,acc,0.7039866901690214,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC400/metrics/acc
+Tangent,CC400,,auc,0.7526686330510522,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC400/metrics/auc
+Tangent,CC400,,balanced_acc,0.7037832956700881,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC400/metrics/balanced_acc
+Tangent,CC400,,sensitivity,0.69347055460263,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC400/metrics/sensitivity
+Tangent,CC400,,specificity,0.7140960367375462,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC400/metrics/specificity
+Tangent,CC400,内折择优单图,ΔAUROC,-0.019782472225495007,,-0.040823513177968965,0.0016172181130910666,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/CC400
+Tangent,Dosenbach160,,acc,0.5979406617742008,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Dosenbach160/metrics/acc
+Tangent,Dosenbach160,,auc,0.6591642695964938,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Dosenbach160/metrics/auc
+Tangent,Dosenbach160,,balanced_acc,0.5981578469009101,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Dosenbach160/metrics/balanced_acc
+Tangent,Dosenbach160,,sensitivity,0.6109682843978071,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Dosenbach160/metrics/sensitivity
+Tangent,Dosenbach160,,specificity,0.5853474094040132,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Dosenbach160/metrics/specificity
+Tangent,Dosenbach160,内折择优单图,ΔAUROC,-0.11328683568005349,,-0.15782371395829187,-0.0654957477947866,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Dosenbach160
+Tangent,EZ,,acc,0.6764240518322691,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/EZ/metrics/acc
+Tangent,EZ,,auc,0.7210720719719805,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/EZ/metrics/auc
+Tangent,EZ,,balanced_acc,0.6757839200097802,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/EZ/metrics/balanced_acc
+Tangent,EZ,,sensitivity,0.6558181145528538,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/EZ/metrics/sensitivity
+Tangent,EZ,,specificity,0.6957497254667067,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/EZ/metrics/specificity
+Tangent,EZ,内折择优单图,ΔAUROC,-0.051379033304566724,,-0.08438597639780372,-0.01818856183104062,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/EZ
+Tangent,Harvard–Oxford,,acc,0.6572705632553985,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Harvard–Oxford/metrics/acc
+Tangent,Harvard–Oxford,,auc,0.7014517004239464,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Harvard–Oxford/metrics/auc
+Tangent,Harvard–Oxford,,balanced_acc,0.6570555269944837,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Harvard–Oxford/metrics/balanced_acc
+Tangent,Harvard–Oxford,,sensitivity,0.6623939730266034,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Harvard–Oxford/metrics/sensitivity
+Tangent,Harvard–Oxford,,specificity,0.6517170809623639,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Harvard–Oxford/metrics/specificity
+Tangent,Harvard–Oxford,内折择优单图,ΔAUROC,-0.07099940485260081,,-0.10515228018088472,-0.03700152663696735,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Harvard–Oxford
+Tangent,ProbabilityMean,,acc,0.7062416861782053,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/ProbabilityMean/metrics/acc
+Tangent,ProbabilityMean,,auc,0.7658080289673768,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/ProbabilityMean/metrics/auc
+Tangent,ProbabilityMean,,balanced_acc,0.7056801272062093,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/ProbabilityMean/metrics/balanced_acc
+Tangent,ProbabilityMean,,sensitivity,0.6596132243635018,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/ProbabilityMean/metrics/sensitivity
+Tangent,ProbabilityMean,,specificity,0.7517470300489169,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/ProbabilityMean/metrics/specificity
+Tangent,ProbabilityMean,内折择优单图,ΔAUROC,-0.0066430763091704925,,-0.023171100715992383,0.010079825798933325,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/ProbabilityMean
+Tangent,Stack,,acc,0.7114944079782732,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Stack/metrics/acc
+Tangent,Stack,,auc,0.7736474265735603,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Stack/metrics/auc
+Tangent,Stack,,balanced_acc,0.7114340167170355,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Stack/metrics/balanced_acc
+Tangent,Stack,,sensitivity,0.7011549456832475,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Stack/metrics/sensitivity
+Tangent,Stack,,specificity,0.7217130877508235,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Stack/metrics/specificity
+Tangent,Stack,内折择优单图,ΔAUROC,0.001196321297013081,,-0.009377076063652534,0.012690275127279051,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/Stack
+Tangent,TT,,acc,0.6487196050624017,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/TT/metrics/acc
+Tangent,TT,,auc,0.6993556574514141,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/TT/metrics/auc
+Tangent,TT,,balanced_acc,0.6480219295646598,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/TT/metrics/balanced_acc
+Tangent,TT,,sensitivity,0.5881572663370666,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/TT/metrics/sensitivity
+Tangent,TT,,specificity,0.7078865927922532,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/TT/metrics/specificity
+Tangent,TT,内折择优单图,ΔAUROC,-0.07309544782513311,,-0.1101631825415844,-0.036012539065991236,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/scores/TT
+Tangent,AAL116 / CC200,,kappa,0.534318227191056,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 CC200/kappa
+Tangent,AAL116 / CC200,,score_r,0.6798099250730232,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 CC200/score_r
+Tangent,AAL116 / CC400,,kappa,0.5403414424591495,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 CC400/kappa
+Tangent,AAL116 / CC400,,score_r,0.6865220827668328,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 CC400/score_r
+Tangent,AAL116 / Dosenbach160,,kappa,0.3132118873594777,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 Dosenbach160/kappa
+Tangent,AAL116 / Dosenbach160,,score_r,0.5201343525024531,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 Dosenbach160/score_r
+Tangent,AAL116 / EZ,,kappa,0.7117974501705872,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 EZ/kappa
+Tangent,AAL116 / EZ,,score_r,0.8484761377365604,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 EZ/score_r
+Tangent,AAL116 / Harvard–Oxford,,kappa,0.46779305505216806,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 Harvard–Oxford/kappa
+Tangent,AAL116 / Harvard–Oxford,,score_r,0.6302199913419544,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 Harvard–Oxford/score_r
+Tangent,AAL116 / TT,,kappa,0.5489453675884481,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 TT/kappa
+Tangent,AAL116 / TT,,score_r,0.6982073734164017,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/AAL116 ~1 TT/score_r
+Tangent,CC200 / CC400,,kappa,0.6703523950200465,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC200 ~1 CC400/kappa
+Tangent,CC200 / CC400,,score_r,0.8811764343917027,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC200 ~1 CC400/score_r
+Tangent,CC200 / Dosenbach160,,kappa,0.3236100533130236,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC200 ~1 Dosenbach160/kappa
+Tangent,CC200 / Dosenbach160,,score_r,0.5491254940106024,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC200 ~1 Dosenbach160/score_r
+Tangent,CC200 / EZ,,kappa,0.5521542880590891,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC200 ~1 EZ/kappa
+Tangent,CC200 / EZ,,score_r,0.6631177001356168,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC200 ~1 EZ/score_r
+Tangent,CC200 / Harvard–Oxford,,kappa,0.5085414987912973,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC200 ~1 Harvard–Oxford/kappa
+Tangent,CC200 / Harvard–Oxford,,score_r,0.5395458653262888,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC200 ~1 Harvard–Oxford/score_r
+Tangent,CC200 / TT,,kappa,0.42323817129167496,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC200 ~1 TT/kappa
+Tangent,CC200 / TT,,score_r,0.5791922056160249,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC200 ~1 TT/score_r
+Tangent,CC400 / Dosenbach160,,kappa,0.32116400106370857,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC400 ~1 Dosenbach160/kappa
+Tangent,CC400 / Dosenbach160,,score_r,0.6220213452426068,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC400 ~1 Dosenbach160/score_r
+Tangent,CC400 / EZ,,kappa,0.549858271318526,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC400 ~1 EZ/kappa
+Tangent,CC400 / EZ,,score_r,0.6891987532405183,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC400 ~1 EZ/score_r
+Tangent,CC400 / Harvard–Oxford,,kappa,0.5062476425882976,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC400 ~1 Harvard–Oxford/kappa
+Tangent,CC400 / Harvard–Oxford,,score_r,0.5233995709653004,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC400 ~1 Harvard–Oxford/score_r
+Tangent,CC400 / TT,,kappa,0.4381950963389605,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC400 ~1 TT/kappa
+Tangent,CC400 / TT,,score_r,0.6012634136555441,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/CC400 ~1 TT/score_r
+Tangent,Dosenbach160 / EZ,,kappa,0.3412418349725955,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/Dosenbach160 ~1 EZ/kappa
+Tangent,Dosenbach160 / EZ,,score_r,0.5297137609723667,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/Dosenbach160 ~1 EZ/score_r
+Tangent,Dosenbach160 / TT,,kappa,0.2973323934255928,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/Dosenbach160 ~1 TT/kappa
+Tangent,Dosenbach160 / TT,,score_r,0.5509683456758805,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/Dosenbach160 ~1 TT/score_r
+Tangent,EZ / TT,,kappa,0.5196624169509786,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/EZ ~1 TT/kappa
+Tangent,EZ / TT,,score_r,0.7161927675708036,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/EZ ~1 TT/score_r
+Tangent,Harvard–Oxford / Dosenbach160,,kappa,0.3224821215733016,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/Harvard–Oxford ~1 Dosenbach160/kappa
+Tangent,Harvard–Oxford / Dosenbach160,,score_r,0.3748865336188948,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/Harvard–Oxford ~1 Dosenbach160/score_r
+Tangent,Harvard–Oxford / EZ,,kappa,0.4950527756366897,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/Harvard–Oxford ~1 EZ/kappa
+Tangent,Harvard–Oxford / EZ,,score_r,0.67813045979307,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/Harvard–Oxford ~1 EZ/score_r
+Tangent,Harvard–Oxford / TT,,kappa,0.5090494073737055,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/Harvard–Oxford ~1 TT/kappa
+Tangent,Harvard–Oxford / TT,,score_r,0.5507664717839753,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pairwise/Harvard–Oxford ~1 TT/score_r
+Tangent,全部图谱,,condition_a,是,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/condition_a
+Tangent,全部图谱,,condition_b,否,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/condition_b
+Tangent,全部图谱,,pass_both,否,,,,535,,,已验证,,task11-noon-1207.json#/task18/main/Tangent/pass_both
+Pearson｜各图谱可用人员,AAL116,,acc,0.6513157894736842,,,,757,,,已验证,,task11-noon-1207.json#/task18/available/AAL116/Pearson/metrics/acc
+Pearson｜各图谱可用人员,AAL116,,auc,0.6863560939594435,,,,757,,,已验证,,task11-noon-1207.json#/task18/available/AAL116/Pearson/metrics/auc
+Pearson｜各图谱可用人员,AAL116,,balanced_acc,0.6498406221042461,,,,757,,,已验证,,task11-noon-1207.json#/task18/available/AAL116/Pearson/metrics/balanced_acc
+Pearson｜各图谱可用人员,AAL116,,sensitivity,0.6228090766823161,,,,757,,,已验证,,task11-noon-1207.json#/task18/available/AAL116/Pearson/metrics/sensitivity
+Pearson｜各图谱可用人员,AAL116,,specificity,0.6768721675261761,,,,757,,,已验证,,task11-noon-1207.json#/task18/available/AAL116/Pearson/metrics/specificity
+Tangent｜各图谱可用人员,AAL116,,acc,0.6671139769954688,,,,757,,,已验证,,task11-noon-1207.json#/task18/available/AAL116/Tangent/metrics/acc
+Tangent｜各图谱可用人员,AAL116,,auc,0.7226611064063707,,,,757,,,已验证,,task11-noon-1207.json#/task18/available/AAL116/Tangent/metrics/auc
+Tangent｜各图谱可用人员,AAL116,,balanced_acc,0.664770408668608,,,,757,,,已验证,,task11-noon-1207.json#/task18/available/AAL116/Tangent/metrics/balanced_acc
+Tangent｜各图谱可用人员,AAL116,,sensitivity,0.6174100156494522,,,,757,,,已验证,,task11-noon-1207.json#/task18/available/AAL116/Tangent/metrics/sensitivity
+Tangent｜各图谱可用人员,AAL116,,specificity,0.7121308016877638,,,,757,,,已验证,,task11-noon-1207.json#/task18/available/AAL116/Tangent/metrics/specificity
+Pearson｜各图谱可用人员,CC200,,acc,0.7066462314504427,,,,753,,,已验证,,task11-noon-1207.json#/task18/available/CC200/Pearson/metrics/acc
+Pearson｜各图谱可用人员,CC200,,auc,0.7474198848106852,,,,753,,,已验证,,task11-noon-1207.json#/task18/available/CC200/Pearson/metrics/auc
+Pearson｜各图谱可用人员,CC200,,balanced_acc,0.7050697969296056,,,,753,,,已验证,,task11-noon-1207.json#/task18/available/CC200/Pearson/metrics/balanced_acc
+Pearson｜各图谱可用人员,CC200,,sensitivity,0.6673708920187794,,,,753,,,已验证,,task11-noon-1207.json#/task18/available/CC200/Pearson/metrics/sensitivity
+Pearson｜各图谱可用人员,CC200,,specificity,0.7427687018404318,,,,753,,,已验证,,task11-noon-1207.json#/task18/available/CC200/Pearson/metrics/specificity
+Tangent｜各图谱可用人员,CC200,,acc,0.71724401240445,,,,753,,,已验证,,task11-noon-1207.json#/task18/available/CC200/Tangent/metrics/acc
+Tangent｜各图谱可用人员,CC200,,auc,0.774587800826138,,,,753,,,已验证,,task11-noon-1207.json#/task18/available/CC200/Tangent/metrics/auc
+Tangent｜各图谱可用人员,CC200,,balanced_acc,0.7147294564748657,,,,753,,,已验证,,task11-noon-1207.json#/task18/available/CC200/Tangent/metrics/balanced_acc
+Tangent｜各图谱可用人员,CC200,,sensitivity,0.6538341158059469,,,,753,,,已验证,,task11-noon-1207.json#/task18/available/CC200/Tangent/metrics/sensitivity
+Tangent｜各图谱可用人员,CC200,,specificity,0.7756247971437846,,,,753,,,已验证,,task11-noon-1207.json#/task18/available/CC200/Tangent/metrics/specificity
+Pearson｜各图谱可用人员,CC400,,acc,0.7127248244183841,,,,724,,,已验证,,task11-noon-1207.json#/task18/available/CC400/Pearson/metrics/acc
+Pearson｜各图谱可用人员,CC400,,auc,0.7534400038866305,,,,724,,,已验证,,task11-noon-1207.json#/task18/available/CC400/Pearson/metrics/auc
+Pearson｜各图谱可用人员,CC400,,balanced_acc,0.712108894290906,,,,724,,,已验证,,task11-noon-1207.json#/task18/available/CC400/Pearson/metrics/balanced_acc
+Pearson｜各图谱可用人员,CC400,,sensitivity,0.6882397457616639,,,,724,,,已验证,,task11-noon-1207.json#/task18/available/CC400/Pearson/metrics/sensitivity
+Pearson｜各图谱可用人员,CC400,,specificity,0.7359780428201481,,,,724,,,已验证,,task11-noon-1207.json#/task18/available/CC400/Pearson/metrics/specificity
+Tangent｜各图谱可用人员,CC400,,acc,0.6946243843065169,,,,724,,,已验证,,task11-noon-1207.json#/task18/available/CC400/Tangent/metrics/acc
+Tangent｜各图谱可用人员,CC400,,auc,0.7701341810497258,,,,724,,,已验证,,task11-noon-1207.json#/task18/available/CC400/Tangent/metrics/auc
+Tangent｜各图谱可用人员,CC400,,balanced_acc,0.6921938604458762,,,,724,,,已验证,,task11-noon-1207.json#/task18/available/CC400/Tangent/metrics/balanced_acc
+Tangent｜各图谱可用人员,CC400,,sensitivity,0.620217388616157,,,,724,,,已验证,,task11-noon-1207.json#/task18/available/CC400/Tangent/metrics/sensitivity
+Tangent｜各图谱可用人员,CC400,,specificity,0.7641703322755954,,,,724,,,已验证,,task11-noon-1207.json#/task18/available/CC400/Tangent/metrics/specificity
+Pearson｜各图谱可用人员,Dosenbach160,,acc,0.5906376745788873,,,,738,,,已验证,,task11-noon-1207.json#/task18/available/Dosenbach160/Pearson/metrics/acc
+Pearson｜各图谱可用人员,Dosenbach160,,auc,0.6526740127107319,,,,738,,,已验证,,task11-noon-1207.json#/task18/available/Dosenbach160/Pearson/metrics/auc
+Pearson｜各图谱可用人员,Dosenbach160,,balanced_acc,0.5903003746556943,,,,738,,,已验证,,task11-noon-1207.json#/task18/available/Dosenbach160/Pearson/metrics/balanced_acc
+Pearson｜各图谱可用人员,Dosenbach160,,sensitivity,0.5806603388446622,,,,738,,,已验证,,task11-noon-1207.json#/task18/available/Dosenbach160/Pearson/metrics/sensitivity
+Pearson｜各图谱可用人员,Dosenbach160,,specificity,0.5999404104667263,,,,738,,,已验证,,task11-noon-1207.json#/task18/available/Dosenbach160/Pearson/metrics/specificity
+Tangent｜各图谱可用人员,Dosenbach160,,acc,0.6302705140160321,,,,738,,,已验证,,task11-noon-1207.json#/task18/available/Dosenbach160/Tangent/metrics/acc
+Tangent｜各图谱可用人员,Dosenbach160,,auc,0.669204864535337,,,,738,,,已验证,,task11-noon-1207.json#/task18/available/Dosenbach160/Tangent/metrics/auc
+Tangent｜各图谱可用人员,Dosenbach160,,balanced_acc,0.6301538946580363,,,,738,,,已验证,,task11-noon-1207.json#/task18/available/Dosenbach160/Tangent/metrics/balanced_acc
+Tangent｜各图谱可用人员,Dosenbach160,,sensitivity,0.6262655158001147,,,,738,,,已验证,,task11-noon-1207.json#/task18/available/Dosenbach160/Tangent/metrics/sensitivity
+Tangent｜各图谱可用人员,Dosenbach160,,specificity,0.6340422735159578,,,,738,,,已验证,,task11-noon-1207.json#/task18/available/Dosenbach160/Tangent/metrics/specificity
+Pearson｜各图谱可用人员,EZ,,acc,0.6530614616010224,,,,755,,,已验证,,task11-noon-1207.json#/task18/available/EZ/Pearson/metrics/acc
+Pearson｜各图谱可用人员,EZ,,auc,0.6854112624056575,,,,755,,,已验证,,task11-noon-1207.json#/task18/available/EZ/Pearson/metrics/auc
+Pearson｜各图谱可用人员,EZ,,balanced_acc,0.6514825627463798,,,,755,,,已验证,,task11-noon-1207.json#/task18/available/EZ/Pearson/metrics/balanced_acc
+Pearson｜各图谱可用人员,EZ,,sensitivity,0.6201486697965571,,,,755,,,已验证,,task11-noon-1207.json#/task18/available/EZ/Pearson/metrics/sensitivity
+Pearson｜各图谱可用人员,EZ,,specificity,0.6828164556962025,,,,755,,,已验证,,task11-noon-1207.json#/task18/available/EZ/Pearson/metrics/specificity
+Tangent｜各图谱可用人员,EZ,,acc,0.6649479493435576,,,,755,,,已验证,,task11-noon-1207.json#/task18/available/EZ/Tangent/metrics/acc
+Tangent｜各图谱可用人员,EZ,,auc,0.7271132641488877,,,,755,,,已验证,,task11-noon-1207.json#/task18/available/EZ/Tangent/metrics/auc
+Tangent｜各图谱可用人员,EZ,,balanced_acc,0.6627398179513084,,,,755,,,已验证,,task11-noon-1207.json#/task18/available/EZ/Tangent/metrics/balanced_acc
+Tangent｜各图谱可用人员,EZ,,sensitivity,0.6174100156494522,,,,755,,,已验证,,task11-noon-1207.json#/task18/available/EZ/Tangent/metrics/sensitivity
+Tangent｜各图谱可用人员,EZ,,specificity,0.7080696202531646,,,,755,,,已验证,,task11-noon-1207.json#/task18/available/EZ/Tangent/metrics/specificity
+Pearson｜各图谱可用人员,Harvard–Oxford,,acc,0.6774821785226528,,,,583,,,已验证,,task11-noon-1207.json#/task18/available/Harvard–Oxford/Pearson/metrics/acc
+Pearson｜各图谱可用人员,Harvard–Oxford,,auc,0.7346108128917621,,,,583,,,已验证,,task11-noon-1207.json#/task18/available/Harvard–Oxford/Pearson/metrics/auc
+Pearson｜各图谱可用人员,Harvard–Oxford,,balanced_acc,0.6773526586706846,,,,583,,,已验证,,task11-noon-1207.json#/task18/available/Harvard–Oxford/Pearson/metrics/balanced_acc
+Pearson｜各图谱可用人员,Harvard–Oxford,,sensitivity,0.6738485659449085,,,,583,,,已验证,,task11-noon-1207.json#/task18/available/Harvard–Oxford/Pearson/metrics/sensitivity
+Pearson｜各图谱可用人员,Harvard–Oxford,,specificity,0.6808567513964607,,,,583,,,已验证,,task11-noon-1207.json#/task18/available/Harvard–Oxford/Pearson/metrics/specificity
+Tangent｜各图谱可用人员,Harvard–Oxford,,acc,0.6567872264281523,,,,583,,,已验证,,task11-noon-1207.json#/task18/available/Harvard–Oxford/Tangent/metrics/acc
+Tangent｜各图谱可用人员,Harvard–Oxford,,auc,0.7064690477102212,,,,583,,,已验证,,task11-noon-1207.json#/task18/available/Harvard–Oxford/Tangent/metrics/auc
+Tangent｜各图谱可用人员,Harvard–Oxford,,balanced_acc,0.6565538074006851,,,,583,,,已验证,,task11-noon-1207.json#/task18/available/Harvard–Oxford/Tangent/metrics/balanced_acc
+Tangent｜各图谱可用人员,Harvard–Oxford,,sensitivity,0.6553185737842294,,,,583,,,已验证,,task11-noon-1207.json#/task18/available/Harvard–Oxford/Tangent/metrics/sensitivity
+Tangent｜各图谱可用人员,Harvard–Oxford,,specificity,0.6577890410171408,,,,583,,,已验证,,task11-noon-1207.json#/task18/available/Harvard–Oxford/Tangent/metrics/specificity
+Pearson｜各图谱可用人员,TT,,acc,0.6772822063729764,,,,710,,,已验证,,task11-noon-1207.json#/task18/available/TT/Pearson/metrics/acc
+Pearson｜各图谱可用人员,TT,,auc,0.7103228112121261,,,,710,,,已验证,,task11-noon-1207.json#/task18/available/TT/Pearson/metrics/auc
+Pearson｜各图谱可用人员,TT,,balanced_acc,0.6761221778386706,,,,710,,,已验证,,task11-noon-1207.json#/task18/available/TT/Pearson/metrics/balanced_acc
+Pearson｜各图谱可用人员,TT,,sensitivity,0.6556754044901544,,,,710,,,已验证,,task11-noon-1207.json#/task18/available/TT/Pearson/metrics/sensitivity
+Pearson｜各图谱可用人员,TT,,specificity,0.6965689511871869,,,,710,,,已验证,,task11-noon-1207.json#/task18/available/TT/Pearson/metrics/specificity
+Tangent｜各图谱可用人员,TT,,acc,0.6702002911879692,,,,710,,,已验证,,task11-noon-1207.json#/task18/available/TT/Tangent/metrics/acc
+Tangent｜各图谱可用人员,TT,,auc,0.7198662857192669,,,,710,,,已验证,,task11-noon-1207.json#/task18/available/TT/Tangent/metrics/auc
+Tangent｜各图谱可用人员,TT,,balanced_acc,0.6679642327065496,,,,710,,,已验证,,task11-noon-1207.json#/task18/available/TT/Tangent/metrics/balanced_acc
+Tangent｜各图谱可用人员,TT,,sensitivity,0.6207864041138844,,,,710,,,已验证,,task11-noon-1207.json#/task18/available/TT/Tangent/metrics/sensitivity
+Tangent｜各图谱可用人员,TT,,specificity,0.7151420612992148,,,,710,,,已验证,,task11-noon-1207.json#/task18/available/TT/Tangent/metrics/specificity

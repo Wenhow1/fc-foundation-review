@@ -1,0 +1,148 @@
+{
+  "template_and_source_sha256": {
+    "brainnetome.csv": "d0b7eed989dda29be207c88824c89b7d6410f651331a8a26dd2272c9963b40a9",
+    "Schaefer2018_400Parcels_7Networks_order_FSLMNI152_2mm.Centroid_RAS.csv": "4207656a0c8855a824f8fb92681204a8368e8a9dd964b066501136c60ecd1d21",
+    "Tian_names.txt": "f8dc7acae3483952d41d49b9145b4d13c5bc28da1c410114a561a5efda55db8c",
+    "Tian_cog.txt": "a9c883e231a0e07ed36ebb73c2ea4deaf32d4de4b874d84e6fd6dc7e3d9d5828",
+    "BN_Atlas_246_2mm.nii.gz": "fe5f69ed40875ad88687fe53302391c0b24a87fa6145bf72b2377e49521c65a5",
+    "BN_Atlas_246_LUT.txt": "bcb4736d96770002f820cffe3770f222d91d683a805fd5426758d4bbd600462e",
+    "derived/Schaefer116/atlas_label_keys.tsv": "ca250aa681c4ef785cd1c1313da5d9f3656084e445eb2a7b6448e37ee13aee62",
+    "Schaefer2018_100Parcels_7Networks_order_Tian_Subcortex_S1_3T.dlabel.nii": "8a2890868496665c2de6d01bed512097543ac9c1d9b3dd623d9011084b675e47",
+    "derived/Schaefer116/A01_fc_row_to_atlas.tsv": "4f64a1e005faf7236149b382605f69e86c972e72468a15a9a36966c804e6f12d",
+    "CIFTI_original_labels/A01/7da44591f927af2f8eea2a8762f22c18a025864c9f2cac7e8eee8cf22661a025.json": "9e6be7e295f8af968f6d96f90969b98f4df3ecb554dcb932dd527930aea7487d",
+    "CIFTI_original_labels/A01/05b8bbd5fca0c1c3658d7823821f8ec0737910a9fc7c6e4e386fff861e9d9ce9.json": "ad6f7c108c8edd8a2ad2b4f6e790a8f82814a8a2a0c9b57882002aef157709a3",
+    "CIFTI_original_labels/A01/994c95e4e6c30ea4508ca145e683c6d5e112bb027ac4b034a4281dd247331685.json": "c3fa29d02cdedfdc22e8b421c0f889d08d0dcf069a59d6eac1e5437be6c7cc46",
+    "CIFTI_original_labels/A01/4dfbbd07cbf8c0bb1d8fb5a50f668a518f27ae31edceb0beb0b9fa30f8ce6a07.json": "8ee677f31f43d950804565b8dfb94e2efeaa2f353828237fe52bd4c408af88cc",
+    "CIFTI_original_labels/A01/e3c60b069f3b7826305be43807f0b55ca029e86e0ea465bdea0cf770f15fef27.json": "01ec7fbe6ff633f0c2155cc978093f4603b5aeef28e57ad6e42ddb9f9e405130",
+    "derived/Schaefer116/A02_fc_row_to_atlas.tsv": "4f64a1e005faf7236149b382605f69e86c972e72468a15a9a36966c804e6f12d",
+    "CIFTI_original_labels/A02/7da44591f927af2f8eea2a8762f22c18a025864c9f2cac7e8eee8cf22661a025.json": "11db1530169480c4d2d3ee76b50c530cbfd379cfcb2578e8b8aeabfb0575dbb5",
+    "CIFTI_original_labels/A02/05b8bbd5fca0c1c3658d7823821f8ec0737910a9fc7c6e4e386fff861e9d9ce9.json": "65656abb6d453578ab97a35071f2e2caa867b1a9cb00d1f955175647681b9b5f",
+    "CIFTI_original_labels/A02/994c95e4e6c30ea4508ca145e683c6d5e112bb027ac4b034a4281dd247331685.json": "cb84034b9b3503c386d422041c04e0d47ec846a386dd0337abcd5adae92a4279",
+    "CIFTI_original_labels/A02/4dfbbd07cbf8c0bb1d8fb5a50f668a518f27ae31edceb0beb0b9fa30f8ce6a07.json": "b7929dade53eb7b7e14eb6e944483daad94f0f73e704f9fda90fc6f844e93230",
+    "CIFTI_original_labels/A02/e3c60b069f3b7826305be43807f0b55ca029e86e0ea465bdea0cf770f15fef27.json": "4bc63f8dc36fa3cacd22826b17b31a9ed66afae112296fae3985e3f4a6e2ce68",
+    "derived/BN246/atlas_label_keys.tsv": "959319e6643c4d15bf65d28c3a0bf57af319fc82583bfe0547a60d731ec62773",
+    "fsaverage.BN_Atlas.32k_fs_LR_246regions.dlabel.nii": "73b522e7ba34ec169848c69e133023b3498312f9ec96a08f6b8bbf0023d7c65f",
+    "BNA246_region_names_positions.txt": "444ae06de9496b826089e9440bb51e4277a580a595e4ef438ed1b4d7d35efebc",
+    "BNA246_region_names_short.txt": "90fcc52e23e1af4f88da76f128f616ddae999a3b57e59abea39c0631b9f496da",
+    "derived/BN246/A01_fc_row_to_atlas.tsv": "d2ef788ea57586fa9a0524bf857a699f01457f9b305643b32fb8855f44e5196d",
+    "derived/BN246/A02_fc_row_to_atlas.tsv": "d2ef788ea57586fa9a0524bf857a699f01457f9b305643b32fb8855f44e5196d",
+    "derived/Gordon349/atlas_label_keys.tsv": "a2dfe851d4569e040ca188d62ddc173187e5510f7545941da96f8f8a97f40232",
+    "Gordon333.32k_fs_LR_Tian_Subcortex_S1.dlabel.nii": "ae87277812fce9baf5dc21ffc140fc6a3f3fb28e1f83c1aca85f2722586af2c9",
+    "derived/Gordon349/A01_fc_row_to_atlas.tsv": "629a03de7a210b8da413dc448bd720917b9c58ba527b22acbfa6c3d949f8fea5",
+    "derived/Gordon349/A02_fc_row_to_atlas.tsv": "629a03de7a210b8da413dc448bd720917b9c58ba527b22acbfa6c3d949f8fea5",
+    "derived/Glasser379/atlas_label_keys.tsv": "e637dae3566a5f5c2399cbfc8bfbe9baecd22556d4054bfb0baaedee19ef23ad",
+    "Q1-Q6_RelatedValidation210.CorticalAreas_dil_Final_Final_Areas_Group_Colors_with_Atlas_ROIs2.32k_fs_LR.dlabel.nii": "00c594b7c845a3e963e6004d683ef168709e548d8642976cdf71b36584b20e5e",
+    "derived/Glasser379/A01_fc_row_to_atlas.tsv": "cc8afde3f5a9d687c843c2143b84b81401b41db2151812ed45503c2e6299c8fe",
+    "derived/Glasser379/A02_fc_row_to_atlas.tsv": "cc8afde3f5a9d687c843c2143b84b81401b41db2151812ed45503c2e6299c8fe",
+    "derived/Schaefer416/atlas_label_keys.tsv": "97efab89be3ee7ce0ca1ac663124245cadcb24c3a69bad0fe57f161fbb28dd94",
+    "Schaefer2018_400Parcels_7Networks_order_Tian_Subcortex_S1.dlabel.nii": "43e2029bfa1928dba3e11f411d5520f5b203e6bc5aaa4430d8b34168b86949c7",
+    "Schaefer2018_400Parcels_7Networks_Tian_Subcortex_S1_3T_positions.txt": "734c84cfcc8d11236fd4532af604492a6b19778df944ca9d85fee0c7cf826205",
+    "Schaefer2018_400Parcels_7Networks_Tian_Subcortex_S1_3T_region_names_short.txt": "9783a229648db862ae04ec0dff1b63d0c4744356ee7ff68642a93d71ce505f94",
+    "derived/Schaefer416/A01_fc_row_to_atlas.tsv": "45730638f6a8e0f590044623c7defc9fc390f6cf962f33b1ba7dc1812ec42bea",
+    "derived/Schaefer416/A02_fc_row_to_atlas.tsv": "45730638f6a8e0f590044623c7defc9fc390f6cf962f33b1ba7dc1812ec42bea"
+  },
+  "restored_vs_adopted": {
+    "A01_BN246": {
+      "max_mm": 1.5074688130181078,
+      "median_mm": 0.5521984191425893,
+      "gt5": 0
+    },
+    "A02_BN246": {
+      "max_mm": 1.5074688130181078,
+      "median_mm": 0.5521984191425893,
+      "gt5": 0
+    },
+    "A01_Schaefer416": {
+      "max_mm": 9.145054057206961,
+      "median_mm": 2.8809086992883532,
+      "gt5": 44
+    },
+    "A02_Schaefer416": {
+      "max_mm": 9.145054057206961,
+      "median_mm": 2.8809086992883532,
+      "gt5": 44
+    }
+  },
+  "seed": 11,
+  "generator": "NumPy PCG64 reset separately per row table, source row for target row; permutation hashed as one decimal 1-based source row plus LF per line",
+  "controls": {
+    "A01_Schaefer116": {
+      "source_sha256": "4412babb8416f7883ef7804a476f3ae1bfea76a0cfc96cf4d8d41a6054a63aed",
+      "table_sha256": "2cd6145c2d7fef2e72272ddcec779d1c51740952be58bee536a4408deb6b17c3",
+      "unchanged_rows": 0,
+      "permutation_sha256": "7e1f5970cd6ef09eca6b5e172bae4f0116baba48dc74846a2fff21555c7cbbf4"
+    },
+    "A02_Schaefer116": {
+      "source_sha256": "89554b2fd8d4fe8fa991fe5fb933a8af2489444fce446548d7272cdafee35f4f",
+      "table_sha256": "2cd6145c2d7fef2e72272ddcec779d1c51740952be58bee536a4408deb6b17c3",
+      "unchanged_rows": 0,
+      "permutation_sha256": "7e1f5970cd6ef09eca6b5e172bae4f0116baba48dc74846a2fff21555c7cbbf4"
+    },
+    "A01_BN246": {
+      "source_sha256": "dfbf439ec1327cf340c417c0c7091d90a71bcfbb9774a5343c8a4e7b157c9c3a",
+      "table_sha256": "5c3626c47ed614365872bcb2b89d3e4b99cbb8c93762fc13a5da0c6b13860479",
+      "unchanged_rows": 1,
+      "permutation_sha256": "dae4df0fc7a7de3fdc35ba06912f0026acc7caa412ce0e2e733c078be8058eec"
+    },
+    "A02_BN246": {
+      "source_sha256": "7bda438f967e951c32fb19f15436cb6987667fad94c4da5003eb84bbc4dba0c8",
+      "table_sha256": "5c3626c47ed614365872bcb2b89d3e4b99cbb8c93762fc13a5da0c6b13860479",
+      "unchanged_rows": 1,
+      "permutation_sha256": "dae4df0fc7a7de3fdc35ba06912f0026acc7caa412ce0e2e733c078be8058eec"
+    },
+    "A01_Gordon349": {
+      "source_sha256": "db4803eaf9cd37d13676d2e21a6933e277c736320789f4c7d0a6caa1e16aa14f",
+      "table_sha256": "e5278ef046e973e444f4b8d509b1ad97a1255ec8cdf1618c0bd8a700b875e93d",
+      "unchanged_rows": 0,
+      "permutation_sha256": "2dbb5a763f300dc40207950ace111967b826e4f3b6fb41af02d9195e12e08e99"
+    },
+    "A02_Gordon349": {
+      "source_sha256": "e70aec6125aacb531ce4dd3c13f0138ba36afe8afd5540264a91e6896f0b6ddc",
+      "table_sha256": "e5278ef046e973e444f4b8d509b1ad97a1255ec8cdf1618c0bd8a700b875e93d",
+      "unchanged_rows": 0,
+      "permutation_sha256": "2dbb5a763f300dc40207950ace111967b826e4f3b6fb41af02d9195e12e08e99"
+    },
+    "A01_Glasser379": {
+      "source_sha256": "676818ec8734aaa946b2342ac329664e41ccd56e16cc6037e6bb34d52bd58cf5",
+      "table_sha256": "dfc6b38bf740dffbd48314e1e59cc105082be1dc626594e5b0488e4b89a6023a",
+      "unchanged_rows": 1,
+      "permutation_sha256": "beda04437740ece4f23505340f94b65162babcec9c5a854cfaa993d787399a7b"
+    },
+    "A02_Glasser379": {
+      "source_sha256": "9de48f8ba3f41d1d0feacc07fc0bb1f743ee1b1bad2ac60bad8745ceaa11fd86",
+      "table_sha256": "dfc6b38bf740dffbd48314e1e59cc105082be1dc626594e5b0488e4b89a6023a",
+      "unchanged_rows": 1,
+      "permutation_sha256": "beda04437740ece4f23505340f94b65162babcec9c5a854cfaa993d787399a7b"
+    },
+    "A01_Schaefer416": {
+      "source_sha256": "5457b109df817fc7b88ad67ebefabe3c93a7f8291473ae562c9c8f229cf126a8",
+      "table_sha256": "961a6adc7062e8b05137ed7107c0ff43522d619f867c0ae78b0473afb2704632",
+      "unchanged_rows": 4,
+      "permutation_sha256": "81966d6f1f063fd9d7f57d0bc290148d37e51ba5f88fa4dfe94fc0f596f057b2"
+    },
+    "A02_Schaefer416": {
+      "source_sha256": "c166c9f1270477ab583c27c0bbeaf9365ccf192f72b15c617cf708a4dea12bd7",
+      "table_sha256": "961a6adc7062e8b05137ed7107c0ff43522d619f867c0ae78b0473afb2704632",
+      "unchanged_rows": 4,
+      "permutation_sha256": "81966d6f1f063fd9d7f57d0bc290148d37e51ba5f88fa4dfe94fc0f596f057b2"
+    },
+    "ABIDE_AAL116": {
+      "source_sha256": "3473987ae6707fe8c760395ff1957f97e70874f8e75ab914d1ac352e34ca0395",
+      "table_sha256": "5dcb6ac96eec7f7d2137952f167937cea834a985562bc762614c3142e6af7f82",
+      "unchanged_rows": 0,
+      "permutation_sha256": "7e1f5970cd6ef09eca6b5e172bae4f0116baba48dc74846a2fff21555c7cbbf4"
+    },
+    "ABIDE_CC200": {
+      "source_sha256": "d00c158bceb1cb0a03340404b433116ba34f76cc1ae48ec87865b3117cb6461c",
+      "table_sha256": "596606747a8ebe58276ce705381c832f1b130a65fd62ec37b1849d9d65db53b4",
+      "unchanged_rows": 1,
+      "permutation_sha256": "426a0e6f5fd31c48560fbc9e3e883542e1bd402d3c5152e6a06125a0b07d1bc9"
+    },
+    "ABIDE_Glasser360": {
+      "source_sha256": "c46f68654aa970464f5e62903da7d32f179d02f76c0a18775f32ad85472c609c",
+      "table_sha256": "235c92e4121767e8e07d9082fc3713eb6cd72a80573519cb39c577d08faf02c0",
+      "unchanged_rows": 1,
+      "permutation_sha256": "60bbf3e634fc09c37e8074e918eac93f94c70131eb100982198b13e618f2fe0c"
+    }
+  }
+}

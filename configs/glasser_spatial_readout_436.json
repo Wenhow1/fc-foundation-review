@@ -1,0 +1,6 @@
+{
+  "source_result_sha256": "9bd60f2759cdce6fabaf585afc43e78dec3dba8925ca8496ccc691745fbe13c8",
+  "blocks_sha256": "22dcff3ea3032c219338b99f30788ea1350ed76f99b449d2e5ea4954a27e7604",
+  "readouts": "K=24,48,96 on a fixed atlas-only hierarchy. Begin with CAB-NP network by hemisphere. Split the largest remaining block at its median along the first principal axis of its MNI centroids; tie-break by ABIDE row. Pool nodes equally within each block and flatten. No feature or diagnosis informs block construction.",
+  "comparisons": "Five-fold mean AUROC minus full ROI flatten, paired 95% intervals using the original 2000 fold-by-diagnosis stratified draws. Reuse archived predictions for K=1,12,360. No prespecified acceptable loss margin."
+}

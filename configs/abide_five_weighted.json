@@ -1,0 +1,14 @@
+{
+  "split_sha256": "a8d2ab02c5a193d18f83cc6bd9fc43b6805478d915035475b7ceb5d3a71f5df0",
+  "subjects": 436,
+  "atlas_order": ["AAL116","CC200","Power264","Power300","Glasser360"],
+  "readout_seeds": [11,23,37],
+  "inner_folds": 3,
+  "inner_seed": 20261111,
+  "C": 1.0,
+  "objective": "Mean inner out-of-fold binary log loss across subjects and three frozen readouts, one shared simplex vector per outer fold; equal initial weights, no atlas preference",
+  "solver": "SLSQP",
+  "ftol": 1e-8,
+  "eps": 0.00005,
+  "maxiter": 100
+}

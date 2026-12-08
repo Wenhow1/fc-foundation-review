@@ -1,0 +1,372 @@
+﻿cohort,model,reference,metric,value,seed_sd,ci_low,ci_high,n_people,n_seeds,registered,status,detail,source
+ASD UM_1 + YALE,B,,AUROC,0.8004166666666667,0.002211549348496065,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd
+ASD UM_1 + YALE,B,,ACC@0.5,0.69375,0.016535945694153675,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd
+ASD UM_1 + YALE,B,,平衡准确率,0.69375,0.016535945694153675,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd
+ASD UM_1 + YALE,B,,敏感度,0.7541666666666668,0.026020824993326672,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd
+ASD UM_1 + YALE,B,,特异度,0.6333333333333333,0.014433756729740658,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd
+ADHD OHSU + NI,B,,AUROC,0.6352357320099256,0.00212010018494232,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd
+ADHD OHSU + NI,B,,ACC@0.5,0.5800524934383202,0.009092130223458658,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd
+ADHD OHSU + NI,B,,平衡准确率,0.5824234904880066,0.009097206474824173,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd
+ADHD OHSU + NI,B,,敏感度,0.6827956989247311,0.00931210111596176,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd
+ADHD OHSU + NI,B,,特异度,0.4820512820512821,0.00888231183368655,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd
+ADHD NYU,B,,AUROC,0.5713420961604981,0.0009110734826057161,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu
+ADHD NYU,B,,ACC@0.5,0.5478395061728395,0.0026729179129149462,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu
+ADHD NYU,B,,平衡准确率,0.550415081286752,0.0027304831206929826,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu
+ADHD NYU,B,,敏感度,0.5225988700564972,0.004892798891437558,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu
+ADHD NYU,B,,特异度,0.5782312925170068,0.005891329277445167,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu
+SZ COBRE,B,,AUROC,0.6837606837606837,0.0063656568141420575,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla
+SZ COBRE,B,,ACC@0.5,0.6929133858267716,0.023622047244094446,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla
+SZ COBRE,B,,平衡准确率,0.6888888888888888,0.02738502752658905,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla
+SZ COBRE,B,,敏感度,0.6666666666666666,0.04839637458506891,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla
+SZ COBRE,B,,特异度,0.7111111111111111,0.007698003589194995,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla
+ASD 强制 CC200 × 未见站点,B,,AUROC,0.796875,,,,156,1,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/B/asd-cc
+ASD 强制 CC200 × 未见站点,B,,ACC@0.5,0.6923076923076923,,,,156,1,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/B/asd-cc
+ASD 强制 CC200 × 未见站点,B,,平衡准确率,0.694078947368421,,,,156,1,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/B/asd-cc
+ASD 强制 CC200 × 未见站点,B,,敏感度,0.7631578947368421,,,,156,1,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/B/asd-cc
+ASD 强制 CC200 × 未见站点,B,,特异度,0.625,,,,156,1,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/B/asd-cc
+ASD UM_1 + YALE,C2 去 SimSiam,,AUROC,0.7801562499999999,0.04384086546106271,,,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd
+ASD UM_1 + YALE,C2 去 SimSiam,,ACC@0.5,0.690625,0.016535945694153717,,,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd
+ASD UM_1 + YALE,C2 去 SimSiam,,平衡准确率,0.690625,0.016535945694153717,,,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd
+ASD UM_1 + YALE,C2 去 SimSiam,,敏感度,0.7437499999999999,0.02975595178559521,,,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd
+ASD UM_1 + YALE,C2 去 SimSiam,,特异度,0.6375,0.020412414523193124,,,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd
+ADHD OHSU + NI,C2 去 SimSiam,,AUROC,0.6319478908188585,0.0073620365752589565,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd
+ADHD OHSU + NI,C2 去 SimSiam,,ACC@0.5,0.5649606299212598,0.025209150541074216,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd
+ADHD OHSU + NI,C2 去 SimSiam,,平衡准确率,0.5681141439205954,0.02352352085094317,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd
+ADHD OHSU + NI,C2 去 SimSiam,,敏感度,0.7016129032258064,0.04838709677419356,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd
+ADHD OHSU + NI,C2 去 SimSiam,,特异度,0.4346153846153847,0.09514859136040756,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd
+ADHD NYU,C2 去 SimSiam,,AUROC,0.5857186094776894,0.021524917141477286,,,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu
+ADHD NYU,C2 去 SimSiam,,ACC@0.5,0.5613425925925926,0.024314739593501125,,,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu
+ADHD NYU,C2 去 SimSiam,,平衡准确率,0.5583059494984435,0.012598188241720794,,,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu
+ADHD NYU,C2 去 SimSiam,,敏感度,0.5911016949152542,0.14271129406598596,,,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu
+ADHD NYU,C2 去 SimSiam,,特异度,0.5255102040816326,0.11914476114378908,,,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu
+SZ COBRE,C2 去 SimSiam,,AUROC,0.6788461538461539,0.04241168261019295,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla
+SZ COBRE,C2 去 SimSiam,,ACC@0.5,0.6594488188976378,0.05393365508670478,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla
+SZ COBRE,C2 去 SimSiam,,平衡准确率,0.6453205128205128,0.07528530728420713,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla
+SZ COBRE,C2 去 SimSiam,,敏感度,0.5673076923076923,0.20016019225635892,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla
+SZ COBRE,C2 去 SimSiam,,特异度,0.7233333333333334,0.060979656595609985,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla
+ASD UM_1 + YALE,C2 不含偏离种子 s13,,AUROC,0.8020312500000001,0.0034552100605462523,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd
+ASD UM_1 + YALE,C2 不含偏离种子 s13,,ACC@0.5,0.6979166666666666,0.009547032697824682,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd
+ASD UM_1 + YALE,C2 不含偏离种子 s13,,平衡准确率,0.6979166666666666,0.009547032697824682,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd
+ASD UM_1 + YALE,C2 不含偏离种子 s13,,敏感度,0.7583333333333333,0.007216878364870297,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd
+ASD UM_1 + YALE,C2 不含偏离种子 s13,,特异度,0.6375,0.024999999999999967,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd
+ADHD OHSU + NI,C2 不含偏离种子 s13,,AUROC,0.6355665839536807,0.0016521906001189372,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd
+ADHD OHSU + NI,C2 不含偏离种子 s13,,ACC@0.5,0.5774278215223098,0.004546065111729328,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd
+ADHD OHSU + NI,C2 不含偏离种子 s13,,平衡准确率,0.5797353184449958,0.00444115591684326,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd
+ADHD OHSU + NI,C2 不含偏离种子 s13,,敏感度,0.6774193548387096,0.0,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd
+ADHD OHSU + NI,C2 不含偏离种子 s13,,特异度,0.4820512820512821,0.00888231183368655,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd
+ADHD NYU,C2 不含偏离种子 s13,,AUROC,0.5749740574195781,0.0015200964918062033,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu
+ADHD NYU,C2 不含偏离种子 s13,,ACC@0.5,0.5493827160493827,0.0053458358258298925,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu
+ADHD NYU,C2 不含偏离种子 s13,,平衡准确率,0.5524040124524386,0.005392064084441298,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu
+ADHD NYU,C2 不含偏离种子 s13,,敏感度,0.519774011299435,0.004892798891437557,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu
+ADHD NYU,C2 不含偏离种子 s13,,特异度,0.5850340136054423,0.005891329277445167,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu
+SZ COBRE,C2 不含偏离种子 s13,,AUROC,0.7000000000000001,0.0036352427894250712,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla
+SZ COBRE,C2 不含偏离种子 s13,,ACC@0.5,0.6850393700787402,0.020832687488697526,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla
+SZ COBRE,C2 不含偏离种子 s13,,平衡准确率,0.6822222222222222,0.01820437581206757,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla
+SZ COBRE,C2 不含偏离种子 s13,,敏感度,0.6666666666666666,0.029375485224075914,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla
+SZ COBRE,C2 不含偏离种子 s13,,特异度,0.6977777777777777,0.04073400617738523,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla
+ASD UM_1 + YALE,C3 一层,,AUROC,0.7958854166666667,0.0031728113355246074,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd
+ASD UM_1 + YALE,C3 一层,,ACC@0.5,0.6854166666666667,0.009547032697824634,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd
+ASD UM_1 + YALE,C3 一层,,平衡准确率,0.6854166666666667,0.009547032697824634,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd
+ASD UM_1 + YALE,C3 一层,,敏感度,0.7583333333333333,0.014433756729740658,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd
+ASD UM_1 + YALE,C3 一层,,特异度,0.6125,0.012500000000000011,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd
+ADHD OHSU + NI,C3 一层,,AUROC,0.6373862696443342,0.0026763754652379093,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd
+ADHD OHSU + NI,C3 一层,,ACC@0.5,0.5774278215223098,0.009092130223458656,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd
+ADHD OHSU + NI,C3 一层,,平衡准确率,0.5796112489660876,0.009097206474824107,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd
+ADHD OHSU + NI,C3 一层,,敏感度,0.6720430107526881,0.009312101115961698,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd
+ADHD OHSU + NI,C3 一层,,特异度,0.4871794871794872,0.00888231183368655,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd
+ADHD NYU,C3 一层,,AUROC,0.5676236596333448,0.003150122033913319,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu
+ADHD NYU,C3 一层,,ACC@0.5,0.5509259259259259,0.008018753738744838,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu
+ADHD NYU,C3 一层,,平衡准确率,0.5526634382566585,0.008836993916167784,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu
+ADHD NYU,C3 一层,,敏感度,0.5338983050847458,0.0,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu
+ADHD NYU,C3 一层,,特异度,0.5714285714285714,0.0176739878323355,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu
+SZ COBRE,C3 一层,,AUROC,0.6964957264957264,0.011528010461598195,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla
+SZ COBRE,C3 一层,,ACC@0.5,0.6561679790026246,0.025311419320191503,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla
+SZ COBRE,C3 一层,,平衡准确率,0.6617094017094017,0.0214303350244288,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla
+SZ COBRE,C3 一层,,敏感度,0.6923076923076922,1.3597399555105182e-16,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla
+SZ COBRE,C3 一层,,特异度,0.6311111111111111,0.04286067004885762,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla
+ASD UM_1 + YALE,C3-half,,AUROC,0.8028124999999999,0.0031366968593569762,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd
+ASD UM_1 + YALE,C3-half,,ACC@0.5,0.6854166666666667,0.0036084391824351483,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd
+ASD UM_1 + YALE,C3-half,,平衡准确率,0.6854166666666667,0.0036084391824351483,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd
+ASD UM_1 + YALE,C3-half,,敏感度,0.75,0.012499999999999956,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd
+ASD UM_1 + YALE,C3-half,,特异度,0.6208333333333333,0.007216878364870297,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd
+ADHD OHSU + NI,C3-half,,AUROC,0.6385442514474772,0.002305601301036615,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd
+ADHD OHSU + NI,C3-half,,ACC@0.5,0.5905511811023622,0.0,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd
+ADHD OHSU + NI,C3-half,,平衡准确率,0.5928039702233251,0.00021489464113765355,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd
+ADHD OHSU + NI,C3-half,,敏感度,0.6881720430107526,0.009312101115961762,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd
+ADHD OHSU + NI,C3-half,,特异度,0.49743589743589745,0.00888231183368652,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd
+ADHD NYU,C3-half,,AUROC,0.5685460624927937,0.004086661731453297,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu
+ADHD NYU,C3-half,,ACC@0.5,0.5462962962962963,0.00462962962962965,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu
+ADHD NYU,C3-half,,平衡准确率,0.5487144010146432,0.00512641065701989,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu
+ADHD NYU,C3-half,,敏感度,0.5225988700564972,0.004892798891437558,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu
+ADHD NYU,C3-half,,特异度,0.5748299319727891,0.011782658554890335,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu
+SZ COBRE,C3-half,,AUROC,0.6979487179487179,0.002307692307692344,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla
+SZ COBRE,C3-half,,ACC@0.5,0.6745406824146981,0.0253114193201915,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla
+SZ COBRE,C3-half,,平衡准确率,0.6762820512820514,0.023113574882582033,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla
+SZ COBRE,C3-half,,敏感度,0.6858974358974358,0.01110288979210815,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla
+SZ COBRE,C3-half,,特异度,0.6666666666666666,0.035276684147527874,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla
+ASD UM_1 + YALE,C3ns-half,,AUROC,0.8040234375,0.0014898473687903898,,,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd
+ASD UM_1 + YALE,C3ns-half,,ACC@0.5,0.7,0.005103103630798315,,,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd
+ASD UM_1 + YALE,C3ns-half,,平衡准确率,0.7,0.005103103630798315,,,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd
+ASD UM_1 + YALE,C3ns-half,,敏感度,0.74375,0.016137430609197558,,,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd
+ASD UM_1 + YALE,C3ns-half,,特异度,0.65625,0.012500000000000011,,,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd
+ADHD OHSU + NI,C3ns-half,,AUROC,0.6385856079404466,0.0014254497882228649,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd
+ADHD OHSU + NI,C3ns-half,,ACC@0.5,0.5866141732283464,0.004546065111729328,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd
+ADHD OHSU + NI,C3ns-half,,平衡准确率,0.5890818858560795,0.00444115591684326,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd
+ADHD OHSU + NI,C3ns-half,,敏感度,0.6935483870967742,0.0,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd
+ADHD OHSU + NI,C3ns-half,,特异度,0.48461538461538467,0.00888231183368655,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd
+ADHD NYU,C3ns-half,,AUROC,0.5731796956070563,0.0016744002900443205,,,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu
+ADHD NYU,C3ns-half,,ACC@0.5,0.5543981481481481,0.002314814814814825,,,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu
+ADHD NYU,C3ns-half,,平衡准确率,0.5582194742303701,0.002016159949012727,,,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu
+ADHD NYU,C3ns-half,,敏感度,0.5169491525423728,0.006919462550234993,,,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu
+ADHD NYU,C3ns-half,,特异度,0.5994897959183674,0.005102040816326536,,,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu
+SZ COBRE,C3ns-half,,AUROC,0.7260897435897437,0.007764264582983607,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla
+SZ COBRE,C3ns-half,,ACC@0.5,0.6732283464566929,0.01981583841278412,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla
+SZ COBRE,C3ns-half,,平衡准确率,0.6739423076923077,0.016646396286104932,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla
+SZ COBRE,C3ns-half,,敏感度,0.6778846153846154,0.009615384615384581,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla
+SZ COBRE,C3ns-half,,特异度,0.6699999999999999,0.03506607519568777,,,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla
+ASD UM_1 + YALE,J4 半学习率,,AUROC,0.793203125,0.0007733980419227895,,,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd
+ASD UM_1 + YALE,J4 半学习率,,ACC@0.5,0.675,0.0,,,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd
+ASD UM_1 + YALE,J4 半学习率,,平衡准确率,0.675,0.0,,,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd
+ASD UM_1 + YALE,J4 半学习率,,敏感度,0.74375,0.008838834764831813,,,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd
+ASD UM_1 + YALE,J4 半学习率,,特异度,0.60625,0.00883883476483189,,,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd
+ADHD OHSU + NI,J4 半学习率,,AUROC,0.6397022332506204,0.0017546073974852461,,,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd
+ADHD OHSU + NI,J4 半学习率,,ACC@0.5,0.6023622047244095,0.005567769930602726,,,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd
+ADHD OHSU + NI,J4 半学习率,,平衡准确率,0.6042803970223325,0.0057024740418270695,,,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd
+ADHD OHSU + NI,J4 半学习率,,敏感度,0.685483870967742,0.011404948083654061,,,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd
+ADHD OHSU + NI,J4 半学习率,,特异度,0.5230769230769231,0.0,,,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd
+ADHD NYU,J4 半学习率,,AUROC,0.5783465928744379,0.000611472484595742,,,216,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu
+ADHD NYU,J4 半学习率,,ACC@0.5,0.5648148148148148,0.0,,,216,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu
+ADHD NYU,J4 半学习率,,平衡准确率,0.5662400553441715,0.0,,,216,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu
+ADHD NYU,J4 半学习率,,敏感度,0.5508474576271186,0.0,,,216,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu
+ADHD NYU,J4 半学习率,,特异度,0.5816326530612245,0.0,,,216,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu
+SZ COBRE,J4 半学习率,,AUROC,0.696923076923077,0.001450475448587769,,,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla
+SZ COBRE,J4 半学习率,,ACC@0.5,0.6574803149606299,0.005567769930602805,,,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla
+SZ COBRE,J4 半学习率,,平衡准确率,0.6569230769230769,0.004714045207910347,,,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla
+SZ COBRE,J4 半学习率,,敏感度,0.6538461538461539,0.0,,,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla
+SZ COBRE,J4 半学习率,,特异度,0.6599999999999999,0.009428090415820616,,,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla
+ASD UM_1 + YALE,J4 原学习率,,AUROC,0.79703125,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd
+ASD UM_1 + YALE,J4 原学习率,,ACC@0.5,0.675,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd
+ASD UM_1 + YALE,J4 原学习率,,平衡准确率,0.675,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd
+ASD UM_1 + YALE,J4 原学习率,,敏感度,0.7375,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd
+ASD UM_1 + YALE,J4 原学习率,,特异度,0.6125,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd
+ADHD OHSU + NI,J4 原学习率,,AUROC,0.6362282878411911,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd
+ADHD OHSU + NI,J4 原学习率,,ACC@0.5,0.5984251968503937,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd
+ADHD OHSU + NI,J4 原学习率,,平衡准确率,0.600620347394541,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd
+ADHD OHSU + NI,J4 原学习率,,敏感度,0.6935483870967742,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd
+ADHD OHSU + NI,J4 原学习率,,特异度,0.5076923076923077,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd
+ADHD NYU,J4 原学习率,,AUROC,0.5800760982359046,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu
+ADHD NYU,J4 原学习率,,ACC@0.5,0.5601851851851852,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu
+ADHD NYU,J4 原学习率,,平衡准确率,0.5611380145278451,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu
+ADHD NYU,J4 原学习率,,敏感度,0.5508474576271186,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu
+ADHD NYU,J4 原学习率,,特异度,0.5714285714285714,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu
+SZ COBRE,J4 原学习率,,AUROC,0.6884615384615385,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla
+SZ COBRE,J4 原学习率,,ACC@0.5,0.6614173228346457,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla
+SZ COBRE,J4 原学习率,,平衡准确率,0.6632051282051282,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla
+SZ COBRE,J4 原学习率,,敏感度,0.6730769230769231,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla
+SZ COBRE,J4 原学习率,,特异度,0.6533333333333333,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla
+ASD UM_1 + YALE,P0-C 留出 CC200,,AUROC,0.79109375,0.003093592167691158,,,160,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd
+ASD UM_1 + YALE,P0-C 留出 CC200,,ACC@0.5,0.66875,0.00883883476483189,,,160,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd
+ASD UM_1 + YALE,P0-C 留出 CC200,,平衡准确率,0.66875,0.00883883476483189,,,160,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd
+ASD UM_1 + YALE,P0-C 留出 CC200,,敏感度,0.7125,0.0,,,160,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd
+ASD UM_1 + YALE,P0-C 留出 CC200,,特异度,0.625,0.017677669529663625,,,160,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd
+ADHD OHSU + NI,P0-C 留出 CC200,,AUROC,0.6321339950372209,0.006842968850192374,,,127,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd
+ADHD OHSU + NI,P0-C 留出 CC200,,ACC@0.5,0.5708661417322834,0.016703309791808178,,,127,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd
+ADHD OHSU + NI,P0-C 留出 CC200,,平衡准确率,0.5725806451612903,0.017370613235103773,,,127,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd
+ADHD OHSU + NI,P0-C 留出 CC200,,敏感度,0.6451612903225806,0.04561979233461593,,,127,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd
+ADHD OHSU + NI,P0-C 留出 CC200,,特异度,0.5,0.010878565864408385,,,127,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd
+ADHD NYU,P0-C 留出 CC200,,AUROC,0.5696558284330682,0.0021401536960851753,,,216,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu
+ADHD NYU,P0-C 留出 CC200,,ACC@0.5,0.5509259259259259,0.0065472850109865805,,,216,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu
+ADHD NYU,P0-C 留出 CC200,,平衡准确率,0.5548253199584918,0.007826847802825828,,,216,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu
+ADHD NYU,P0-C 留出 CC200,,敏感度,0.5127118644067796,0.005992430349038522,,,216,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu
+ADHD NYU,P0-C 留出 CC200,,特异度,0.596938775510204,0.021646125954690256,,,216,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu
+SZ COBRE,P0-C 留出 CC200,,AUROC,0.6978205128205128,0.005983211225424675,,,127,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla
+SZ COBRE,P0-C 留出 CC200,,ACC@0.5,0.6771653543307086,0.03340661958361644,,,127,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla
+SZ COBRE,P0-C 留出 CC200,,平衡准确率,0.6780128205128205,0.026199212790116954,,,127,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla
+SZ COBRE,P0-C 留出 CC200,,敏感度,0.6826923076923077,0.013598207330510481,,,127,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla
+SZ COBRE,P0-C 留出 CC200,,特异度,0.6733333333333333,0.06599663291074438,,,127,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla
+ASD 强制 CC200 × 未见站点,P0-C 留出 CC200,,AUROC,0.7886513157894737,0.0032564128080959723,,,156,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc
+ASD 强制 CC200 × 未见站点,P0-C 留出 CC200,,ACC@0.5,0.6602564102564102,0.009065471553673654,,,156,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc
+ASD 强制 CC200 × 未见站点,P0-C 留出 CC200,,平衡准确率,0.6611842105263158,0.008838834764831813,,,156,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc
+ASD 强制 CC200 × 未见站点,P0-C 留出 CC200,,敏感度,0.6973684210526315,0.0,,,156,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc
+ASD 强制 CC200 × 未见站点,P0-C 留出 CC200,,特异度,0.625,0.017677669529663625,,,156,2,3,已验证,部分种子已验证,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc
+ASD UM_1 + YALE,P1a05-C 留出 CC200,,AUROC,0.7782291666666666,0.008800542271407665,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd
+ASD UM_1 + YALE,P1a05-C 留出 CC200,,ACC@0.5,0.6645833333333334,0.01301041249666333,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd
+ASD UM_1 + YALE,P1a05-C 留出 CC200,,平衡准确率,0.6645833333333334,0.01301041249666333,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd
+ASD UM_1 + YALE,P1a05-C 留出 CC200,,敏感度,0.7125,0.012500000000000011,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd
+ASD UM_1 + YALE,P1a05-C 留出 CC200,,特异度,0.6166666666666666,0.03608439182435161,,,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd
+ADHD OHSU + NI,P1a05-C 留出 CC200,,AUROC,0.6328370554177005,0.0002865261881834526,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd
+ADHD OHSU + NI,P1a05-C 留出 CC200,,ACC@0.5,0.5748031496062992,0.007874015748031482,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd
+ADHD OHSU + NI,P1a05-C 留出 CC200,,平衡准确率,0.5770471464019851,0.007879144570375878,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd
+ADHD OHSU + NI,P1a05-C 留出 CC200,,敏感度,0.6720430107526881,0.009312101115961697,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd
+ADHD OHSU + NI,P1a05-C 留出 CC200,,特异度,0.4820512820512821,0.00888231183368655,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd
+ADHD NYU,P1a05-C 留出 CC200,,AUROC,0.573158076790038,0.0023507916324919135,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu
+ADHD NYU,P1a05-C 留出 CC200,,ACC@0.5,0.5462962962962963,0.00462962962962965,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu
+ADHD NYU,P1a05-C 留出 CC200,,平衡准确率,0.5495791536953765,0.004266600107460752,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu
+ADHD NYU,P1a05-C 留出 CC200,,敏感度,0.5141242937853107,0.009785597782875051,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu
+ADHD NYU,P1a05-C 留出 CC200,,特异度,0.5850340136054422,0.005891329277445167,,,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu
+SZ COBRE,P1a05-C 留出 CC200,,AUROC,0.6777777777777777,0.009352239703107881,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla
+SZ COBRE,P1a05-C 留出 CC200,,ACC@0.5,0.6561679790026246,0.019815838412784142,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla
+SZ COBRE,P1a05-C 留出 CC200,,平衡准确率,0.6528632478632478,0.016967857096482034,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla
+SZ COBRE,P1a05-C 留出 CC200,,敏感度,0.6346153846153847,0.033308669376324575,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla
+SZ COBRE,P1a05-C 留出 CC200,,特异度,0.6711111111111111,0.04286067004885756,,,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla
+ASD 强制 CC200 × 未见站点,P1a05-C 留出 CC200,,AUROC,0.7753289473684211,0.009698370386714146,,,156,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc
+ASD 强制 CC200 × 未见站点,P1a05-C 留出 CC200,,ACC@0.5,0.6581196581196581,0.014803853056144197,,,156,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc
+ASD 强制 CC200 × 未见站点,P1a05-C 留出 CC200,,平衡准确率,0.6592105263157895,0.014243838878033552,,,156,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc
+ASD 强制 CC200 × 未见站点,P1a05-C 留出 CC200,,敏感度,0.7017543859649122,0.007596714068284573,,,156,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc
+ASD 强制 CC200 × 未见站点,P1a05-C 留出 CC200,,特异度,0.6166666666666666,0.03608439182435161,,,156,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc
+ASD UM_1 + YALE,TG1-tgt-C3ns,,AUROC,0.8040625,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd
+ASD UM_1 + YALE,TG1-tgt-C3ns,,ACC@0.5,0.7,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd
+ASD UM_1 + YALE,TG1-tgt-C3ns,,平衡准确率,0.7,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd
+ASD UM_1 + YALE,TG1-tgt-C3ns,,敏感度,0.75,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd
+ASD UM_1 + YALE,TG1-tgt-C3ns,,特异度,0.65,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd
+ADHD OHSU + NI,TG1-tgt-C3ns,,AUROC,0.6384615384615384,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd
+ADHD OHSU + NI,TG1-tgt-C3ns,,ACC@0.5,0.5905511811023622,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd
+ADHD OHSU + NI,TG1-tgt-C3ns,,平衡准确率,0.5933002481389579,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd
+ADHD OHSU + NI,TG1-tgt-C3ns,,敏感度,0.7096774193548387,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd
+ADHD OHSU + NI,TG1-tgt-C3ns,,特异度,0.47692307692307695,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd
+ADHD NYU,TG1-tgt-C3ns,,AUROC,0.5709097198201314,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu
+ADHD NYU,TG1-tgt-C3ns,,ACC@0.5,0.5370370370370371,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu
+ADHD NYU,TG1-tgt-C3ns,,平衡准确率,0.5408163265306123,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu
+ADHD NYU,TG1-tgt-C3ns,,敏感度,0.5,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu
+ADHD NYU,TG1-tgt-C3ns,,特异度,0.5816326530612245,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu
+SZ COBRE,TG1-tgt-C3ns,,AUROC,0.6902564102564103,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla
+SZ COBRE,TG1-tgt-C3ns,,ACC@0.5,0.6614173228346457,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla
+SZ COBRE,TG1-tgt-C3ns,,平衡准确率,0.6455128205128204,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla
+SZ COBRE,TG1-tgt-C3ns,,敏感度,0.5576923076923077,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla
+SZ COBRE,TG1-tgt-C3ns,,特异度,0.7333333333333333,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla
+ASD UM_1 + YALE,TG1-tgt-C3,,AUROC,0.80125,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd
+ASD UM_1 + YALE,TG1-tgt-C3,,ACC@0.5,0.68125,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd
+ASD UM_1 + YALE,TG1-tgt-C3,,平衡准确率,0.68125,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd
+ASD UM_1 + YALE,TG1-tgt-C3,,敏感度,0.7375,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd
+ASD UM_1 + YALE,TG1-tgt-C3,,特异度,0.625,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd
+ADHD OHSU + NI,TG1-tgt-C3,,AUROC,0.6436724565756824,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd
+ADHD OHSU + NI,TG1-tgt-C3,,ACC@0.5,0.5905511811023622,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd
+ADHD OHSU + NI,TG1-tgt-C3,,平衡准确率,0.5925558312655086,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd
+ADHD OHSU + NI,TG1-tgt-C3,,敏感度,0.6774193548387096,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd
+ADHD OHSU + NI,TG1-tgt-C3,,特异度,0.5076923076923077,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd
+ADHD NYU,TG1-tgt-C3,,AUROC,0.5671048080249049,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu
+ADHD NYU,TG1-tgt-C3,,ACC@0.5,0.5324074074074074,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu
+ADHD NYU,TG1-tgt-C3,,平衡准确率,0.5357142857142857,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu
+ADHD NYU,TG1-tgt-C3,,敏感度,0.5,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu
+ADHD NYU,TG1-tgt-C3,,特异度,0.5714285714285714,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu
+SZ COBRE,TG1-tgt-C3,,AUROC,0.7202564102564103,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla
+SZ COBRE,TG1-tgt-C3,,ACC@0.5,0.7007874015748031,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla
+SZ COBRE,TG1-tgt-C3,,平衡准确率,0.6758974358974359,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla
+SZ COBRE,TG1-tgt-C3,,敏感度,0.5384615384615384,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla
+SZ COBRE,TG1-tgt-C3,,特异度,0.8133333333333334,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla
+ASD UM_1 + YALE,原始 Pearson,,AUROC,0.79703125,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd
+ASD UM_1 + YALE,原始 Pearson,,ACC@0.5,0.6625,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd
+ASD UM_1 + YALE,原始 Pearson,,平衡准确率,0.6625,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd
+ASD UM_1 + YALE,原始 Pearson,,敏感度,0.7375,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd
+ASD UM_1 + YALE,原始 Pearson,,特异度,0.5875,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd
+ADHD OHSU + NI,原始 Pearson,,AUROC,0.6511166253101737,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd
+ADHD OHSU + NI,原始 Pearson,,ACC@0.5,0.5826771653543307,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd
+ADHD OHSU + NI,原始 Pearson,,平衡准确率,0.5848635235732009,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd
+ADHD OHSU + NI,原始 Pearson,,敏感度,0.6774193548387096,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd
+ADHD OHSU + NI,原始 Pearson,,特异度,0.49230769230769234,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd
+ADHD NYU,原始 Pearson,,AUROC,0.5673642338291248,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu
+ADHD NYU,原始 Pearson,,ACC@0.5,0.5370370370370371,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu
+ADHD NYU,原始 Pearson,,平衡准确率,0.5382220684884123,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu
+ADHD NYU,原始 Pearson,,敏感度,0.5254237288135594,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu
+ADHD NYU,原始 Pearson,,特异度,0.5510204081632653,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu
+SZ COBRE,原始 Pearson,,AUROC,0.6738461538461539,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla
+SZ COBRE,原始 Pearson,,ACC@0.5,0.6377952755905512,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla
+SZ COBRE,原始 Pearson,,平衡准确率,0.6343589743589744,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla
+SZ COBRE,原始 Pearson,,敏感度,0.6153846153846154,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla
+SZ COBRE,原始 Pearson,,特异度,0.6533333333333333,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla
+ASD 强制 CC200 × 未见站点,原始 Pearson,,AUROC,0.7950657894736842,,,,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc
+ASD 强制 CC200 × 未见站点,原始 Pearson,,ACC@0.5,0.6538461538461539,,,,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc
+ASD 强制 CC200 × 未见站点,原始 Pearson,,平衡准确率,0.6555921052631579,,,,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc
+ASD 强制 CC200 × 未见站点,原始 Pearson,,敏感度,0.7236842105263158,,,,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc
+ASD 强制 CC200 × 未见站点,原始 Pearson,,特异度,0.5875,,,,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc
+ASD UM_1 + YALE,切空间,,AUROC,0.835625,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd
+ASD UM_1 + YALE,切空间,,ACC@0.5,0.74375,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd
+ASD UM_1 + YALE,切空间,,平衡准确率,0.74375,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd
+ASD UM_1 + YALE,切空间,,敏感度,0.725,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd
+ASD UM_1 + YALE,切空间,,特异度,0.7625,,,,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd
+ADHD OHSU + NI,切空间,,AUROC,0.6168734491315137,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/adhd
+ADHD OHSU + NI,切空间,,ACC@0.5,0.5905511811023622,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/adhd
+ADHD OHSU + NI,切空间,,平衡准确率,0.5880893300248139,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/adhd
+ADHD OHSU + NI,切空间,,敏感度,0.4838709677419355,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/adhd
+ADHD OHSU + NI,切空间,,特异度,0.6923076923076923,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/adhd
+ADHD NYU,切空间,,AUROC,0.6066240055344172,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/nyu
+ADHD NYU,切空间,,ACC@0.5,0.5138888888888888,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/nyu
+ADHD NYU,切空间,,平衡准确率,0.547301971636112,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/nyu
+ADHD NYU,切空间,,敏感度,0.1864406779661017,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/nyu
+ADHD NYU,切空间,,特异度,0.9081632653061225,,,,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/nyu
+SZ COBRE,切空间,,AUROC,0.7512820512820513,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/ucla
+SZ COBRE,切空间,,ACC@0.5,0.7007874015748031,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/ucla
+SZ COBRE,切空间,,平衡准确率,0.6582051282051282,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/ucla
+SZ COBRE,切空间,,敏感度,0.4230769230769231,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/ucla
+SZ COBRE,切空间,,特异度,0.8933333333333333,,,,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/ucla
+ASD 强制 CC200 × 未见站点,切空间,,AUROC,0.8330592105263158,,,,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd-cc
+ASD 强制 CC200 × 未见站点,切空间,,ACC@0.5,0.7435897435897436,,,,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd-cc
+ASD 强制 CC200 × 未见站点,切空间,,平衡准确率,0.7421052631578948,,,,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd-cc
+ASD 强制 CC200 × 未见站点,切空间,,敏感度,0.6842105263157895,,,,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd-cc
+ASD 强制 CC200 × 未见站点,切空间,,特异度,0.8,,,,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd-cc
+HCP-Aging,B,,REST2 解释率（%）,20.12057939272616,0.4194866742765342,,,73,3,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/B
+HCP-Aging,B,,REST2 MSE,0.015863691756407724,8.330815679498736e-05,,,73,3,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/B
+HCP-Aging,C2 去 SimSiam,,REST2 解释率（%）,19.79615771073074,5.187187343914011,,,73,4,4,已验证,,task11-noon-1207.json#/task16_external/hcp_means/C2 去 SimSiam
+HCP-Aging,C2 去 SimSiam,,REST2 MSE,0.01592812043557371,0.0010301519525430557,,,73,4,4,已验证,,task11-noon-1207.json#/task16_external/hcp_means/C2 去 SimSiam
+HCP-Aging,C2 不含偏离种子 s13,,REST2 解释率（%）,22.3808030801211,0.5272747843640937,,,73,3,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/C2 不含偏离种子 s13
+HCP-Aging,C2 不含偏离种子 s13,,REST2 MSE,0.015414821551732008,0.00010471438809255234,,,73,3,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/C2 不含偏离种子 s13
+HCP-Aging,C3 一层,,REST2 解释率（%）,32.79874916913288,0.2755396756308715,,,73,3,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/C3 一层
+HCP-Aging,C3 一层,,REST2 MSE,0.013345864563379653,5.472093372282984e-05,,,73,3,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/C3 一层
+HCP-Aging,C3-half,,REST2 解释率（%）,32.0225578001369,0.16416153250772295,,,73,3,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/C3-half
+HCP-Aging,C3-half,,REST2 MSE,0.01350001265969941,3.26017380967954e-05,,,73,3,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/C3-half
+HCP-Aging,C3ns-half,,REST2 解释率（%）,32.76631074624118,1.2600325381184763,,,73,4,4,已验证,,task11-noon-1207.json#/task16_external/hcp_means/C3ns-half
+HCP-Aging,C3ns-half,,REST2 MSE,0.01335230668749505,0.00025023676481117883,,,73,4,4,已验证,,task11-noon-1207.json#/task16_external/hcp_means/C3ns-half
+HCP-Aging,J4 半学习率,,REST2 解释率（%）,-1600.1554426270363,22.97052551912152,,,73,2,2,已验证,,task11-noon-1207.json#/task16_external/hcp_means/J4 半学习率
+HCP-Aging,J4 半学习率,,REST2 MSE,0.3376431836231706,0.004561842506464793,,,73,2,2,已验证,,task11-noon-1207.json#/task16_external/hcp_means/J4 半学习率
+HCP-Aging,J4 原学习率,,REST2 解释率（%）,-416.75599834970666,,,,73,1,1,已验证,,task11-noon-1207.json#/task16_external/hcp_means/J4 原学习率
+HCP-Aging,J4 原学习率,,REST2 MSE,0.10262540475097041,,,,73,1,1,已验证,,task11-noon-1207.json#/task16_external/hcp_means/J4 原学习率
+HCP-Aging,P0-C 留出 CC200,,REST2 解释率（%）,20.37077070864187,0.9211750314800196,,,73,2,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/P0-C 留出 CC200
+HCP-Aging,P0-C 留出 CC200,,REST2 MSE,0.015814004892311273,0.00018294119614292116,,,73,2,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/P0-C 留出 CC200
+HCP-Aging,P1a05-C 留出 CC200,,REST2 解释率（%）,20.438989721292405,0.8777163055974928,,,73,3,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/P1a05-C 留出 CC200
+HCP-Aging,P1a05-C 留出 CC200,,REST2 MSE,0.015800456904852336,0.0001743104896820412,,,73,3,3,已验证,,task11-noon-1207.json#/task16_external/hcp_means/P1a05-C 留出 CC200
+HCP-Aging,TG1-tgt-C3ns,,REST2 解释率（%）,-24.927171477729093,,,,73,1,1,已验证,,task11-noon-1207.json#/task16_external/hcp_means/TG1-tgt-C3ns
+HCP-Aging,TG1-tgt-C3ns,,REST2 MSE,0.024809971395086977,,,,73,1,1,已验证,,task11-noon-1207.json#/task16_external/hcp_means/TG1-tgt-C3ns
+HCP-Aging,TG1-tgt-C3,,REST2 解释率（%）,-15.871933440469466,,,,73,1,1,已验证,,task11-noon-1207.json#/task16_external/hcp_means/TG1-tgt-C3
+HCP-Aging,TG1-tgt-C3,,REST2 MSE,0.02301164206430432,,,,73,1,1,已验证,,task11-noon-1207.json#/task16_external/hcp_means/TG1-tgt-C3
+HCP-Aging,B11,,REST2 解释率（%）,20.443769941181788,,8.802559317126258,30.54081843720379,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/B11
+HCP-Aging,B12,,REST2 解释率（%）,19.646526166227485,,7.833938512419551,29.688108699741377,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/B12
+HCP-Aging,B13,,REST2 解释率（%）,20.271442070769208,,8.877203187802724,30.233109993453404,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/B13
+HCP-Aging,C2,,REST2 解释率（%）,22.306664973745715,,11.026652314457682,32.09749328904711,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C2
+HCP-Aging,C2-s12,,REST2 解释率（%）,22.94122321443265,,11.921319217366106,32.56297769630524,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C2-s12
+HCP-Aging,C2-s13,,REST2 解释率（%）,12.042221602559644,,0.984776897166161,21.843892887977116,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C2-s13
+HCP-Aging,C2-s14,,REST2 解释率（%）,21.894521052184945,,10.758110373057464,31.583961769279608,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C2-s14
+HCP-Aging,C3,,REST2 解释率（%）,33.03168526025424,,24.59567731176705,40.95325345944296,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C3
+HCP-Aging,C3-s12,,REST2 解释率（%）,32.869971549371144,,24.388885914711015,40.973725217723185,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C3-s12
+HCP-Aging,C3-s13,,REST2 解释率（%）,32.49459069777325,,23.895457078144638,40.619236150405456,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C3-s13
+HCP-Aging,C3-s11-half,,REST2 解释率（%）,31.8372808564229,,23.37038627688594,40.08593203679474,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C3-s11-half
+HCP-Aging,C3-s12-half,,REST2 解释率（%）,32.14988559818054,,23.545324074446835,40.33746031063792,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C3-s12-half
+HCP-Aging,C3-s13-half,,REST2 解释率（%）,32.08050694580727,,23.504907215614978,40.27631319209619,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C3-s13-half
+HCP-Aging,C3ns-s11-half,,REST2 解释率（%）,33.59028244363529,,25.265197519741406,41.63036637563085,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C3ns-s11-half
+HCP-Aging,C3ns-s12-half,,REST2 解释率（%）,33.29041572770662,,24.96149146612695,41.311061703006594,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C3ns-s12-half
+HCP-Aging,C3ns-s13-half,,REST2 解释率（%）,30.887952010154862,,22.052311054552337,39.30504662152013,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C3ns-s13-half
+HCP-Aging,C3ns-s14-half,,REST2 解释率（%）,33.29659280346795,,24.862679767060527,41.48633470466317,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/C3ns-s14-half
+HCP-Aging,J4-half,,REST2 解释率（%）,-1583.9128282650468,,-1800.619292420149,-1377.023386811291,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/J4-half
+HCP-Aging,J4-s12-half,,REST2 解释率（%）,-1616.3980569890257,,-1830.9711334273586,-1409.0818156714495,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/J4-s12-half
+HCP-Aging,J4-original,,REST2 解释率（%）,-416.75599834970666,,-493.8119765341708,-347.4541189921764,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/J4-original
+HCP-Aging,P0-C,,REST2 解释率（%）,19.719401597222618,,8.136839161539184,29.82266716769277,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/P0-C
+HCP-Aging,P0-C-s13,,REST2 解释率（%）,21.022139820061124,,9.645379269945371,30.866569944742313,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/P0-C-s13
+HCP-Aging,P1a05-C,,REST2 解释率（%）,21.229546058766445,,10.081308686391692,30.99158106490316,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/P1a05-C
+HCP-Aging,P1a05-C-s12,,REST2 解释率（%）,19.494483529716568,,8.543740952572158,29.11733788376589,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/P1a05-C-s12
+HCP-Aging,P1a05-C-s13,,REST2 解释率（%）,20.592939575394198,,9.394336909858268,30.355397681713136,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/P1a05-C-s13
+HCP-Aging,TG1-tgt-C3ns,,REST2 解释率（%）,-24.927171477729093,,-85.25268976449293,15.411713068526215,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/TG1-tgt-C3ns
+HCP-Aging,TG1-tgt-C3,,REST2 解释率（%）,-15.871933440469466,,-63.12986302688026,16.079958674122267,73,1,,已验证,,task11-noon-1207.json#/task16_external/hcp/TG1-tgt-C3
+ASD 强制 CC200 × 未见站点,B11,,AUROC,0.796875,,0.723466414173238,0.8651389614939716,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/B11/asd-cc
+ASD 强制 CC200 × 未见站点,B11,,ACC@0.5,0.6923076923076923,,0.6217948717948718,0.7692307692307693,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/B11/asd-cc
+ASD 强制 CC200 × 未见站点,B11,,平衡准确率,0.694078947368421,,0.6210240444862155,0.7652550740758652,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/B11/asd-cc
+ASD 强制 CC200 × 未见站点,B11,,敏感度,0.7631578947368421,,0.6619666528583265,0.8536585365853658,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/B11/asd-cc
+ASD 强制 CC200 × 未见站点,B11,,特异度,0.625,,0.5189756211908111,0.7333544303797467,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/B11/asd-cc
+ASD 强制 CC200 × 未见站点,Pearson,,AUROC,0.7950657894736842,,0.7225388381767321,0.8626490441747794,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/Pearson/asd-cc
+ASD 强制 CC200 × 未见站点,Pearson,,ACC@0.5,0.6538461538461539,,0.5769230769230769,0.7307692307692307,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/Pearson/asd-cc
+ASD 强制 CC200 × 未见站点,Pearson,,平衡准确率,0.6555921052631579,,0.5804572044334976,0.7279022331154684,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/Pearson/asd-cc
+ASD 强制 CC200 × 未见站点,Pearson,,敏感度,0.7236842105263158,,0.6197015425888664,0.8209210795338375,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/Pearson/asd-cc
+ASD 强制 CC200 × 未见站点,Pearson,,特异度,0.5875,,0.4810126582278481,0.6951219512195121,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/Pearson/asd-cc
+ASD 强制 CC200 × 未见站点,Tangent,,AUROC,0.8330592105263158,,0.7681146895687958,0.8931711560044894,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/Tangent/asd-cc
+ASD 强制 CC200 × 未见站点,Tangent,,ACC@0.5,0.7435897435897436,,0.6730769230769231,0.8141025641025641,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/Tangent/asd-cc
+ASD 强制 CC200 × 未见站点,Tangent,,平衡准确率,0.7421052631578948,,0.6713180674460707,0.8093589469001762,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/Tangent/asd-cc
+ASD 强制 CC200 × 未见站点,Tangent,,敏感度,0.6842105263157895,,0.5735294117647058,0.7866874999999999,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/Tangent/asd-cc
+ASD 强制 CC200 × 未见站点,Tangent,,特异度,0.8,,0.703670634920635,0.8850574712643678,156,1,,已验证,,task11-noon-1207.json#/task16_external/runs/Tangent/asd-cc

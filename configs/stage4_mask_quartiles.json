@@ -1,0 +1,30 @@
+{
+  "base": {
+    "mask_ratio": 0.5,
+    "width": 32,
+    "layers": 2,
+    "lr": 0.001
+  },
+  "levels": {
+    "mask_ratio": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  "seed": 11,
+  "readout_seeds": [
+    11,
+    23,
+    37
+  ],
+  "readout_epochs": 10,
+  "readout_lr": 0.001,
+  "heads": 4,
+  "readout_width": 32,
+  "validation_mask_ratio": 0.5,
+  "readout_mask_ratio": 0.5,
+  "primary": "Stage-three bidirectional REST1/REST2 Top-1 with all five atlases and arithmetic mean fusion",
+  "ranking": "max minus min of three-seed mean primary Top-1 within each factor, in percentage points",
+  "baseline_commit": "f5f0fb4"
+}

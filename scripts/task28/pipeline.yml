@@ -1,0 +1,36 @@
+FROM: default
+pipeline_setup:
+  pipeline_name: task28
+  system_config:
+    random_seed: 28
+  output_directory:
+    write_func_outputs: true
+    quality_control:
+      generate_quality_control_images: false
+      generate_xcpqc_files: false
+functional_preproc:
+  # SRPBS lacks per-slice timings. Use one stated policy for both cohorts.
+  slice_timing_correction:
+    run: [false]
+nuisance_corrections:
+  2-nuisance_regression:
+    Regressors:
+      - Name: task28GSR
+        Motion: {include_delayed: true, include_squared: true, include_delayed_squared: true}
+        aCompCor:
+          summary: {method: DetrendPC, components: 5}
+          tissues: [WhiteMatter, CerebrospinalFluid]
+          extraction_resolution: 2
+        GlobalSignal: {summary: Mean}
+        PolyOrt: {degree: 2}
+        Bandpass: {bottom_frequency: 0.01, top_frequency: 0.1, method: default}
+    bandpass_filtering_order: After
+post_processing:
+  spatial_smoothing: {run: false}
+  z-scoring: {run: false}
+timeseries_extraction: {run: false}
+seed_based_correlation_analysis: {run: false}
+amplitude_low_frequency_fluctuation: {run: false}
+regional_homogeneity: {run: false}
+voxel_mirrored_homotopic_connectivity: {run: false}
+network_centrality: {run: false}

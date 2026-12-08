@@ -1,0 +1,21 @@
+{
+  "conditions": [
+    "Task-based Functional Database",
+    "Experiments.Context is Normal Mapping",
+    "Experiments.Activation is Activations Only",
+    "Experiments.Behavioral Domain is Cognition / Memory - Working",
+    "Subjects.Diagnosis is Normals"
+  ],
+  "combine": "all",
+  "workspace_sha256": "1eb5db8c3db88b30221b5efcb2cc41f58d88bd620b0b65baa84045936b65f0e5",
+  "condition_screenshot_sha256": "146b4479a52d55f883d24974b117c742d7b13da85236ed92ad01b09e208370ce",
+  "sleuth_version": "4.0a4",
+  "papers": 310,
+  "experiments_selected": 913,
+  "experiments_in_papers": 1641,
+  "workspace_locations_selected": 8676,
+  "workspace_locations_total": 13874,
+  "workspace_subjects_display_selected": 7371,
+  "gingerale_export_sha256": "119389674ee4ff2cf5a79a40883d5aea7dd86ef36dddd4985cabcd0f4daa5fbc",
+  "gingerale_export_bytes": 143502
+}

@@ -1,0 +1,25 @@
+{
+  "split_sha256": "770eab456213bf64ebe1732bd86b56c7ec9e297a143092983d3cb7e8e5ad188f",
+  "manifest_sha256": "5cb34fcc527f879e2d44a7247559a090c22365ff83aa81cae37e4672a3d5fccc",
+  "backbone_sha256": "e7e7a67ec1f3cf708f7874812366027f65bab51ade06e18e43a3bbc1a047c987",
+  "width": 32,
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "epochs": 10,
+  "batch_size": 48,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "temperature": 0.1,
+  "primary": "final epoch Top-1, average over 20 directed atlas pairs on all 72 validation subjects",
+  "mask": "stage1 epoch-one training masks and fixed validation masks",
+  "nodes": [
+    116,
+    246,
+    349,
+    379,
+    416
+  ]
+}

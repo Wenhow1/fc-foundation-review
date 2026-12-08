@@ -1,0 +1,48 @@
+﻿cohort,model,reference,metric,value,seed_sd,ci_low,ci_high,n_people,n_seeds,registered,status,detail,source
+,B,,ASD UM_1 + YALE AUROC,0.8004166666666667,,,,,,,已验证,总览 §9 为 0.800。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/B/asd
+,B,,ADHD OHSU + NI AUROC,0.6352357320099256,,,,,,,已验证,总览 §9 为 0.635。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/B/adhd
+,B,,ADHD NYU AUROC,0.5713420961604981,,,,,,,已验证,总览 §9 为 0.571。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/B/nyu
+,B,,SZ COBRE AUROC,0.6837606837606837,,,,,,,已验证,总览 §9 为 0.684。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/B/ucla
+,C3ns-half,,ASD UM_1 + YALE AUROC,0.8040234375,,,,,,,已验证,总览 §9 为 0.804。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/C3ns-half/asd
+,C3ns-half,,ADHD OHSU + NI AUROC,0.6385856079404466,,,,,,,已验证,总览 §9 为 0.639。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd
+,C3ns-half,,ADHD NYU AUROC,0.5731796956070563,,,,,,,已验证,总览 §9 为 0.573。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu
+,C3ns-half,,SZ COBRE AUROC,0.7260897435897437,,,,,,,已验证,总览 §9 为 0.726。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla
+,C3-half,,ASD UM_1 + YALE AUROC,0.8028124999999999,,,,,,,已验证,总览 §9 为 0.803。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/C3-half/asd
+,C3-half,,ADHD OHSU + NI AUROC,0.6385442514474772,,,,,,,已验证,总览 §9 为 0.639。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/C3-half/adhd
+,C3-half,,ADHD NYU AUROC,0.5685460624927937,,,,,,,已验证,总览 §9 为 0.569。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/C3-half/nyu
+,C3-half,,SZ COBRE AUROC,0.6979487179487179,,,,,,,已验证,总览 §9 为 0.698。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/C3-half/ucla
+,原始 Pearson,,ASD UM_1 + YALE AUROC,0.79703125,,,,,,,已验证,总览 §9 为 0.797。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd
+,原始 Pearson,,ADHD OHSU + NI AUROC,0.6511166253101737,,,,,,,已验证,总览 §9 为 0.651。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd
+,原始 Pearson,,ADHD NYU AUROC,0.5673642338291248,,,,,,,已验证,总览 §9 为 0.567。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu
+,原始 Pearson,,SZ COBRE AUROC,0.6738461538461539,,,,,,,已验证,总览 §9 为 0.674。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla
+,切空间,,ASD UM_1 + YALE AUROC,0.835625,,,,,,,已验证,总览 §9 为 0.836。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/切空间/asd
+,切空间,,ADHD OHSU + NI AUROC,0.6168734491315137,,,,,,,已验证,总览 §9 为 0.617。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/切空间/adhd
+,切空间,,ADHD NYU AUROC,0.6066240055344172,,,,,,,已验证,总览 §9 为 0.607。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/切空间/nyu
+,切空间,,SZ COBRE AUROC,0.7512820512820513,,,,,,,已验证,总览 §9 为 0.751。一致（按总览精度）。,task11-noon-1207.json#/task16_external/means/切空间/ucla
+,原始 Pearson,,ASD AUROC,0.7391586706714738,,,,,,,已验证,总览 §7 为 0.739。一致（按总览精度）。,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/asd
+,原始 Pearson,,ADHD 站内 AUROC,0.6023611385054842,,,,,,,已验证,总览 §7 为 0.602。一致（按总览精度）。,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/adhd
+,原始 Pearson,,UCLA AUROC,0.7977333333333333,,,,,,,已验证,总览 §7 为 0.798。一致（按总览精度）。,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/ucla
+,B11,,ASD AUROC,0.745651111997033,,,,,,,已验证,总览 §7 为 0.746。一致（按总览精度）。,task11-noon-1207.json#/review15_development/runs/B11/asd
+,B11,,ADHD 站内 AUROC,0.6155226596595691,,,,,,,已验证,总览 §7 为 0.616。一致（按总览精度）。,task11-noon-1207.json#/review15_development/runs/B11/adhd
+,B11,,UCLA AUROC,0.8437333333333333,,,,,,,已验证,总览 §7 为 0.844。一致（按总览精度）。,task11-noon-1207.json#/review15_development/runs/B11/ucla
+,切空间,,ASD AUROC,0.738500647383284,,,,,,,已验证,总览 §7 为 0.739。一致（按总览精度）。,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/asd
+,切空间,,ADHD 站内 AUROC,0.6824557225330027,,,,,,,已验证,总览 §7 为 0.683。有差异，采用冻结值。,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/adhd
+,切空间,,UCLA AUROC,0.8755,,,,,,,已验证,总览 §7 为 0.876。有差异，采用冻结值。,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/ucla
+,D0,,内部 72 人 REST2 %,-8.679941358302923,,,,,,,已验证,总览 §3 为 -8.7。一致（按总览精度）。,weekend-results.json#/eval/D0/reconstruction/rest
+,C3,,内部 72 人 REST2 %,29.32127653839335,,,,,,,已验证,总览 §3 为 29.3。一致（按总览精度）。,weekend-results.json#/eval/C3/reconstruction/rest
+,B11,,内部 72 人 REST2 %,16.560483573475594,,,,,,,已验证,总览 §3 为 16.6。一致（按总览精度）。,weekend-results.json#/eval/B11/reconstruction/rest
+,B,,外部 HCP-Aging REST2 %,20.12057939272616,,,,,,,已验证,总览 §9（约数，按整百分点） 为 20。一致（按总览精度）。,task11-noon-1207.json#/task16_external/hcp_means/B
+,C2,,外部 HCP-Aging REST2 %,19.79615771073074,,,,,,,已验证,总览 §9（约数，按整百分点） 为 22。有差异，采用冻结值。,task11-noon-1207.json#/task16_external/hcp_means/C2 去 SimSiam
+,B11,,强制 CC200 次要端点 AUROC,0.796875,,,,,,,已验证,总览 §9 为 0.797。一致（按总览精度）。,task11-noon-1207.json#/task16_external/runs/B11/asd-cc
+,Pearson,,强制 CC200 次要端点 AUROC,0.7950657894736842,,,,,,,已验证,总览 §9 为 0.795。一致（按总览精度）。,task11-noon-1207.json#/task16_external/runs/Pearson/asd-cc
+,ABCD,,全脑平均 r 中位数,0.3198404597886899,,,,,,,已验证,总览 §6 为 0.32。一致（按总览精度）。,task11-noon-1207.json#/task19/distribution/groups/0/whole_r
+,ABCD,,≥1 标记行 %,97.50329960404751,,,,,,,已验证,总览 §6 为 97.5。一致（按总览精度）。,task11-noon-1207.json#/task19/distribution/groups/0
+,YaleNeuroConnect,,全脑平均 r 中位数,-0.001160152506596246,,,,,,,已验证,总览 §6 为 -0.001。一致（按总览精度）。,task11-noon-1207.json#/task19/distribution/groups/23/whole_r
+,YaleNeuroConnect,,≥1 标记行 %,40.3598971722365,,,,,,,已验证,总览 §6 为 40.4。一致（按总览精度）。,task11-noon-1207.json#/task19/distribution/groups/23
+ASD,J5-temp,C2,ΔAUROC,-0.06810965731881524,,-0.09284766183000095,-0.043043647231686855,757,,,已验证,与总览 §6 的解释口径对应,task11-noon-1207.json#/J5-temp/controls/C2/asd
+ASD,J5-temp,C2,ΔACC@0.5,-0.06605960264900668,,-0.09392035552457291,-0.03703315615196926,757,,,已验证,与总览 §6 的解释口径对应,task11-noon-1207.json#/J5-temp/controls/C2/asd
+ADHD 站内,J5-temp,C2,ΔAUROC,-0.01622318657076871,,-0.07946984301675299,0.04513148619653318,277,,,已验证,与总览 §6 的解释口径对应,task11-noon-1207.json#/J5-temp/controls/C2/adhd
+ADHD 站内,J5-temp,C2,ΔACC@0.5,-0.04357623857623849,,-0.09748382635882637,0.007690716690716677,277,,,已验证,与总览 §6 的解释口径对应,task11-noon-1207.json#/J5-temp/controls/C2/adhd
+UCLA,J5-temp,C2,ΔAUROC,-0.11219999999999997,,-0.18910083333333338,-0.035559166666666565,171,,,已验证,与总览 §6 的解释口径对应,task11-noon-1207.json#/J5-temp/controls/C2/ucla
+UCLA,J5-temp,C2,ΔACC@0.5,-0.041344537815125926,,-0.1060504201680671,0.023865546218487355,171,,,已验证,与总览 §6 的解释口径对应,task11-noon-1207.json#/J5-temp/controls/C2/ucla
+,J5-temp,C2,ΔREST2（百分点）,1.4732649011018295,,-1.7257278803592195,5.041711075425762,72,,,已验证,与总览 §6 的解释口径对应,task11-noon-1207.json#/J5-temp/controls/C2/rest_difference_pp

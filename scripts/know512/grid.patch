@@ -1,0 +1,21 @@
+--- train_grid.py
++++ knowledge_grid.py
+@@ -12,6 +12,7 @@
+ import numpy as np
+ import torch
+ import engine as e
++from pilot import losses as knowledge_loss,CONT
+ import probe
+ from train import seal
+ from stable_gps import configure_encoder
+@@ -86,8 +87,9 @@
+                     mk=edge_mask(fc,c['mask_fraction'],seed_for(11,[person['dataset'],person['id']],atlas,'train',ep))
+                     ix=mk.triu(1).nonzero().T
+                     graph=e.graph(c,person['dataset']+'/'+atlas,fc,mk,xyz).to(device)
+-                    pred=m(graph,ix.to(device));loss=(pred-fc[tuple(ix)].to(device)).square().mean()
++                    loss=knowledge_loss(m,graph,ix.to(device),fc[tuple(ix)].to(device))
+                     assert torch.isfinite(loss);losses.append(float(loss.detach()));(loss/len(views)).backward()
++                (CONT*m.knowledge.contrast()).backward()
+                 grad=float(torch.nn.utils.clip_grad_norm_(m.parameters(),1.,error_if_nonfinite=True));opt.step()
+                 if pos%50==0 or pos==len(order) or pos==1:
+                     sample=dict(step=t,loss=np.mean(losses),lr=lr,grad_norm_preclip=grad)

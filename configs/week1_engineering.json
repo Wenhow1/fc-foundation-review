@@ -1,0 +1,12 @@
+{
+  "purpose": "CPU correctness checks, not formal pretraining",
+  "seed": 11,
+  "model": {"width": 32, "layers": 2, "heads": 4, "dropout": 0.0},
+  "input": {"node_features": "visible_edge_statistics_5", "edge_features": "signed_raw_pearson", "edge_policy": "all_valid_visible", "coordinates": "not_used"},
+  "mask": {"ratio": 0.5, "unit": "symmetric_edge", "exclude_diagonal": true},
+  "reconstruction": {"decoder": "symmetric_pair_mlp", "loss": "masked_unique_edge_mse"},
+  "formal_split": "UNASSIGNED",
+  "stage2": "not_started",
+  "stage3": "not_started",
+  "stage4": "not_started"
+}

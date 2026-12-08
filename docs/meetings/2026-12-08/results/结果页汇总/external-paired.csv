@@ -1,0 +1,697 @@
+﻿cohort,model,reference,metric,value,seed_sd,ci_low,ci_high,n_people,n_seeds,registered,status,detail,source
+ASD UM_1 + YALE｜外部分类（原比例）,B,B11,ΔAUROC,0.0011979166666666874,,-0.0043790905200788675,0.007085363769328099,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,B,B11,ΔACC@0.5,-0.006249999999999978,,-0.025000000000000022,0.010416666666666666,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,B,B11,Δ平衡准确率,-0.006249999999999978,,-0.025000000000000022,0.010339188690193643,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,B,Tangent,ΔAUROC,-0.035208333333333286,,-0.08403778047980748,0.00979521661896207,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,B,Tangent,ΔACC@0.5,-0.050000000000000044,,-0.11666666666666663,0.018750000000000006,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,B,Tangent,Δ平衡准确率,-0.050000000000000044,,-0.11575994999018283,0.019622206594780398,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,B,B11,ΔAUROC,-0.001985111662531014,,-0.00789417417722023,0.0029798113338567766,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,B,B11,ΔACC@0.5,0.005249343832021025,,0.0,0.013123359580052507,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,B,B11,Δ平衡准确率,0.005252274607113305,,0.0,0.01310350529100531,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,B,Tangent,ΔAUROC,0.018362282878411906,,-0.017457574975952867,0.056713049336650105,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,B,Tangent,ΔACC@0.5,-0.010498687664041939,,-0.08661417322834652,0.07086614173228345,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,B,Tangent,Δ平衡准确率,-0.005665839536807327,,-0.07334362514016615,0.06612119625352697,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,B,B11,ΔAUROC,0.0009512279488066433,,-0.0024579575226921437,0.004560638110918843,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,B,B11,ΔACC@0.5,0.0015432098765432167,,-0.007716049382716084,0.012345679012345625,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,B,B11,Δ平衡准确率,0.001988931165686547,,-0.0077843912502710225,0.012377541640506747,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,B,Tangent,ΔAUROC,-0.03528190937391906,,-0.08143623852134065,0.006918032750965262,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,B,Tangent,ΔACC@0.5,0.03395061728395066,,-0.04320987654320988,0.11574074074074071,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,B,Tangent,Δ平衡准确率,0.0031131096506399336,,-0.05750055440326639,0.06641472737182008,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,B,B11,ΔAUROC,-0.005213675213675328,,-0.016066346641689124,0.005125724969474951,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,B,B11,ΔACC@0.5,-0.023622047244094446,,-0.04986876640419946,0.0,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,B,B11,Δ平衡准确率,-0.02688034188034194,,-0.053816322418716055,-0.0033332876962394713,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,B,Tangent,ΔAUROC,-0.06752136752136761,,-0.1479334784418092,0.007332298549403765,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,B,Tangent,ΔACC@0.5,-0.007874015748031482,,-0.0944881889763779,0.0788057742782149,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,B,Tangent,Δ平衡准确率,0.030683760683760553,,-0.04962337187666129,0.11606250192384641,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,B,Tangent,ΔAUROC,-0.03618421052631582,,-0.08520198570554292,0.009206097450184733,156,1,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd-cc/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,B,Tangent,ΔACC@0.5,-0.05128205128205132,,-0.1282051282051282,0.02564102564102566,156,1,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd-cc/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,B,Tangent,Δ平衡准确率,-0.048026315789473806,,-0.1217948717948717,0.025403524213328275,156,1,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd-cc/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C2 去 SimSiam,B11,ΔAUROC,-0.019062500000000093,,-0.035882362480539685,-0.0017958010556694416,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C2 去 SimSiam,B11,ΔACC@0.5,-0.009374999999999911,,-0.03441406250000004,0.014062500000000006,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C2 去 SimSiam,B11,Δ平衡准确率,-0.009374999999999911,,-0.034148798655099975,0.014004118882969705,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C2 去 SimSiam,Tangent,ΔAUROC,-0.05546875000000007,,-0.10500711095574301,-0.008462075561932137,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C2 去 SimSiam,Tangent,ΔACC@0.5,-0.05312499999999998,,-0.11878906250000001,0.015625,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C2 去 SimSiam,Tangent,Δ平衡准确率,-0.05312499999999998,,-0.1191740751976636,0.015355849472523985,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C2 去 SimSiam,B11,ΔAUROC,-0.0052729528535980785,,-0.022914038793026073,0.010745373173331692,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C2 去 SimSiam,B11,ΔACC@0.5,-0.009842519685039353,,-0.0295275590551181,0.009842519685039353,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C2 去 SimSiam,B11,Δ平衡准确率,-0.009057071960297813,,-0.02718884613878444,0.009486607142857137,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C2 去 SimSiam,Tangent,ΔAUROC,0.015074441687344842,,-0.02372235293650625,0.052472436513547785,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C2 去 SimSiam,Tangent,ΔACC@0.5,-0.025590551181102317,,-0.10433070866141728,0.05708661417322833,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C2 去 SimSiam,Tangent,Δ平衡准确率,-0.019975186104218445,,-0.08886709057071965,0.04860893283771391,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C2 去 SimSiam,B11,ΔAUROC,0.015327741265997896,,-0.0017491867512109014,0.03273202057570916,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C2 去 SimSiam,B11,ΔACC@0.5,0.01504629629629628,,-0.00925925925925919,0.038194444444444475,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C2 去 SimSiam,B11,Δ平衡准确率,0.00987979937737804,,-0.01276417825206432,0.03262248557041469,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C2 去 SimSiam,Tangent,ΔAUROC,-0.02090539605672781,,-0.06866957544497299,0.023375775039773717,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C2 去 SimSiam,Tangent,ΔACC@0.5,0.04745370370370372,,-0.028935185185185147,0.12618634259259243,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C2 去 SimSiam,Tangent,Δ平衡准确率,0.011003977862331427,,-0.042507164289758675,0.06685677318265462,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C2 去 SimSiam,B11,ΔAUROC,-0.010128205128205114,,-0.04179664798671643,0.02591876642798871,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C2 去 SimSiam,B11,ΔACC@0.5,-0.057086614173228245,,-0.10039370078740152,-0.011811023622047251,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C2 去 SimSiam,B11,Δ平衡准确率,-0.07044871794871788,,-0.11099829999592202,-0.02995883344500414,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C2 去 SimSiam,Tangent,ΔAUROC,-0.0724358974358974,,-0.1436961618299226,-0.0008036514336917863,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C2 去 SimSiam,Tangent,ΔACC@0.5,-0.04133858267716528,,-0.12007874015748027,0.04133858267716539,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C2 去 SimSiam,Tangent,Δ平衡准确率,-0.012884615384615383,,-0.09205324007133216,0.07020813973135091,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C2 不含偏离种子 s13,B11,ΔAUROC,0.0028125000000001066,,-0.005647416744475533,0.011841616120708939,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C2 不含偏离种子 s13,B11,ΔACC@0.5,-0.002083333333333326,,-0.020885416666666736,0.016666666666666646,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C2 不含偏离种子 s13,B11,Δ平衡准确率,-0.002083333333333326,,-0.02275643107384664,0.016064697386035345,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,ΔAUROC,-0.03359374999999987,,-0.08156853518888363,0.01105838866416067,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,ΔACC@0.5,-0.04583333333333339,,-0.11255208333333337,0.024999999999999984,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,Δ平衡准确率,-0.04583333333333339,,-0.11113071895424842,0.025014619883040837,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C2 不含偏离种子 s13,B11,ΔAUROC,-0.0016542597187758634,,-0.011361513965196416,0.007546128428072964,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C2 不含偏离种子 s13,B11,ΔACC@0.5,0.002624671916010568,,0.0,0.007874015748031519,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C2 不含偏离种子 s13,B11,Δ平衡准确率,0.002564102564102555,,0.0,0.008200136612021848,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,ΔAUROC,0.018693134822167057,,-0.016324494347138042,0.054728300851631564,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,ΔACC@0.5,-0.013123359580052396,,-0.0918635170603674,0.0656824146981624,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,Δ平衡准确率,-0.008354011579818077,,-0.07726004464285711,0.06258406905666479,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C2 不含偏离种子 s13,B11,ΔAUROC,0.004583189207886584,,-0.0026837022328621367,0.012436096556830737,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C2 不含偏离种子 s13,B11,ΔACC@0.5,0.0030864197530864335,,-0.009259259259259226,0.016975308641975346,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C2 不含偏离种子 s13,B11,Δ平衡准确率,0.003977862331373205,,-0.008336864406779632,0.019232099619508926,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,ΔAUROC,-0.03164994811483912,,-0.07759554216338126,0.010252516482568148,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,ΔACC@0.5,0.035493827160493874,,-0.04166666666666663,0.11577932098765414,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,Δ平衡准确率,0.005102040816326592,,-0.055140953402600425,0.0682352827568343,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C2 不含偏离种子 s13,B11,ΔAUROC,0.011025641025641075,,-0.011005719723111075,0.0344026198525178,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C2 不含偏离种子 s13,B11,ΔACC@0.5,-0.03149606299212593,,-0.06830708661417328,0.007874015748031482,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C2 不含偏离种子 s13,B11,Δ平衡准确率,-0.03354700854700854,,-0.07033950014114172,0.0014035640470095318,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,ΔAUROC,-0.05128205128205121,,-0.12493011592590773,0.019457618074345262,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,ΔACC@0.5,-0.015748031496062964,,-0.10236220472440942,0.07093175853018342,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C2 不含偏离种子 s13,Tangent,Δ平衡准确率,0.024017094017093954,,-0.061533362099399865,0.11037761792728712,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C3 一层,B11,ΔAUROC,-0.0033333333333332993,,-0.01396820133227121,0.007478431372549051,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C3 一层,B11,ΔACC@0.5,-0.014583333333333282,,-0.045833333333333316,0.014583333333333318,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C3 一层,B11,Δ平衡准确率,-0.014583333333333282,,-0.04590609707385269,0.014312102506546794,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C3 一层,Tangent,ΔAUROC,-0.03973958333333327,,-0.08830631912044448,0.0053533834586465675,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C3 一层,Tangent,ΔACC@0.5,-0.05833333333333335,,-0.12291666666666667,0.008333333333333304,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C3 一层,Tangent,Δ平衡准确率,-0.05833333333333335,,-0.11876164215686269,0.005666001529688756,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C3 一层,B11,ΔAUROC,0.00016542597187763075,,-0.00991193391399535,0.009692249739791804,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C3 一层,B11,ΔACC@0.5,0.002624671916010568,,-0.007874015748031482,0.015748031496062964,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C3 一层,B11,Δ平衡准确率,0.0024400330851943597,,-0.007246376811594162,0.015168449971081507,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C3 一层,Tangent,ΔAUROC,0.02051282051282055,,-0.017765403827766497,0.06000589896975734,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C3 一层,Tangent,ΔACC@0.5,-0.013123359580052396,,-0.08923884514435691,0.06561679790026247,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C3 一层,Tangent,Δ平衡准确率,-0.008478081058726272,,-0.07688821199107829,0.06186856821740407,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C3 一层,B11,ΔAUROC,-0.0027672085783466693,,-0.009878588029441627,0.003749612641171016,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C3 一层,B11,ΔACC@0.5,0.00462962962962965,,-0.009259259259259264,0.021604938271604923,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C3 一层,B11,Δ平衡准确率,0.004237288135593098,,-0.01087864627584254,0.02169416625373223,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C3 一层,Tangent,ΔAUROC,-0.039000345901072375,,-0.08674005279575529,0.006388158238320311,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C3 一层,Tangent,ΔACC@0.5,0.03703703703703709,,-0.041666666666666664,0.12037037037037035,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C3 一层,Tangent,Δ平衡准确率,0.0053614666205464845,,-0.055038011911239894,0.06994482724482716,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C3 一层,B11,ΔAUROC,0.00752136752136745,,-0.016575659604805285,0.0344237359902574,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C3 一层,B11,ΔACC@0.5,-0.06036745406824151,,-0.10761154855643044,-0.018372703412073494,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C3 一层,B11,Δ平衡准确率,-0.05405982905982898,,-0.09496755768724019,-0.017292047740991433,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C3 一层,Tangent,ΔAUROC,-0.054786324786324836,,-0.12782786794455123,0.017898930564523942,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C3 一层,Tangent,ΔACC@0.5,-0.044619422572178546,,-0.13910761154855641,0.04986876640419946,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C3 一层,Tangent,Δ平衡准确率,0.003504273504273514,,-0.08243603075565643,0.09225517679221046,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C3-half,B11,ΔAUROC,0.003593749999999951,,-0.005886880692136174,0.012947403339233976,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C3-half,B11,ΔACC@0.5,-0.014583333333333282,,-0.039583333333333304,0.006249999999999978,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C3-half,B11,Δ平衡准确率,-0.014583333333333282,,-0.03860582652872418,0.006161236424394294,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C3-half,Tangent,ΔAUROC,-0.03281250000000002,,-0.08214800163219727,0.013283741208096873,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C3-half,Tangent,ΔACC@0.5,-0.05833333333333335,,-0.125,0.014583333333333282,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C3-half,Tangent,Δ平衡准确率,-0.05833333333333335,,-0.12450295090915707,0.011498681929370366,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C3-half,B11,ΔAUROC,0.001323407775020602,,-0.007394517158668074,0.009852781879537193,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C3-half,B11,ΔACC@0.5,0.015748031496062964,,-0.002624671916010494,0.04199475065616801,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C3-half,B11,Δ平衡准确率,0.01563275434243183,,-0.0028248587570621395,0.04156641134320063,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C3-half,Tangent,ΔAUROC,0.021670802315963522,,-0.015738317947944225,0.06103371224355106,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C3-half,Tangent,ΔACC@0.5,0.0,,-0.07349081364829402,0.08136482939632543,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C3-half,Tangent,Δ平衡准确率,0.0047146401985112,,-0.0629270725188268,0.0753048531085502,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C3-half,B11,ΔAUROC,-0.0018448057188977796,,-0.009394907788892038,0.005084598706242661,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C3-half,B11,ΔACC@0.5,0.0,,-0.012345679012345623,0.012345679012345734,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C3-half,B11,Δ平衡准确率,0.00028825089357775724,,-0.012461460365958065,0.014565329492513941,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C3-half,Tangent,ΔAUROC,-0.038077943041623485,,-0.08607288664197667,0.006893425877800899,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C3-half,Tangent,ΔACC@0.5,0.03240740740740744,,-0.04475308641975306,0.1142361111111109,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C3-half,Tangent,Δ平衡准确率,0.0014124293785311437,,-0.059246252846252775,0.06617110036608657,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C3-half,B11,ΔAUROC,0.008974358974358942,,-0.013469550912473262,0.03342261601223868,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C3-half,B11,ΔACC@0.5,-0.04199475065616798,,-0.09186351706036748,0.005249343832020951,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C3-half,B11,Δ平衡准确率,-0.03948717948717928,,-0.0862044106686963,0.002111455653753709,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C3-half,Tangent,ΔAUROC,-0.053333333333333344,,-0.12710072827053961,0.02014417170376914,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C3-half,Tangent,ΔACC@0.5,-0.026246719160105014,,-0.11811023622047238,0.06561679790026247,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C3-half,Tangent,Δ平衡准确率,0.018076923076923213,,-0.07029186091686085,0.10616794749404143,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C3ns-half,B11,ΔAUROC,0.004804687500000071,,-0.005747508559550058,0.01624579951836413,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C3ns-half,B11,ΔACC@0.5,0.0,,-0.02812500000000004,0.02812500000000001,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C3ns-half,B11,Δ平衡准确率,0.0,,-0.027833633045152743,0.028349179320149635,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,C3ns-half,Tangent,ΔAUROC,-0.0316015624999999,,-0.07883889300820057,0.01480485220452099,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C3ns-half,Tangent,ΔACC@0.5,-0.04375000000000007,,-0.1109375,0.02968749999999995,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,C3ns-half,Tangent,Δ平衡准确率,-0.04375000000000007,,-0.11094493294534406,0.02857359315310023,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C3ns-half,B11,ΔAUROC,0.0013647642679900374,,-0.008712637916647366,0.011048521596562591,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C3ns-half,B11,ΔACC@0.5,0.011811023622047223,,0.0,0.031496062992125984,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C3ns-half,B11,Δ平衡准确率,0.011910669975186194,,0.0,0.03202790276667612,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,C3ns-half,Tangent,ΔAUROC,0.021712158808932958,,-0.014843056447097106,0.05847255075071074,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C3ns-half,Tangent,ΔACC@0.5,-0.003937007874015741,,-0.08070866141732286,0.07874015748031493,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,C3ns-half,Tangent,Δ平衡准确率,0.0009925558312655625,,-0.06736767474013859,0.07430635046239818,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C3ns-half,B11,ΔAUROC,0.00278882739536479,,-0.004335573129632022,0.010243637702298379,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C3ns-half,B11,ΔACC@0.5,0.00810185185185186,,-0.004629629629629678,0.02430555555555558,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C3ns-half,B11,Δ平衡准确率,0.009793324109304669,,-0.004385964912280715,0.027219851964185655,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,C3ns-half,Tangent,ΔAUROC,-0.033444309927360916,,-0.08046243767794967,0.009800204508923669,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C3ns-half,Tangent,ΔACC@0.5,0.0405092592592593,,-0.03703703703703698,0.12037037037037035,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,C3ns-half,Tangent,Δ平衡准确率,0.010917502594258055,,-0.049723011363636306,0.07350150546747712,216,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C3ns-half,B11,ΔAUROC,0.03711538461538466,,0.007719095224590091,0.06879275997515143,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C3ns-half,B11,ΔACC@0.5,-0.04330708661417315,,-0.09645669291338585,0.007874015748031482,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C3ns-half,B11,Δ平衡准确率,-0.04182692307692304,,-0.09289167425072453,0.006275947890757398,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,C3ns-half,Tangent,ΔAUROC,-0.025192307692307625,,-0.09492563613387645,0.044552099188229326,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C3ns-half,Tangent,ΔACC@0.5,-0.027559055118110187,,-0.11811023622047248,0.06697834645669266,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,C3ns-half,Tangent,Δ平衡准确率,0.015737179487179453,,-0.07142956646676668,0.10378087129927895,127,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,J4 半学习率,B11,ΔAUROC,-0.006015624999999969,,-0.02504079571313319,0.010783568229645834,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,J4 半学习率,B11,ΔACC@0.5,-0.02499999999999991,,-0.05937500000000001,0.009374999999999967,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,J4 半学习率,B11,Δ平衡准确率,-0.02499999999999991,,-0.0597377656093532,0.009264253700229213,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,J4 半学习率,Tangent,ΔAUROC,-0.04242187499999994,,-0.09415869125777637,0.004618764774390701,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,J4 半学习率,Tangent,ΔACC@0.5,-0.06874999999999998,,-0.13437499999999997,-0.003124999999999989,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,J4 半学习率,Tangent,Δ平衡准确率,-0.06874999999999998,,-0.1309536848693475,-0.005952170074453948,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,J4 半学习率,B11,ΔAUROC,0.002481389578163795,,-0.012810760694245653,0.017721526041971473,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,J4 半学习率,B11,ΔACC@0.5,0.0275590551181103,,-0.007874015748031538,0.07086614173228345,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,J4 半学习率,B11,Δ平衡准确率,0.02710918114143923,,-0.010092612310655192,0.07035528495159682,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,J4 半学习率,Tangent,ΔAUROC,0.022828784119106715,,-0.016544148634637934,0.06258110119047604,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,J4 半学习率,Tangent,ΔACC@0.5,0.011811023622047334,,-0.06692913385826771,0.09055118110236221,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,J4 半学习率,Tangent,Δ平衡准确率,0.0161910669975186,,-0.05522658338088238,0.08828811938700917,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,J4 半学习率,B11,ΔAUROC,0.00795572466274641,,-0.008592829101584319,0.024777763217412076,216,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,J4 半学习率,B11,ΔACC@0.5,0.01851851851851849,,-0.00462962962962965,0.04629629629629628,216,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,J4 半学习率,B11,Δ平衡准确率,0.017813905223106108,,-0.005558908045976993,0.043749999999999956,216,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,J4 半学习率,Tangent,ΔAUROC,-0.028277412659979295,,-0.07846289062499996,0.018021232054503622,216,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,J4 半学习率,Tangent,ΔACC@0.5,0.05092592592592593,,-0.02777777777777779,0.1296296296296297,216,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,J4 半学习率,Tangent,Δ平衡准确率,0.018938083708059494,,-0.043657037407037365,0.08125267047436348,216,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,J4 半学习率,B11,ΔAUROC,0.007948717948717987,,-0.025678375417152597,0.04218266253869968,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,J4 半学习率,B11,ΔACC@0.5,-0.05905511811023623,,-0.11417322834645671,0.0,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,J4 半学习率,B11,Δ平衡准确率,-0.05884615384615377,,-0.11483114172320673,-0.0025512132109506095,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,J4 半学习率,Tangent,ΔAUROC,-0.0543589743589743,,-0.12963137009189643,0.021253117106896702,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,J4 半学习率,Tangent,ΔACC@0.5,-0.04330708661417326,,-0.13779527559055116,0.055118110236220486,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,J4 半学习率,Tangent,Δ平衡准确率,-0.0012820512820512775,,-0.09122530328198934,0.09105194805194808,127,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,J4 原学习率,B11,ΔAUROC,-0.002187500000000009,,-0.020471212500115844,0.014065192844832718,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,J4 原学习率,B11,ΔACC@0.5,-0.02499999999999991,,-0.05625000000000002,0.006250000000000089,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,J4 原学习率,B11,Δ平衡准确率,-0.02499999999999991,,-0.05797486482727434,0.006801599859353055,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,J4 原学习率,Tangent,ΔAUROC,-0.03859374999999998,,-0.09004313725490194,0.0077179936575669,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,J4 原学习率,Tangent,ΔACC@0.5,-0.06874999999999998,,-0.13124999999999998,0.0,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,J4 原学习率,Tangent,Δ平衡准确率,-0.06874999999999998,,-0.12990652763600125,-0.006244352409638565,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,J4 原学习率,B11,ΔAUROC,-0.0009925558312654514,,-0.015902881271733758,0.014158501456947753,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,J4 原学习率,B11,ΔACC@0.5,0.023622047244094557,,-0.007874015748031482,0.06299212598425197,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,J4 原学习率,B11,Δ平衡准确率,0.023449131513647692,,-0.008808933002481315,0.059850901839934696,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,J4 原学习率,Tangent,ΔAUROC,0.01935483870967747,,-0.019854588834614918,0.05871562551152505,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,J4 原学习率,Tangent,ΔACC@0.5,0.007874015748031593,,-0.07086614173228345,0.08661417322834652,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,J4 原学习率,Tangent,Δ平衡准确率,0.01253101736972706,,-0.061263020833333286,0.08841765873015872,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,J4 原学习率,B11,ΔAUROC,0.009685230024213065,,-0.006960489168428471,0.026945017654513778,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,J4 原学习率,B11,ΔACC@0.5,0.01388888888888895,,-0.01388888888888884,0.04166666666666663,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,J4 原学习率,B11,Δ平衡准确率,0.012711864406779627,,-0.014583333333333393,0.0404759850945597,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,J4 原学习率,Tangent,ΔAUROC,-0.02654790729851264,,-0.07605015088081775,0.0194916655203736,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,J4 原学习率,Tangent,ΔACC@0.5,0.04629629629629639,,-0.03703703703703698,0.1296296296296296,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,J4 原学习率,Tangent,Δ平衡准确率,0.013836042891733014,,-0.0474716202270381,0.0775907988832288,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,J4 原学习率,B11,ΔAUROC,-0.0005128205128205332,,-0.03322995059537501,0.03136924523648608,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,J4 原学习率,B11,ΔACC@0.5,-0.055118110236220375,,-0.11023622047244097,0.0,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,J4 原学习率,B11,Δ平衡准确率,-0.05256410256410249,,-0.10570552869391084,2.71002710025634e-05,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,J4 原学习率,Tangent,ΔAUROC,-0.06282051282051282,,-0.13659754257250822,0.00980964242904233,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,J4 原学习率,Tangent,ΔACC@0.5,-0.03937007874015741,,-0.13385826771653542,0.055118110236220486,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,J4 原学习率,Tangent,Δ平衡准确率,0.0050000000000000044,,-0.08269439895205465,0.09741932942585238,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,P0-C 留出 CC200,B11,ΔAUROC,-0.008124999999999938,,-0.022784803921568637,0.0062509890805506636,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,P0-C 留出 CC200,B11,ΔACC@0.5,-0.03125,,-0.06874999999999998,0.0031249999999999334,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,P0-C 留出 CC200,B11,Δ平衡准确率,-0.03125,,-0.06804171273772673,0.002809474290072675,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,P0-C 留出 CC200,Tangent,ΔAUROC,-0.04453124999999991,,-0.0953588282578306,0.0024223421385411894,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,P0-C 留出 CC200,Tangent,ΔACC@0.5,-0.07500000000000007,,-0.14687499999999998,-0.003124999999999989,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,P0-C 留出 CC200,Tangent,Δ平衡准确率,-0.07500000000000007,,-0.14375,-0.0029380585750181836,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,P0-C 留出 CC200,B11,ΔAUROC,-0.0050868486352356745,,-0.018487076063345303,0.007123214806287356,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,P0-C 留出 CC200,B11,ΔACC@0.5,-0.003937007874015741,,-0.02755905511811016,0.015748031496062964,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,P0-C 留出 CC200,B11,Δ平衡准确率,-0.004590570719603004,,-0.025175392847785524,0.014220069547938365,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,P0-C 留出 CC200,Tangent,ΔAUROC,0.015260545905707246,,-0.020154642827839877,0.05100053119817572,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,P0-C 留出 CC200,Tangent,ΔACC@0.5,-0.019685039370078705,,-0.08661417322834652,0.05511811023622043,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,P0-C 留出 CC200,Tangent,Δ平衡准确率,-0.015508684863523636,,-0.08055488529163049,0.05082002345601384,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,P0-C 留出 CC200,B11,ΔAUROC,-0.0007350397786233254,,-0.010611658683604253,0.008787357568983328,216,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,P0-C 留出 CC200,B11,ΔACC@0.5,0.00462962962962965,,-0.016203703703703665,0.023148148148148195,216,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,P0-C 留出 CC200,B11,Δ平衡准确率,0.006399169837426388,,-0.013274388991067662,0.02552657065571984,216,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,P0-C 留出 CC200,Tangent,ΔAUROC,-0.03696817710134903,,-0.08238567250099221,0.005513857886904752,216,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,P0-C 留出 CC200,Tangent,ΔACC@0.5,0.03703703703703709,,-0.03935185185185183,0.11342592592592593,216,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,P0-C 留出 CC200,Tangent,Δ平衡准确率,0.007523348322379775,,-0.05094055250305248,0.06813526096544971,216,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,P0-C 留出 CC200,B11,ΔAUROC,0.008846153846153837,,-0.007326718679330639,0.02804704066968223,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,P0-C 留出 CC200,B11,ΔACC@0.5,-0.03937007874015752,,-0.07096456692913389,-0.011811023622047223,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,P0-C 留出 CC200,B11,Δ平衡准确率,-0.03775641025641019,,-0.07246805876771635,-0.008741418916051305,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,P0-C 留出 CC200,Tangent,ΔAUROC,-0.05346153846153845,,-0.12825613725679544,0.01871165229073771,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,P0-C 留出 CC200,Tangent,ΔACC@0.5,-0.023622047244094557,,-0.11023622047244092,0.06692913385826771,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,P0-C 留出 CC200,Tangent,Δ平衡准确率,0.019807692307692304,,-0.057084765724471534,0.1068391848108828,127,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P0-C 留出 CC200,B11,ΔAUROC,-0.008223684210526327,,-0.024031975183588974,0.006420104847494532,156,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P0-C 留出 CC200,B11,ΔACC@0.5,-0.03205128205128205,,-0.07051282051282048,0.0,156,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P0-C 留出 CC200,B11,Δ平衡准确率,-0.0328947368421052,,-0.07068084675684931,-0.0005011491549481102,156,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P0-C 留出 CC200,Tangent,ΔAUROC,-0.044407894736842146,,-0.09622239337868976,0.003621803350969981,156,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P0-C 留出 CC200,Tangent,ΔACC@0.5,-0.08333333333333337,,-0.15705128205128205,-0.012740384615385009,156,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P0-C 留出 CC200,Tangent,Δ平衡准确率,-0.080921052631579,,-0.152904108187435,-0.010562222587539083,156,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,P1a05-C 留出 CC200,B11,ΔAUROC,-0.02098958333333334,,-0.038517109825341074,-0.0044902696912049525,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,P1a05-C 留出 CC200,B11,ΔACC@0.5,-0.03541666666666654,,-0.07291666666666667,-3.700743415417188e-17,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,P1a05-C 留出 CC200,B11,Δ平衡准确率,-0.03541666666666654,,-0.07244752949683013,-0.0009486552124674568,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,ΔAUROC,-0.05739583333333331,,-0.10913493889251284,-0.008402033246697029,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,ΔACC@0.5,-0.07916666666666661,,-0.14796875000000007,-0.010364583333333547,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,Δ平衡准确率,-0.07916666666666661,,-0.14943875006142807,-0.008105581643773885,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,P1a05-C 留出 CC200,B11,ΔAUROC,-0.004383788254756049,,-0.014971586787251606,0.005707550954902953,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,P1a05-C 留出 CC200,B11,ΔACC@0.5,0.0,,-0.01837270341207346,0.018372703412073532,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,P1a05-C 留出 CC200,B11,Δ平衡准确率,-0.0001240694789081953,,-0.018074731994115245,0.0187406296851574,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,ΔAUROC,0.01596360628618687,,-0.019215899993038205,0.05169690025586375,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,ΔACC@0.5,-0.015748031496062964,,-0.08923884514435691,0.060367454068241476,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,Δ平衡准确率,-0.011042183622828827,,-0.07681919862826743,0.05593093559977886,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,P1a05-C 留出 CC200,B11,ΔAUROC,0.0027672085783465583,,-0.00586177833965439,0.011317261056844366,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,P1a05-C 留出 CC200,B11,ΔACC@0.5,0.0,,-0.016975308641975273,0.016975308641975273,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,P1a05-C 留出 CC200,B11,Δ平衡准确率,0.001153003574311029,,-0.01543209876543206,0.018519154456654426,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,ΔAUROC,-0.03346592874437915,,-0.07755591475095788,0.007471434712792306,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,ΔACC@0.5,0.03240740740740744,,-0.043209876543209846,0.1141975308641975,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,Δ平衡准确率,0.0022771820592644154,,-0.0571018265883381,0.06379114821614155,216,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,P1a05-C 留出 CC200,B11,ΔAUROC,-0.01119658119658129,,-0.0299304515033463,0.007373889774647146,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,P1a05-C 留出 CC200,B11,ΔACC@0.5,-0.06036745406824151,,-0.09455380577427826,-0.026246719160105052,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,P1a05-C 留出 CC200,B11,Δ平衡准确率,-0.06290598290598293,,-0.09893599147914628,-0.028766552205231503,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,ΔAUROC,-0.07350427350427358,,-0.1503444752590862,0.000496845466983339,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,ΔACC@0.5,-0.044619422572178546,,-0.1286089238845144,0.03937007874015752,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,Δ平衡准确率,-0.005341880341880434,,-0.08321686112072163,0.07682479927207983,127,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P1a05-C 留出 CC200,B11,ΔAUROC,-0.021546052631578938,,-0.04093222203884023,-0.004515501231791674,156,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P1a05-C 留出 CC200,B11,ΔACC@0.5,-0.03418803418803418,,-0.07264957264957266,-3.700743415417188e-17,156,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P1a05-C 留出 CC200,B11,Δ平衡准确率,-0.03486842105263155,,-0.07321587646475229,-0.001229107272625719,156,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,ΔAUROC,-0.05773026315789476,,-0.11133378343621396,-0.00858142778541561,156,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,ΔACC@0.5,-0.0854700854700855,,-0.16025641025641024,-0.010683760683760682,156,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,P1a05-C 留出 CC200,Tangent,Δ平衡准确率,-0.08289473684210535,,-0.1524772406472904,-0.01051117376775283,156,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3ns,B11,ΔAUROC,0.0048437500000000355,,-0.013746936711658539,0.023656988539122695,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3ns,B11,ΔACC@0.5,0.0,,-0.04375000000000007,0.04375000000000007,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3ns,B11,Δ平衡准确率,0.0,,-0.04524279448621549,0.04542677717019821,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,ΔAUROC,-0.03156249999999994,,-0.07991929438409144,0.013895217892310942,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,ΔACC@0.5,-0.04375000000000007,,-0.10625000000000007,0.025000000000000022,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,Δ平衡准确率,-0.04375000000000007,,-0.10713014685366451,0.02423205076686082,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3ns,B11,ΔAUROC,0.001240694789081842,,-0.012497629533447538,0.015376984126984072,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3ns,B11,ΔACC@0.5,0.015748031496062964,,-0.015944881889763847,0.055118110236220486,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3ns,B11,Δ平衡准确率,0.016129032258064613,,-0.018410724156992655,0.05551415797317438,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,ΔAUROC,0.021588089330024762,,-0.01685145595797003,0.06175825327336591,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,ΔACC@0.5,0.0,,-0.07874015748031493,0.08661417322834641,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,Δ平衡准确率,0.005210918114143981,,-0.06617794486215545,0.08086205941453573,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3ns,B11,ΔAUROC,0.0005188516084398964,,-0.013793317001589367,0.014858289241622613,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3ns,B11,ΔACC@0.5,-0.00925925925925919,,-0.03703703703703698,0.01388888888888895,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3ns,B11,Δ平衡准确率,-0.007609823590453146,,-0.034578998746976695,0.01832768617183405,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,ΔAUROC,-0.03571428571428581,,-0.08342931616564125,0.009819143594272123,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,ΔACC@0.5,0.02314814814814825,,-0.05092592592592593,0.10185185185185186,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,Δ平衡准确率,-0.00648564510549976,,-0.06559241709851013,0.05558615263571977,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3ns,B11,ΔAUROC,0.0012820512820512775,,-0.04841153356319697,0.04857565326240025,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3ns,B11,ΔACC@0.5,-0.055118110236220375,,-0.11811023622047245,0.007874015748031482,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3ns,B11,Δ平衡准确率,-0.07025641025641027,,-0.13847222222222216,-0.0068580029605451,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,ΔAUROC,-0.06102564102564101,,-0.14050621005978148,0.01974290460228942,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,ΔACC@0.5,-0.03937007874015741,,-0.1261811023622047,0.055118110236220486,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3ns,Tangent,Δ平衡准确率,-0.01269230769230778,,-0.10821220330237366,0.08208952887829453,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3,B11,ΔAUROC,0.00203125000000004,,-0.016253727159704905,0.01945812693498449,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3,B11,ΔACC@0.5,-0.018749999999999933,,-0.05640625000000001,0.02499999999999991,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3,B11,Δ平衡准确率,-0.018749999999999933,,-0.05924131821403259,0.023816224425980515,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3,Tangent,ΔAUROC,-0.03437499999999993,,-0.08235762810559005,0.011439162243844907,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3,Tangent,ΔACC@0.5,-0.0625,,-0.13124999999999998,0.006249999999999978,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,TG1-tgt-C3,Tangent,Δ平衡准确率,-0.0625,,-0.1261936090225565,0.004204255648217901,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3,B11,ΔAUROC,0.006451612903225823,,-0.005704577611596087,0.019445464449904224,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3,B11,ΔACC@0.5,0.015748031496062964,,0.0,0.03937007874015752,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3,B11,Δ平衡准确率,0.01538461538461533,,0.0,0.040322580645161255,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3,Tangent,ΔAUROC,0.026799007444168743,,-0.013636476370851403,0.06854792944399124,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3,Tangent,ΔACC@0.5,0.0,,-0.07086614173228345,0.07874015748031493,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,TG1-tgt-C3,Tangent,Δ平衡准确率,0.004466501240694698,,-0.0629197743207961,0.07556785107931112,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3,B11,ΔAUROC,-0.0032860601867865658,,-0.017153293199543753,0.011501733753085427,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3,B11,ΔACC@0.5,-0.01388888888888884,,-0.04166666666666663,0.009259259259259245,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3,B11,Δ平衡准确率,-0.012711864406779738,,-0.040548492027212425,0.010419407894736792,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3,Tangent,ΔAUROC,-0.03951919750951227,,-0.08859568365639411,0.006704430277396246,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3,Tangent,ΔACC@0.5,0.0185185185185186,,-0.05555555555555558,0.1018518518518518,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,TG1-tgt-C3,Tangent,Δ平衡准确率,-0.011587685921826352,,-0.07109668512602617,0.05282430951513323,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3,B11,ΔAUROC,0.031282051282051304,,-0.01282525133057358,0.07619422244422237,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3,B11,ΔACC@0.5,-0.015748031496062964,,-0.08661417322834652,0.047244094488189003,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3,B11,Δ平衡准确率,-0.03987179487179482,,-0.10822299870652485,0.02194952670568866,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3,Tangent,ΔAUROC,-0.031025641025640982,,-0.10439321978381921,0.042674188188855516,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3,Tangent,ΔACC@0.5,0.0,,-0.07874015748031504,0.07874015748031493,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,TG1-tgt-C3,Tangent,Δ平衡准确率,0.017692307692307674,,-0.06757363297948904,0.10129967303822925,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,原始 Pearson,B11,ΔAUROC,-0.002187500000000009,,-0.019843827526761934,0.015243808841713839,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,原始 Pearson,B11,ΔACC@0.5,-0.03749999999999998,,-0.08124999999999993,0.0,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,原始 Pearson,B11,Δ平衡准确率,-0.03749999999999998,,-0.07858517781226798,0.0,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,原始 Pearson,Tangent,ΔAUROC,-0.03859374999999998,,-0.08872436020575868,0.005804051395774153,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,原始 Pearson,Tangent,ΔACC@0.5,-0.08125000000000004,,-0.14390625000000004,-0.012500000000000067,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,原始 Pearson,Tangent,Δ平衡准确率,-0.08125000000000004,,-0.14432069235316353,-0.013902478796135003,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,原始 Pearson,B11,ΔAUROC,0.013895781637717097,,-0.00595682755275295,0.035906152658254614,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,原始 Pearson,B11,ΔACC@0.5,0.007874015748031482,,-0.015748031496063075,0.03937007874015741,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,原始 Pearson,B11,Δ平衡准确率,0.007692307692307665,,-0.017640914413455448,0.03898059458701235,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,原始 Pearson,Tangent,ΔAUROC,0.03424317617866002,,-0.011930143739254103,0.0822180920817786,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,原始 Pearson,Tangent,ΔACC@0.5,-0.007874015748031482,,-0.08661417322834641,0.07086614173228356,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/paired/Tangent
+ADHD OHSU + NI｜外部分类（原比例）,原始 Pearson,Tangent,Δ平衡准确率,-0.003225806451612967,,-0.07753302592223334,0.07218045112781946,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/paired/Tangent
+ADHD NYU｜外部分类（原比例）,原始 Pearson,B11,ΔAUROC,-0.003026634382566673,,-0.017727917045663198,0.011414823731806955,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,原始 Pearson,B11,ΔACC@0.5,-0.00925925925925919,,-0.03703703703703709,0.01388888888888895,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,原始 Pearson,B11,Δ平衡准确率,-0.010204081632653184,,-0.03984341017833837,0.01485274360184967,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,原始 Pearson,Tangent,ΔAUROC,-0.03925977170529238,,-0.09277679653500812,0.008848386353376519,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,原始 Pearson,Tangent,ΔACC@0.5,0.02314814814814825,,-0.05567129629629631,0.10648148148148145,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/paired/Tangent
+ADHD NYU｜外部分类（原比例）,原始 Pearson,Tangent,Δ平衡准确率,-0.009079903147699797,,-0.06940251977984174,0.05768436215490911,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/paired/Tangent
+SZ COBRE｜外部分类（原比例）,原始 Pearson,B11,ΔAUROC,-0.015128205128205119,,-0.052014278429372784,0.02014915859255472,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,原始 Pearson,B11,ΔACC@0.5,-0.07874015748031493,,-0.1417322834645669,-0.023622047244094446,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,原始 Pearson,B11,Δ平衡准确率,-0.08141025641025634,,-0.14324763566890403,-0.0263125644994841,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,原始 Pearson,Tangent,ΔAUROC,-0.0774358974358974,,-0.15139917976760087,-0.0007500000000000807,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,原始 Pearson,Tangent,ΔACC@0.5,-0.06299212598425197,,-0.14960629921259838,0.023622047244094557,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/paired/Tangent
+SZ COBRE｜外部分类（原比例）,原始 Pearson,Tangent,Δ平衡准确率,-0.02384615384615385,,-0.10286147186147188,0.060130382775119735,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,原始 Pearson,B11,ΔAUROC,-0.0018092105263157743,,-0.019227935742153777,0.01661274872392678,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,原始 Pearson,B11,ΔACC@0.5,-0.038461538461538436,,-0.08333333333333337,0.0,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,原始 Pearson,B11,Δ平衡准确率,-0.0384868421052631,,-0.08326654885199192,4.1098142363719106e-06,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,原始 Pearson,Tangent,ΔAUROC,-0.03799342105263159,,-0.08734130928088936,0.00822439677600091,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,原始 Pearson,Tangent,ΔACC@0.5,-0.08974358974358976,,-0.16025641025641024,-0.019230769230769273,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,原始 Pearson,Tangent,Δ平衡准确率,-0.0865131578947369,,-0.1557551807760141,-0.01918839126559718,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/paired/Tangent
+ASD UM_1 + YALE｜外部分类（原比例）,切空间,B11,ΔAUROC,0.03640624999999997,,-0.007963318494866806,0.08534228955320122,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,切空间,B11,ΔACC@0.5,0.04375000000000007,,-0.025000000000000022,0.11250000000000004,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd/paired/B11
+ASD UM_1 + YALE｜外部分类（原比例）,切空间,B11,Δ平衡准确率,0.04375000000000007,,-0.028937435051042296,0.11023686679174473,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,切空间,B11,ΔAUROC,-0.02034739454094292,,-0.05920577543828484,0.01687127976190478,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,切空间,B11,ΔACC@0.5,0.015748031496062964,,-0.06299212598425197,0.0944881889763779,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/adhd/paired/B11
+ADHD OHSU + NI｜外部分类（原比例）,切空间,B11,Δ平衡准确率,0.010918114143920632,,-0.06131905595709602,0.07873608781625263,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/adhd/paired/B11
+ADHD NYU｜外部分类（原比例）,切空间,B11,ΔAUROC,0.036233137322725706,,-0.006619751586673136,0.08368370937606975,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,切空间,B11,ΔACC@0.5,-0.03240740740740744,,-0.1157407407407407,0.04629629629629628,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/nyu/paired/B11
+ADHD NYU｜外部分类（原比例）,切空间,B11,Δ平衡准确率,-0.0011241784849533865,,-0.06619122432410922,0.060714516267680145,216,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/nyu/paired/B11
+SZ COBRE｜外部分类（原比例）,切空间,B11,ΔAUROC,0.062307692307692286,,-0.013641199226305639,0.14278237865194382,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,切空间,B11,ΔACC@0.5,-0.015748031496062964,,-0.10236220472440949,0.07086614173228345,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/ucla/paired/B11
+SZ COBRE｜外部分类（原比例）,切空间,B11,Δ平衡准确率,-0.05756410256410249,,-0.14206222776806243,0.027117125727327468,127,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/ucla/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,切空间,B11,ΔAUROC,0.03618421052631582,,-0.009206097450184733,0.0852019857055429,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd-cc/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,切空间,B11,ΔACC@0.5,0.05128205128205132,,-0.02564102564102566,0.1282051282051282,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd-cc/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（原比例）,切空间,B11,Δ平衡准确率,0.048026315789473806,,-0.02540352421332829,0.1217948717948717,156,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd-cc/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,B,B11,ΔAUROC,0.0011979166666666874,,-0.004480468750000033,0.0066171875000000015,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,B,B11,ΔACC@0.5,-0.006249999999999978,,-0.025000000000000022,0.010416666666666666,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,B,B11,Δ平衡准确率,-0.006249999999999978,,-0.025000000000000022,0.010416666666666666,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,B,Tangent,ΔAUROC,-0.035208333333333286,,-0.0848502604166667,0.012397135416666635,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,B,Tangent,ΔACC@0.5,-0.050000000000000044,,-0.11875000000000002,0.018750000000000006,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,B,Tangent,Δ平衡准确率,-0.050000000000000044,,-0.11875000000000002,0.018750000000000006,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,B,B11,ΔAUROC,-0.001990938258758179,,-0.007630939993062784,0.0033818938605619056,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,B,B11,ΔACC@0.5,0.005252688172042941,,0.0,0.013440860215053788,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,B,B11,Δ平衡准确率,0.005252688172042941,,0.0,0.013440860215053788,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,B,Tangent,ΔAUROC,0.018453780783905693,,-0.017950052029136247,0.05792793964620185,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,B,Tangent,ΔACC@0.5,-0.005465053763440864,,-0.07795698924731176,0.06989247311827955,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,B,Tangent,Δ平衡准确率,-0.005465053763440864,,-0.07795698924731176,0.06989247311827955,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,B,B11,ΔAUROC,0.0009459947244203626,,-0.002707205331112054,0.005033492989032327,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,B,B11,ΔACC@0.5,0.001960884353741421,,-0.008503401360544246,0.013605442176870727,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,B,B11,Δ平衡准确率,0.001960884353741421,,-0.008503401360544246,0.013605442176870727,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,B,Tangent,ΔAUROC,-0.0351617208107734,,-0.08385481743717897,0.014785506039150374,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,B,Tangent,ΔACC@0.5,0.003078231292516831,,-0.06292517006802723,0.07482993197278905,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,B,Tangent,Δ平衡准确率,0.003078231292516831,,-0.06292517006802723,0.07482993197278905,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,B,B11,ΔAUROC,-0.005232186883629142,,-0.018367850098619336,0.00788954635108478,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,B,B11,ΔACC@0.5,-0.02681410256410266,,-0.05769230769230771,3.700743415417188e-17,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,B,B11,Δ平衡准确率,-0.02681410256410266,,-0.05769230769230771,3.700743415417188e-17,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,B,Tangent,ΔAUROC,-0.0679477933925049,,-0.16519970414201182,0.024808925049309483,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,B,Tangent,ΔACC@0.5,0.03035416666666657,,-0.06410256410256406,0.12499999999999996,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,B,Tangent,Δ平衡准确率,0.03035416666666657,,-0.06410256410256406,0.12499999999999996,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/B/ucla/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,B,Tangent,ΔAUROC,-0.0361607513850416,,-0.08588556094182832,0.010734072022160701,152,1,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd-cc/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,B,Tangent,ΔACC@0.5,-0.0478388157894738,,-0.125,0.026315789473684292,152,1,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd-cc/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,B,Tangent,Δ平衡准确率,-0.0478388157894738,,-0.125,0.026315789473684292,152,1,3,已验证,,task11-noon-1207.json#/task16_external/means/B/asd-cc/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C2 去 SimSiam,B11,ΔAUROC,-0.019062500000000093,,-0.03601660156249997,-0.0022636718749999775,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C2 去 SimSiam,B11,ΔACC@0.5,-0.009374999999999911,,-0.03437499999999996,0.014062500000000033,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C2 去 SimSiam,B11,Δ平衡准确率,-0.009374999999999911,,-0.03437499999999996,0.014062500000000033,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C2 去 SimSiam,Tangent,ΔAUROC,-0.05546875000000007,,-0.10579296874999994,-0.006360351562500075,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C2 去 SimSiam,Tangent,ΔACC@0.5,-0.05312499999999998,,-0.12343749999999995,0.018750000000000017,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C2 去 SimSiam,Tangent,Δ平衡准确率,-0.05312499999999998,,-0.12343749999999995,0.018750000000000017,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C2 去 SimSiam,B11,ΔAUROC,-0.005246130332986376,,-0.021010015608740946,0.012100026014568157,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C2 去 SimSiam,B11,ΔACC@0.5,-0.00911995967741941,,-0.026209677419354843,0.008064516129032279,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C2 去 SimSiam,B11,Δ平衡准确率,-0.00911995967741941,,-0.026209677419354843,0.008064516129032279,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C2 去 SimSiam,Tangent,ΔAUROC,0.015198588709677496,,-0.022569263787721134,0.056197970863683645,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C2 去 SimSiam,Tangent,ΔACC@0.5,-0.019837701612903214,,-0.08870967741935479,0.05645161290322584,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C2 去 SimSiam,Tangent,Δ平衡准确率,-0.019837701612903214,,-0.08870967741935479,0.05645161290322584,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C2 去 SimSiam,B11,ΔAUROC,0.01518614639733451,,-0.003357975843398615,0.03342357351103703,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C2 去 SimSiam,B11,ΔACC@0.5,0.009736607142857179,,-0.014030612244897933,0.03316326530612243,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C2 去 SimSiam,B11,Δ平衡准确率,0.009736607142857179,,-0.014030612244897933,0.03316326530612243,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C2 去 SimSiam,Tangent,ΔAUROC,-0.020921569137859253,,-0.06976324968763015,0.029390097875885063,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C2 去 SimSiam,Tangent,ΔACC@0.5,0.010853954081632589,,-0.04846938775510207,0.07525510204081631,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C2 去 SimSiam,Tangent,Δ平衡准确率,0.010853954081632589,,-0.04846938775510207,0.07525510204081631,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C2 去 SimSiam,B11,ΔAUROC,-0.009958903476331216,,-0.049186390532544366,0.028393121301775112,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C2 去 SimSiam,B11,ΔACC@0.5,-0.07020913461538458,,-0.11784855769230772,-0.02163461538461539,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C2 去 SimSiam,B11,Δ平衡准确率,-0.07020913461538458,,-0.11784855769230772,-0.02163461538461539,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C2 去 SimSiam,Tangent,ΔAUROC,-0.07267450998520697,,-0.16216947115384617,0.012040033284023513,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C2 去 SimSiam,Tangent,ΔACC@0.5,-0.013040865384615352,,-0.10342548076923082,0.07932692307692302,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C2 去 SimSiam,Tangent,Δ平衡准确率,-0.013040865384615352,,-0.10342548076923082,0.07932692307692302,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C2 去 SimSiam/ucla/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C2 不含偏离种子 s13,B11,ΔAUROC,0.0028125000000001066,,-0.005678385416666684,0.011251302083333308,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C2 不含偏离种子 s13,B11,ΔACC@0.5,-0.002083333333333326,,-0.022916666666666623,0.01666666666666668,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C2 不含偏离种子 s13,B11,Δ平衡准确率,-0.002083333333333326,,-0.022916666666666623,0.01666666666666668,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,ΔAUROC,-0.03359374999999987,,-0.08323307291666662,0.01390885416666666,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,ΔACC@0.5,-0.04583333333333339,,-0.1166666666666667,0.025000000000000022,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,Δ平衡准确率,-0.04583333333333339,,-0.1166666666666667,0.025000000000000022,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C2 不含偏离种子 s13,B11,ΔAUROC,-0.0016548300381546976,,-0.011015001734304572,0.00815339923690603,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C2 不含偏离种子 s13,B11,ΔACC@0.5,0.0025430107526881462,,0.0,0.008064516129032287,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C2 不含偏离种子 s13,B11,Δ平衡准确率,0.0025430107526881462,,0.0,0.008064516129032287,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,ΔAUROC,0.018789889004509175,,-0.01682492195629547,0.057932275407561525,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,ΔACC@0.5,-0.008174731182795658,,-0.07795698924731187,0.06720430107526887,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,Δ平衡准确率,-0.008174731182795658,,-0.07795698924731187,0.06720430107526887,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C2 不含偏离种子 s13,B11,ΔAUROC,0.004598170901013443,,-0.003508086908232687,0.012598917117867538,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C2 不含偏离种子 s13,B11,ΔACC@0.5,0.0039523809523810405,,-0.008503401360544246,0.018707482993197282,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C2 不含偏离种子 s13,B11,Δ平衡准确率,0.0039523809523810405,,-0.008503401360544246,0.018707482993197282,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,ΔAUROC,-0.03150954463418032,,-0.07920658059142022,0.01739466194641118,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,ΔACC@0.5,0.00506972789115645,,-0.06292517006802718,0.07482993197278913,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,Δ平衡准确率,0.00506972789115645,,-0.06292517006802718,0.07482993197278913,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C2 不含偏离种子 s13,B11,ΔAUROC,0.011073471400394608,,-0.015412352071005908,0.03847078402366856,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C2 不含偏离种子 s13,B11,ΔACC@0.5,-0.03338621794871788,,-0.08012820512820507,0.012820512820512813,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C2 不含偏离种子 s13,B11,Δ平衡准确率,-0.03338621794871788,,-0.08012820512820507,0.012820512820512813,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,ΔAUROC,-0.051642135108481146,,-0.13979289940828402,0.03417467948717931,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,ΔACC@0.5,0.023782051282051353,,-0.07371794871794872,0.12179487179487176,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C2 不含偏离种子 s13,Tangent,Δ平衡准确率,0.023782051282051353,,-0.07371794871794872,0.12179487179487176,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C2 不含偏离种子 s13/ucla/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C3 一层,B11,ΔAUROC,-0.0033333333333332993,,-0.013595052083333293,0.007604166666666635,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C3 一层,B11,ΔACC@0.5,-0.014583333333333282,,-0.04583333333333339,0.014583333333333356,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C3 一层,B11,Δ平衡准确率,-0.014583333333333282,,-0.04583333333333339,0.014583333333333356,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C3 一层,Tangent,ΔAUROC,-0.03973958333333327,,-0.08751041666666662,0.006410156249999964,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C3 一层,Tangent,ΔACC@0.5,-0.05833333333333335,,-0.12296875000000004,0.006249999999999978,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C3 一层,Tangent,Δ平衡准确率,-0.05833333333333335,,-0.12296875000000004,0.006249999999999978,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C3 一层,B11,ΔAUROC,0.00018240548040238114,,-0.009191814082552874,0.010579257717655149,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C3 一层,B11,ΔACC@0.5,0.0024408602150536307,,-0.005443548387096802,0.016129032258064502,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C3 一层,B11,Δ平衡准确率,0.0024408602150536307,,-0.005443548387096802,0.016129032258064502,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C3 一层,Tangent,ΔAUROC,0.020627124523066254,,-0.017609694762400263,0.06157865071106482,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C3 一层,Tangent,ΔACC@0.5,-0.008276881720430174,,-0.07795698924731177,0.06720430107526876,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C3 一层,Tangent,Δ平衡准确率,-0.008276881720430174,,-0.07795698924731177,0.06720430107526876,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C3 一层,B11,ΔAUROC,-0.002770095793419358,,-0.010656150215188068,0.004755830903790167,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C3 一层,B11,ΔACC@0.5,0.00422959183673477,,-0.010204081632653073,0.023809523809523798,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C3 一层,B11,Δ平衡准确率,0.00422959183673477,,-0.010204081632653073,0.023809523809523798,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C3 一层,Tangent,ΔAUROC,-0.03887781132861312,,-0.08920848951825626,0.012334270442870998,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C3 一层,Tangent,ΔACC@0.5,0.005346938775510179,,-0.06296768707482994,0.07653061224489792,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C3 一层,Tangent,Δ平衡准确率,0.005346938775510179,,-0.06296768707482994,0.07653061224489792,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C3 一层,B11,ΔAUROC,0.007539386094674638,,-0.022438979289940857,0.03624260355029585,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C3 一层,B11,ΔACC@0.5,-0.0540753205128206,,-0.10897435897435896,-0.0032051282051281937,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C3 一层,B11,Δ平衡准确率,-0.0540753205128206,,-0.10897435897435896,-0.0032051282051281937,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C3 一层,Tangent,ΔAUROC,-0.055176220414201116,,-0.14263436883629196,0.030328525641025585,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C3 一层,Tangent,ΔACC@0.5,0.0030929487179486292,,-0.0961538461538461,0.10256410256410249,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C3 一层,Tangent,Δ平衡准确率,0.0030929487179486292,,-0.0961538461538461,0.10256410256410249,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3 一层/ucla/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C3-half,B11,ΔAUROC,0.003593749999999951,,-0.00536458333333334,0.013438802083333317,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C3-half,B11,ΔACC@0.5,-0.014583333333333282,,-0.03755208333333338,0.004166666666666689,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C3-half,B11,Δ平衡准确率,-0.014583333333333282,,-0.03755208333333338,0.004166666666666689,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C3-half,Tangent,ΔAUROC,-0.03281250000000002,,-0.08198177083333331,0.016308593749999944,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C3-half,Tangent,ΔACC@0.5,-0.05833333333333335,,-0.12708333333333333,0.01041666666666663,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C3-half,Tangent,Δ平衡准确率,-0.05833333333333335,,-0.12708333333333333,0.01041666666666663,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C3-half,B11,ΔAUROC,0.0013192421089143203,,-0.0070261012833854174,0.010232396808879664,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C3-half,B11,ΔACC@0.5,0.015612903225806218,,-0.0026881720430107503,0.043010752688172005,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C3-half,B11,Δ平衡准确率,0.015612903225806218,,-0.0026881720430107503,0.043010752688172005,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C3-half,Tangent,ΔAUROC,0.021763961151578193,,-0.016738206729101632,0.06435353798126944,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C3-half,Tangent,ΔACC@0.5,0.004895161290322414,,-0.06451612903225812,0.07802419354838677,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C3-half,Tangent,Δ平衡准确率,0.004895161290322414,,-0.06451612903225812,0.07802419354838677,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C3-half,B11,ΔAUROC,-0.001827450367902217,,-0.009301679855615698,0.00576322365680959,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C3-half,B11,ΔACC@0.5,0.0002712585034013726,,-0.011904761904761937,0.0136054421768708,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C3-half,B11,Δ平衡准确率,0.0002712585034013726,,-0.011904761904761937,0.0136054421768708,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C3-half,Tangent,ΔAUROC,-0.03793516590309598,,-0.08691517423295847,0.012688289601554784,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C3-half,Tangent,ΔACC@0.5,0.0013886054421767824,,-0.06632653061224492,0.07142857142857147,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C3-half,Tangent,Δ平衡准确率,0.0013886054421767824,,-0.06632653061224492,0.07142857142857147,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C3-half,B11,ΔAUROC,0.009034701676528534,,-0.01948656311637086,0.037358234714003874,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C3-half,B11,ΔACC@0.5,-0.03931249999999997,,-0.09615384615384619,0.01602564102564108,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C3-half,B11,Δ平衡准确率,-0.03931249999999997,,-0.09615384615384619,0.01602564102564108,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C3-half,Tangent,ΔAUROC,-0.05368090483234722,,-0.14460983727810656,0.03304363905325437,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C3-half,Tangent,ΔACC@0.5,0.01785576923076926,,-0.08012820512820511,0.11866987179487137,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C3-half,Tangent,Δ平衡准确率,0.01785576923076926,,-0.08012820512820511,0.11866987179487137,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/C3-half/ucla/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C3ns-half,B11,ΔAUROC,0.004804687500000071,,-0.005313476562499998,0.015117187499999992,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C3ns-half,B11,ΔACC@0.5,0.0,,-0.028124999999999983,0.02660156249999983,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C3ns-half,B11,Δ平衡准确率,0.0,,-0.028124999999999983,0.02660156249999983,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,C3ns-half,Tangent,ΔAUROC,-0.0316015624999999,,-0.08043066406249996,0.01613281250000001,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C3ns-half,Tangent,ΔACC@0.5,-0.04375000000000007,,-0.11562499999999998,0.026562500000000017,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,C3ns-half,Tangent,Δ平衡准确率,-0.04375000000000007,,-0.11562499999999998,0.026562500000000017,160,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C3ns-half,B11,ΔAUROC,0.001360269250780477,,-0.008391324141519264,0.011319588969823147,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C3ns-half,B11,ΔACC@0.5,0.011912298387096731,,0.0,0.030292338709677225,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C3ns-half,B11,Δ平衡准确率,0.011912298387096731,,0.0,0.030292338709677225,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,C3ns-half,Tangent,ΔAUROC,0.02180498829344435,,-0.015090075442247601,0.06185126170655567,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C3ns-half,Tangent,ΔACC@0.5,0.001194556451612927,,-0.06854838709677424,0.07661290322580641,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,C3ns-half,Tangent,Δ平衡准确率,0.001194556451612927,,-0.06854838709677424,0.07661290322580641,124,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C3ns-half,B11,ΔAUROC,0.0028280924614744185,,-0.004737609329446031,0.01069996876301539,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C3ns-half,B11,ΔACC@0.5,0.009813775510204015,,-0.005102040816326564,0.02806122448979595,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C3ns-half,B11,Δ平衡准确率,0.009813775510204015,,-0.005102040816326564,0.02806122448979595,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,C3ns-half,Tangent,ΔAUROC,-0.033279623073719344,,-0.08132158475635154,0.015931512911286916,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C3ns-half,Tangent,ΔACC@0.5,0.010931122448979425,,-0.056122448979591816,0.08035714285714285,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,C3ns-half,Tangent,Δ平衡准确率,0.010931122448979425,,-0.056122448979591816,0.08035714285714285,196,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C3ns-half,B11,ΔAUROC,0.037107710798816584,,0.00203402366863911,0.07359698594674557,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C3ns-half,B11,ΔACC@0.5,-0.0416033653846154,,-0.10096153846153844,0.016887019230768952,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C3ns-half,B11,Δ平衡准确率,-0.0416033653846154,,-0.10096153846153844,0.016887019230768952,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,C3ns-half,Tangent,ΔAUROC,-0.02560789571005917,,-0.10707285502958581,0.05429918639053238,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C3ns-half,Tangent,ΔACC@0.5,0.015564903846153832,,-0.08179086538461543,0.11778846153846151,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,C3ns-half,Tangent,Δ平衡准确率,0.015564903846153832,,-0.08179086538461543,0.11778846153846151,104,4,4,已验证,,task11-noon-1207.json#/task16_external/means/C3ns-half/ucla/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,J4 半学习率,B11,ΔAUROC,-0.006015624999999969,,-0.02492773437499993,0.012345703124999975,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,J4 半学习率,B11,ΔACC@0.5,-0.02499999999999991,,-0.0625,0.009374999999999967,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,J4 半学习率,B11,Δ平衡准确率,-0.02499999999999991,,-0.0625,0.009374999999999967,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,J4 半学习率,Tangent,ΔAUROC,-0.04242187499999994,,-0.09469140624999998,0.006181640624999994,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,J4 半学习率,Tangent,ΔACC@0.5,-0.06874999999999998,,-0.13437499999999997,-0.0031250000000000444,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,J4 半学习率,Tangent,Δ平衡准确率,-0.06874999999999998,,-0.13437499999999997,-0.0031250000000000444,160,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,J4 半学习率,B11,ΔAUROC,0.0024435483870968167,,-0.01288046305931321,0.018083376690946916,124,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,J4 半学习率,B11,ΔACC@0.5,0.026951612903225786,,-0.012096774193548376,0.06854838709677424,124,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,J4 半学习率,B11,Δ平衡准确率,0.026951612903225786,,-0.012096774193548376,0.06854838709677424,124,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,J4 半学习率,Tangent,ΔAUROC,0.02288826742976069,,-0.014958376690946908,0.06321865244536941,124,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,J4 半学习率,Tangent,ΔACC@0.5,0.01623387096774198,,-0.05645161290322587,0.08881048387096722,124,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,J4 半学习率,Tangent,Δ平衡准确率,0.01623387096774198,,-0.05645161290322587,0.08881048387096722,124,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,J4 半学习率,B11,ΔAUROC,0.007977040816326553,,-0.009839650145772594,0.027177478134110807,196,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,J4 半学习率,B11,ΔACC@0.5,0.01794132653061231,,-0.010204081632652962,0.04591836734693877,196,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,J4 半学习率,B11,Δ平衡准确率,0.01794132653061231,,-0.010204081632652962,0.04591836734693877,196,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,J4 半学习率,Tangent,ΔAUROC,-0.02813067471886721,,-0.0783540712203249,0.02348500624739696,196,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,J4 半学习率,Tangent,ΔACC@0.5,0.01905867346938772,,-0.04591836734693877,0.08673469387755106,196,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,J4 半学习率,Tangent,Δ平衡准确率,0.01905867346938772,,-0.04591836734693877,0.08673469387755106,196,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,J4 半学习率,B11,ΔAUROC,0.007863720414201247,,-0.031065088757396442,0.04826183431952663,104,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,J4 半学习率,B11,ΔACC@0.5,-0.058771634615384705,,-0.125,0.004807692307692291,104,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,J4 半学习率,B11,Δ平衡准确率,-0.058771634615384705,,-0.125,0.004807692307692291,104,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,J4 半学习率,Tangent,ΔAUROC,-0.05485188609467451,,-0.14238627958579883,0.029428624260354856,104,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,J4 半学习率,Tangent,ΔACC@0.5,-0.0016033653846154738,,-0.10576923076923084,0.10576923076923073,104,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,J4 半学习率,Tangent,Δ平衡准确率,-0.0016033653846154738,,-0.10576923076923084,0.10576923076923073,104,2,2,已验证,,task11-noon-1207.json#/task16_external/means/J4 半学习率/ucla/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,J4 原学习率,B11,ΔAUROC,-0.002187500000000009,,-0.020472656250000033,0.015312500000000062,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,J4 原学习率,B11,ΔACC@0.5,-0.02499999999999991,,-0.0625,0.012499999999999956,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,J4 原学习率,B11,Δ平衡准确率,-0.02499999999999991,,-0.0625,0.012499999999999956,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,J4 原学习率,Tangent,ΔAUROC,-0.03859374999999998,,-0.09032031250000001,0.011257812499999938,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,J4 原学习率,Tangent,ΔACC@0.5,-0.06874999999999998,,-0.13124999999999998,-0.006249999999999978,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,J4 原学习率,Tangent,Δ平衡准确率,-0.06874999999999998,,-0.13124999999999998,-0.006249999999999978,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,J4 原学习率,B11,ΔAUROC,-0.001026795005202863,,-0.016915972944849107,0.014314516129032265,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,J4 原学习率,B11,ΔACC@0.5,0.02335483870967736,,-0.008064516129032251,0.06451612903225801,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,J4 原学习率,B11,Δ平衡准确率,0.02335483870967736,,-0.008064516129032251,0.06451612903225801,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,J4 原学习率,Tangent,ΔAUROC,0.01941792403746101,,-0.01873048907388131,0.05879292403746095,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,J4 原学习率,Tangent,ΔACC@0.5,0.012637096774193557,,-0.06451612903225801,0.08870967741935487,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,J4 原学习率,Tangent,Δ平衡准确率,0.012637096774193557,,-0.06451612903225801,0.08870967741935487,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,J4 原学习率,B11,ΔAUROC,0.009707778009162893,,-0.008228342357351048,0.029258642232403154,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,J4 原学习率,B11,ΔACC@0.5,0.01283928571428583,,-0.015306122448979664,0.04591836734693877,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,J4 原学习率,B11,Δ平衡准确率,0.01283928571428583,,-0.015306122448979664,0.04591836734693877,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,J4 原学习率,Tangent,ΔAUROC,-0.02639993752603087,,-0.07559610578925448,0.025408683881716018,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,J4 原学习率,Tangent,ΔACC@0.5,0.01395663265306124,,-0.056122448979591844,0.08163265306122447,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,J4 原学习率,Tangent,Δ平衡准确率,0.01395663265306124,,-0.056122448979591844,0.08163265306122447,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,J4 原学习率,B11,ΔAUROC,-0.0006249999999999867,,-0.03810096153846161,0.03735207100591709,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,J4 原学习率,B11,ΔACC@0.5,-0.05252884615384623,,-0.11538461538461542,0.009615384615384581,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,J4 原学习率,B11,Δ平衡准确率,-0.05252884615384623,,-0.11538461538461542,0.009615384615384581,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,J4 原学习率,Tangent,ΔAUROC,-0.06334060650887574,,-0.15163646449704143,0.021828772189349102,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,J4 原学习率,Tangent,ΔACC@0.5,0.004639423076922999,,-0.09615384615384615,0.10576923076923084,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,J4 原学习率,Tangent,Δ平衡准确率,0.004639423076922999,,-0.09615384615384615,0.10576923076923084,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/J4 原学习率/ucla/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,P0-C 留出 CC200,B11,ΔAUROC,-0.008124999999999938,,-0.02351953125000004,0.007037109375000012,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,P0-C 留出 CC200,B11,ΔACC@0.5,-0.03125,,-0.06875000000000003,0.003124999999999989,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,P0-C 留出 CC200,B11,Δ平衡准确率,-0.03125,,-0.06875000000000003,0.003124999999999989,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,P0-C 留出 CC200,Tangent,ΔAUROC,-0.04453124999999991,,-0.09555273437499998,0.006017578124999959,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,P0-C 留出 CC200,Tangent,ΔACC@0.5,-0.07500000000000007,,-0.14687499999999992,-0.006249999999999978,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,P0-C 留出 CC200,Tangent,Δ平衡准确率,-0.07500000000000007,,-0.14687499999999992,-0.006249999999999978,160,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,P0-C 留出 CC200,B11,ΔAUROC,-0.005082075962539068,,-0.01716961498439129,0.0078043704474505815,124,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,P0-C 留出 CC200,B11,ΔACC@0.5,-0.004622983870967934,,-0.024193548387096808,0.016129032258064502,124,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,P0-C 留出 CC200,B11,Δ平衡准确率,-0.004622983870967934,,-0.024193548387096808,0.016129032258064502,124,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,P0-C 留出 CC200,Tangent,ΔAUROC,0.015362643080124805,,-0.02055150884495316,0.05372008324661803,124,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,P0-C 留出 CC200,Tangent,ΔACC@0.5,-0.015340725806451738,,-0.08467741935483863,0.056451612903225756,124,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,P0-C 留出 CC200,Tangent,Δ平衡准确率,-0.015340725806451738,,-0.08467741935483863,0.056451612903225756,124,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,P0-C 留出 CC200,B11,ΔAUROC,-0.000696246355685104,,-0.010882184506455676,0.010204081632653073,196,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,P0-C 留出 CC200,B11,ΔACC@0.5,0.006469387755102085,,-0.015306122448979609,0.028061224489795977,196,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,P0-C 留出 CC200,B11,Δ平衡准确率,0.006469387755102085,,-0.015306122448979609,0.028061224489795977,196,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,P0-C 留出 CC200,Tangent,ΔAUROC,-0.03680396189087887,,-0.08460276967930024,0.01234251353602666,196,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,P0-C 留出 CC200,Tangent,ΔACC@0.5,0.007586734693877495,,-0.058673469387755084,0.07653061224489793,196,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,P0-C 留出 CC200,Tangent,Δ平衡准确率,0.007586734693877495,,-0.058673469387755084,0.07653061224489793,196,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,P0-C 留出 CC200,B11,ΔAUROC,0.008895340236686478,,-0.009994452662721875,0.030699889053254444,104,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,P0-C 留出 CC200,B11,ΔACC@0.5,-0.03783413461538465,,-0.07692307692307698,-0.004807692307692289,104,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,P0-C 留出 CC200,B11,Δ平衡准确率,-0.03783413461538465,,-0.07692307692307698,-0.004807692307692289,104,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,P0-C 留出 CC200,Tangent,ΔAUROC,-0.05382026627218928,,-0.14442030325443792,0.03292344674556215,104,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,P0-C 留出 CC200,Tangent,ΔACC@0.5,0.01933413461538458,,-0.07211538461538469,0.11057692307692307,104,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,P0-C 留出 CC200,Tangent,Δ平衡准确率,0.01933413461538458,,-0.07211538461538469,0.11057692307692307,104,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/ucla/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P0-C 留出 CC200,B11,ΔAUROC,-0.00825601627423822,,-0.024757617728531855,0.007704293628808869,152,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P0-C 留出 CC200,B11,ΔACC@0.5,-0.033011513157894745,,-0.07236842105263153,8.223684210486669e-05,152,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P0-C 留出 CC200,B11,Δ平衡准确率,-0.033011513157894745,,-0.07236842105263153,8.223684210486669e-05,152,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P0-C 留出 CC200,Tangent,ΔAUROC,-0.04441676765927982,,-0.0963556094182826,0.005386513157894592,152,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P0-C 留出 CC200,Tangent,ΔACC@0.5,-0.08085032894736854,,-0.1546052631578947,-0.006578947368421073,152,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P0-C 留出 CC200,Tangent,Δ平衡准确率,-0.08085032894736854,,-0.1546052631578947,-0.006578947368421073,152,2,3,已验证,,task11-noon-1207.json#/task16_external/means/P0-C 留出 CC200/asd-cc/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,P1a05-C 留出 CC200,B11,ΔAUROC,-0.02098958333333334,,-0.03901041666666664,-0.003485677083333328,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,P1a05-C 留出 CC200,B11,ΔACC@0.5,-0.03541666666666654,,-0.07083333333333337,-3.700743415417188e-17,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,P1a05-C 留出 CC200,B11,Δ平衡准确率,-0.03541666666666654,,-0.07083333333333337,-3.700743415417188e-17,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,ΔAUROC,-0.05739583333333331,,-0.11063411458333335,-0.006238281250000042,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,ΔACC@0.5,-0.07916666666666661,,-0.15000000000000005,-0.008333333333333304,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,Δ平衡准确率,-0.07916666666666661,,-0.15000000000000005,-0.008333333333333304,160,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,P1a05-C 留出 CC200,B11,ΔAUROC,-0.004390608740894919,,-0.014921522719389586,0.006421262573707958,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,P1a05-C 留出 CC200,B11,ΔACC@0.5,-0.00016263440860220246,,-0.016196236559139838,0.018817204301075252,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,P1a05-C 留出 CC200,B11,Δ平衡准确率,-0.00016263440860220246,,-0.016196236559139838,0.018817204301075252,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,ΔAUROC,0.016054110301768953,,-0.019426378772112347,0.054372615331252164,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,ΔACC@0.5,-0.010880376344086007,,-0.07795698924731187,0.06182795698924726,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,Δ平衡准确率,-0.010880376344086007,,-0.07795698924731187,0.06182795698924726,124,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,P1a05-C 留出 CC200,B11,ΔAUROC,0.0027651325836457463,,-0.006005310287380203,0.012009752880744127,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,P1a05-C 留出 CC200,B11,ΔACC@0.5,0.0011369047619048667,,-0.017006802721088416,0.018707482993197282,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,P1a05-C 留出 CC200,B11,Δ平衡准确率,0.0011369047619048667,,-0.017006802721088416,0.018707482993197282,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,ΔAUROC,-0.03334258295154802,,-0.07976971400805227,0.015169026794391211,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,ΔACC@0.5,0.0022542517006802765,,-0.06462585034013606,0.07142857142857144,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,Δ平衡准确率,0.0022542517006802765,,-0.06462585034013606,0.07142857142857144,196,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,P1a05-C 留出 CC200,B11,ΔAUROC,-0.01128593441814607,,-0.03513621794871797,0.010604659763313673,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,P1a05-C 留出 CC200,B11,ΔACC@0.5,-0.06306089743589749,,-0.10576923076923077,-0.02564102564102566,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,P1a05-C 留出 CC200,B11,Δ平衡准确率,-0.06306089743589749,,-0.10576923076923077,-0.02564102564102566,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,ΔAUROC,-0.07400154092702182,,-0.16679610453648913,0.015661982248520712,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,ΔACC@0.5,-0.005892628205128259,,-0.09935897435897434,0.08341346153846117,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,Δ平衡准确率,-0.005892628205128259,,-0.09935897435897434,0.08341346153846117,104,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/ucla/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P1a05-C 留出 CC200,B11,ΔAUROC,-0.021562759695290756,,-0.040685595567866994,-0.004036819021237328,152,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P1a05-C 留出 CC200,B11,ΔACC@0.5,-0.03494627192982447,,-0.07236842105263157,-0.002192982456140339,152,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P1a05-C 留出 CC200,B11,Δ平衡准确率,-0.03494627192982447,,-0.07236842105263157,-0.002192982456140339,152,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,ΔAUROC,-0.05772351108033236,,-0.11167186057248384,-0.00802025623268699,152,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,ΔACC@0.5,-0.08278508771929827,,-0.1557017543859649,-0.008771929824561394,152,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,P1a05-C 留出 CC200,Tangent,Δ平衡准确率,-0.08278508771929827,,-0.1557017543859649,-0.008771929824561394,152,3,3,已验证,,task11-noon-1207.json#/task16_external/means/P1a05-C 留出 CC200/asd-cc/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3ns,B11,ΔAUROC,0.0048437500000000355,,-0.013437499999999991,0.0234375,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3ns,B11,ΔACC@0.5,0.0,,-0.04375000000000007,0.043749999999999956,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3ns,B11,Δ平衡准确率,0.0,,-0.04375000000000007,0.043749999999999956,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,ΔAUROC,-0.03156249999999994,,-0.07891015624999996,0.015160156249999961,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,ΔACC@0.5,-0.04375000000000007,,-0.11250000000000004,0.025000000000000022,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,Δ平衡准确率,-0.04375000000000007,,-0.11250000000000004,0.025000000000000022,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3ns,B11,ΔAUROC,0.0012230749219562798,,-0.012226847034339183,0.015355098855359052,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3ns,B11,ΔACC@0.5,0.01612903225806428,,-0.016129032258064613,0.05645161290322587,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3ns,B11,Δ平衡准确率,0.01612903225806428,,-0.016129032258064613,0.05645161290322587,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,ΔAUROC,0.021667793964620152,,-0.016135535900104043,0.06503642039542135,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,ΔACC@0.5,0.005411290322580475,,-0.06451612903225812,0.08064516129032262,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,Δ平衡准确率,0.005411290322580475,,-0.06451612903225812,0.08064516129032262,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3ns,B11,ΔAUROC,0.0005259787588505205,,-0.014579862557267852,0.016558204914618894,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3ns,B11,ΔACC@0.5,-0.0076377551020407886,,-0.0357142857142857,0.020408163265306145,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3ns,B11,Δ平衡准确率,-0.0076377551020407886,,-0.0357142857142857,0.020408163265306145,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,ΔAUROC,-0.03558173677634324,,-0.08631820074968766,0.015941274468971187,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,ΔACC@0.5,-0.006520408163265379,,-0.07653061224489793,0.06632653061224492,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,Δ平衡准确率,-0.006520408163265379,,-0.07653061224489793,0.06632653061224492,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3ns,B11,ΔAUROC,0.0013583579881657482,,-0.05584319526627224,0.05511279585798813,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3ns,B11,ΔACC@0.5,-0.07004326923076909,,-0.14423076923076927,0.0,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3ns,B11,Δ平衡准确率,-0.07004326923076909,,-0.14423076923076927,0.0,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,ΔAUROC,-0.061357248520710006,,-0.15681397928994073,0.03217455621301768,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,ΔACC@0.5,-0.012874999999999859,,-0.11538461538461542,0.08653846153846156,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3ns,Tangent,Δ平衡准确率,-0.012874999999999859,,-0.11538461538461542,0.08653846153846156,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3ns/ucla/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3,B11,ΔAUROC,0.00203125000000004,,-0.015312500000000062,0.018906250000000013,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3,B11,ΔACC@0.5,-0.018749999999999933,,-0.0625,0.02499999999999991,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3,B11,Δ平衡准确率,-0.018749999999999933,,-0.0625,0.02499999999999991,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3,Tangent,ΔAUROC,-0.03437499999999993,,-0.08266796874999999,0.01282421874999994,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3,Tangent,ΔACC@0.5,-0.0625,,-0.125,0.0,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,TG1-tgt-C3,Tangent,Δ平衡准确率,-0.0625,,-0.125,0.0,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3,B11,ΔAUROC,0.006434183142559835,,-0.005989854318418325,0.019771071800208095,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3,B11,ΔACC@0.5,0.015391129032257922,,0.0,0.040322580645161255,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3,B11,Δ平衡准确率,0.015391129032257922,,0.0,0.040322580645161255,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3,Tangent,ΔAUROC,0.026878902185223708,,-0.013794224765868961,0.07051248699271591,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3,Tangent,ΔACC@0.5,0.0046733870967741176,,-0.06451612903225801,0.08064516129032251,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,TG1-tgt-C3,Tangent,Δ平衡准确率,0.0046733870967741176,,-0.06451612903225801,0.08064516129032251,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3,B11,ΔAUROC,-0.003324187838400605,,-0.01780508121615987,0.011560287380258267,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3,B11,ΔACC@0.5,-0.012752551020408065,,-0.04081632653061218,0.010204081632653073,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3,B11,Δ平衡准确率,-0.012752551020408065,,-0.04081632653061218,0.010204081632653073,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3,Tangent,ΔAUROC,-0.03943190337359437,,-0.09038161182840489,0.01280976676384837,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3,Tangent,ΔACC@0.5,-0.011635204081632655,,-0.08163265306122447,0.056122448979591844,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,TG1-tgt-C3,Tangent,Δ平衡准确率,-0.011635204081632655,,-0.08163265306122447,0.056122448979591844,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3,B11,ΔAUROC,0.0314761464497042,,-0.020710059171597628,0.08506841715976322,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3,B11,ΔACC@0.5,-0.03954326923076934,,-0.11538461538461531,0.038461538461538436,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3,B11,Δ平衡准确率,-0.03954326923076934,,-0.11538461538461531,0.038461538461538436,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3,Tangent,ΔAUROC,-0.031239460059171553,,-0.12316013313609471,0.057350221893490975,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3,Tangent,ΔACC@0.5,0.01762499999999989,,-0.07692307692307687,0.11538461538461531,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,TG1-tgt-C3,Tangent,Δ平衡准确率,0.01762499999999989,,-0.07692307692307687,0.11538461538461531,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/TG1-tgt-C3/ucla/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,原始 Pearson,B11,ΔAUROC,-0.002187500000000009,,-0.01937890625000003,0.015156249999999982,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,原始 Pearson,B11,ΔACC@0.5,-0.03749999999999998,,-0.07500000000000007,0.0,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,原始 Pearson,B11,Δ平衡准确率,-0.03749999999999998,,-0.07500000000000007,0.0,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,原始 Pearson,Tangent,ΔAUROC,-0.03859374999999998,,-0.0864062499999999,0.008917968749999939,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,原始 Pearson,Tangent,ΔACC@0.5,-0.08125000000000004,,-0.15000000000000002,-0.012500000000000067,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,原始 Pearson,Tangent,Δ平衡准确率,-0.08125000000000004,,-0.15000000000000002,-0.012500000000000067,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,原始 Pearson,B11,ΔAUROC,0.013867976066597287,,-0.008064516129032251,0.036940686784599386,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,原始 Pearson,B11,ΔACC@0.5,0.007697580645161239,,-0.016129032258064613,0.040322580645161255,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,原始 Pearson,B11,Δ平衡准确率,0.007697580645161239,,-0.016129032258064613,0.040322580645161255,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,原始 Pearson,Tangent,ΔAUROC,0.03431269510926116,,-0.01196670135275757,0.08480749219562955,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,原始 Pearson,Tangent,ΔACC@0.5,-0.003020161290322565,,-0.07258064516129037,0.07258064516129037,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/balanced/paired/Tangent
+ADHD OHSU + NI｜外部分类（1:1）,原始 Pearson,Tangent,Δ平衡准确率,-0.003020161290322565,,-0.07258064516129037,0.07258064516129037,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/adhd/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,原始 Pearson,B11,ΔAUROC,-0.0031017805081215988,,-0.018221574344023276,0.012395876718034098,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,原始 Pearson,B11,ΔACC@0.5,-0.010255102040816255,,-0.04081632653061218,0.015306122448979664,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,原始 Pearson,B11,Δ平衡准确率,-0.010255102040816255,,-0.04081632653061218,0.015306122448979664,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,原始 Pearson,Tangent,ΔAUROC,-0.03920949604331536,,-0.09142284464806329,0.016146917950853757,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,原始 Pearson,Tangent,ΔACC@0.5,-0.009137755102040845,,-0.07653061224489799,0.061224489795918324,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/balanced/paired/Tangent
+ADHD NYU｜外部分类（1:1）,原始 Pearson,Tangent,Δ平衡准确率,-0.009137755102040845,,-0.07653061224489799,0.061224489795918324,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/nyu/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,原始 Pearson,B11,ΔAUROC,-0.015192307692307616,,-0.059171597633136064,0.02625739644970415,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,原始 Pearson,B11,ΔACC@0.5,-0.08161538461538465,,-0.15384615384615385,-0.019230769230769162,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,原始 Pearson,B11,Δ平衡准确率,-0.08161538461538465,,-0.15384615384615385,-0.019230769230769162,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,原始 Pearson,Tangent,ΔAUROC,-0.07790791420118337,,-0.16790865384615378,0.011094674556213047,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,原始 Pearson,Tangent,ΔACC@0.5,-0.024447115384615414,,-0.125,0.0675480769230757,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/balanced/paired/Tangent
+SZ COBRE｜外部分类（1:1）,原始 Pearson,Tangent,Δ平衡准确率,-0.024447115384615414,,-0.125,0.0675480769230757,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/ucla/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,原始 Pearson,B11,ΔAUROC,-0.0018741343490304985,,-0.020775623268698085,0.01575917590027696,152,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,原始 Pearson,B11,ΔACC@0.5,-0.038578947368421046,,-0.07894736842105265,0.0,152,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,原始 Pearson,B11,Δ平衡准确率,-0.038578947368421046,,-0.07894736842105265,0.0,152,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,原始 Pearson,Tangent,ΔAUROC,-0.0380348857340721,,-0.08846952908587258,0.007972645429362785,152,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,原始 Pearson,Tangent,ΔACC@0.5,-0.08641776315789484,,-0.1578947368421053,-0.019736842105263164,152,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/balanced/paired/Tangent
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,原始 Pearson,Tangent,Δ平衡准确率,-0.08641776315789484,,-0.1578947368421053,-0.019736842105263164,152,1,1,已验证,,task11-noon-1207.json#/task16_external/means/原始 Pearson/asd-cc/balanced/paired/Tangent
+ASD UM_1 + YALE｜外部分类（1:1）,切空间,B11,ΔAUROC,0.03640624999999997,,-0.010316406250000057,0.08578125000000003,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,切空间,B11,ΔACC@0.5,0.04375000000000007,,-0.03125,0.1126562499999992,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd/balanced/paired/B11
+ASD UM_1 + YALE｜外部分类（1:1）,切空间,B11,Δ平衡准确率,0.04375000000000007,,-0.03125,0.1126562499999992,160,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,切空间,B11,ΔAUROC,-0.020444719042663873,,-0.06062695109261188,0.016649323621227844,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,切空间,B11,ΔACC@0.5,0.010717741935483804,,-0.06451612903225812,0.08064516129032262,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/adhd/balanced/paired/B11
+ADHD OHSU + NI｜外部分类（1:1）,切空间,B11,Δ平衡准确率,0.010717741935483804,,-0.06451612903225812,0.08064516129032262,124,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/adhd/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,切空间,B11,ΔAUROC,0.03610771553519376,,-0.013853602665556039,0.08498281965847551,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,切空间,B11,ΔACC@0.5,-0.0011173469387754098,,-0.07142857142857145,0.06632653061224492,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/nyu/balanced/paired/B11
+ADHD NYU｜外部分类（1:1）,切空间,B11,Δ平衡准确率,-0.0011173469387754098,,-0.07142857142857145,0.06632653061224492,196,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/nyu/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,切空间,B11,ΔAUROC,0.06271560650887575,,-0.029955621301775096,0.15792344674556205,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,切空间,B11,ΔACC@0.5,-0.05716826923076923,,-0.15384615384615385,0.038461538461538436,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/ucla/balanced/paired/B11
+SZ COBRE｜外部分类（1:1）,切空间,B11,Δ平衡准确率,-0.05716826923076923,,-0.15384615384615385,0.038461538461538436,104,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/ucla/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,切空间,B11,ΔAUROC,0.0361607513850416,,-0.010734072022160701,0.08588556094182825,152,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd-cc/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,切空间,B11,ΔACC@0.5,0.0478388157894738,,-0.026315789473684292,0.125,152,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd-cc/balanced/paired/B11
+ASD 强制 CC200 × 未见站点｜外部分类（1:1）,切空间,B11,Δ平衡准确率,0.0478388157894738,,-0.026315789473684292,0.125,152,1,1,已验证,,task11-noon-1207.json#/task16_external/means/切空间/asd-cc/balanced/paired/B11

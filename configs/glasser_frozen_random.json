@@ -1,0 +1,13 @@
+{
+  "seeds": [11, 23, 37],
+  "initialization": "NetworkGPS original seed initialization; replace only the zero 12-column block with Uniform[-1/sqrt(17), 1/sqrt(17)] using the seeded torch RNG",
+  "trained_encoder_updates": 0,
+  "cohort": "436 complete five-view participants; Glasser360 only",
+  "split_sha256": "a8d2ab02c5a193d18f83cc6bd9fc43b6805478d915035475b7ceb5d3a71f5df0",
+  "readout": "ROI-major ordered 360 x 32 nodes with no normalization before training-fold scaling",
+  "classifier_C": 1.0,
+  "threshold": 0.5,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 7711,
+  "primary": "For each fixed grouping, paired HCP-pretrained minus mean of three individually evaluated random-initialization metrics on original subject folds"
+}

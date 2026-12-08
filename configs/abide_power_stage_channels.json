@@ -1,0 +1,17 @@
+{
+  "n": 436,
+  "asd": 206,
+  "split_sha256": "a8d2ab02c5a193d18f83cc6bd9fc43b6805478d915035475b7ceb5d3a71f5df0",
+  "roster_sha256": "db2c44bee9b1eb6da7d31187f8ad546937d12891853e7230dc6202a2cb46f287",
+  "seed": 11,
+  "mapping_sha256": "f0816e1ab8152fe0f3528260f6cc4ce573d477a6126576959e4f9e4e886da310",
+  "raw_protocol_sha256": "6fc99f453c8101f17f9ee8c5e5392c1989491d8225f5a9e332590f1e3f9053d8",
+  "raw_result_sha256": "9ddcd03ac8e271533b44faec8aa9f1fe6a8b1189684648a169ecdf95d300262a",
+  "raw_fit_script_sha256": "e51adc2e23b3676fe11fedfc07ba4d59d11aab8ec3b75c857902f987c882cdc0",
+  "checkpoints": {
+    "0": "378a7651a395935144a3c9b7b0c80ffbce141eb3f0325ce8cc6ac22fb3a8002b",
+    "10": "3c565565a2dc0dfa7f2da7ff092ff1a78401ac1bbec3047dd3b675cd94c8ae99"
+  },
+  "prior_encoded_result": "9dc80ac61e281a7a377fe59089640dcb0cf2d6822a109160596c9d5011654799",
+  "comparison": "Same 436 subjects, original outer folds and matched inner folds. Power raw FC vs epoch 0 vs epoch 10. At epochs 0 and 10 compare Glasser with normal versus zeroed 12 CAB-NP channels; only inference input changes. Refit each head on the same nested pipeline. Descriptive decomposition of atlas gap; no causal attribution."
+}

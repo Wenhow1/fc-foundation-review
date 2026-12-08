@@ -1,0 +1,122 @@
+﻿cohort,model,reference,metric,value,seed_sd,ci_low,ci_high,n_people,n_seeds,registered,status,detail,source
+ASD,B11,,AUROC,0.745651111997033,,,,757,1,,已验证,,weekend-results.json#/eval/B11/asd
+ASD,B11,,ACC@0.5,0.6909724642732659,,,,757,1,,已验证,,weekend-results.json#/eval/B11/asd
+ADHD 站内,B11,,AUROC,0.6155226596595691,,,,277,1,,已验证,,weekend-results.json#/eval/B11/adhd
+ADHD 站内,B11,,ACC@0.5,0.6425493025493025,,,,277,1,,已验证,,weekend-results.json#/eval/B11/adhd
+UCLA,B11,,AUROC,0.8437333333333332,,,,171,1,,已验证,,weekend-results.json#/eval/B11/ucla
+UCLA,B11,,ACC@0.5,0.7778151260504201,,,,171,1,,已验证,,weekend-results.json#/eval/B11/ucla
+,B11,,REST2 Pearson 解释率（%）,16.560483573475594,,,,72,1,,已验证,,weekend-results.json#/eval/B11/reconstruction/rest
+,B11,,固定验证 Pearson MSE,0.004860184398311362,,,,191,1,,已验证,,weekend-results.json#/eval/B11/reconstruction/mse
+ASD,P0-C,,AUROC,0.7440285378272133,,,,757,1,,已验证,,weekend-results.json#/eval/P0-C/asd
+ASD,P0-C,,ACC@0.5,0.6883321714883235,,,,757,1,,已验证,,weekend-results.json#/eval/P0-C/asd
+ADHD 站内,P0-C,,AUROC,0.6226663181502893,,,,277,1,,已验证,,weekend-results.json#/eval/P0-C/adhd
+ADHD 站内,P0-C,,ACC@0.5,0.6389105339105339,,,,277,1,,已验证,,weekend-results.json#/eval/P0-C/adhd
+UCLA,P0-C,,AUROC,0.8305,,,,171,1,,已验证,,weekend-results.json#/eval/P0-C/ucla
+UCLA,P0-C,,ACC@0.5,0.7781512605042016,,,,171,1,,已验证,,weekend-results.json#/eval/P0-C/ucla
+,P0-C,,REST2 Pearson 解释率（%）,15.7471027334822,,,,72,1,,已验证,,weekend-results.json#/eval/P0-C/reconstruction/rest
+,P0-C,,固定验证 Pearson MSE,0.005460602228320729,,,,191,1,,已验证,,weekend-results.json#/eval/P0-C/reconstruction/mse
+ASD,P0zero-C,,AUROC,0.7466423829152442,,,,757,1,,已验证,,weekend-results.json#/eval/P0zero-C/asd
+ASD,P0zero-C,,ACC@0.5,0.6975601254792609,,,,757,1,,已验证,,weekend-results.json#/eval/P0zero-C/asd
+ADHD 站内,P0zero-C,,AUROC,0.6226663181502893,,,,277,1,,已验证,,weekend-results.json#/eval/P0zero-C/adhd
+ADHD 站内,P0zero-C,,ACC@0.5,0.6389105339105339,,,,277,1,,已验证,,weekend-results.json#/eval/P0zero-C/adhd
+UCLA,P0zero-C,,AUROC,0.8305,,,,171,1,,已验证,,weekend-results.json#/eval/P0zero-C/ucla
+UCLA,P0zero-C,,ACC@0.5,0.7781512605042016,,,,171,1,,已验证,,weekend-results.json#/eval/P0zero-C/ucla
+,P0zero-C,,REST2 Pearson 解释率（%）,15.7471027334822,,,,72,1,,已验证,,weekend-results.json#/eval/P0zero-C/reconstruction/rest
+,P0zero-C,,固定验证 Pearson MSE,0.005148616352201436,,,,191,1,,已验证,,weekend-results.json#/eval/P0zero-C/reconstruction/mse
+,P0-C-s12,,状态,,,,,,,,待验证,保护停，无 E20,留出图谱.md
+ASD,P0-C-s13,,AUROC,0.7479981928019123,,,,757,1,,已验证,,task11-noon-1207.json#/P0-C-s13/tasks/asd
+ASD,P0-C-s13,,ACC@0.5,0.6949372603694668,,,,757,1,,已验证,,task11-noon-1207.json#/P0-C-s13/tasks/asd
+ADHD 站内,P0-C-s13,,AUROC,0.617748217500598,,,,277,1,,已验证,,task11-noon-1207.json#/P0-C-s13/tasks/adhd
+ADHD 站内,P0-C-s13,,ACC@0.5,0.6316354016354017,,,,277,1,,已验证,,task11-noon-1207.json#/P0-C-s13/tasks/adhd
+UCLA,P0-C-s13,,AUROC,0.8372666666666666,,,,171,1,,已验证,,task11-noon-1207.json#/P0-C-s13/tasks/ucla
+UCLA,P0-C-s13,,ACC@0.5,0.7605042016806723,,,,171,1,,已验证,,task11-noon-1207.json#/P0-C-s13/tasks/ucla
+,P0-C-s13,,REST2 Pearson 解释率（%）,17.152591402222185,,,,72,1,,已验证,,task11-noon-1207.json#/P0-C-s13/reconstruction/rest
+,P0-C-s13,,固定验证 Pearson MSE,0.005321415093761857,,,,191,1,,已验证,,task11-noon-1207.json#/P0-C-s13/reconstruction/mse
+ASD,P0-C-s13,B11,ΔAUROC,0.0023470808048792202,,-0.006802266106307247,0.01063447754133008,757,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/B11/asd
+ASD,P0-C-s13,B11,ΔACC@0.5,0.003964796096200929,,-0.01447433774834447,0.021139987800627487,757,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/B11/asd
+ADHD 站内,P0-C-s13,B11,ΔAUROC,0.002225557841028958,,-0.015147494568919756,0.020070781373118494,277,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/B11/adhd
+ADHD 站内,P0-C-s13,B11,ΔACC@0.5,-0.010913900913900876,,-0.03637734487734501,0.014413239538239555,277,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/B11/adhd
+UCLA,P0-C-s13,B11,ΔAUROC,-0.006466666666666621,,-0.024968333333333252,0.011870833333333441,171,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/B11/ucla
+UCLA,P0-C-s13,B11,ΔACC@0.5,-0.017310924369747793,,-0.040840336134453814,0.00588235294117645,171,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/B11/ucla
+,P0-C-s13,B11,ΔREST2（百分点）,0.5921078287465965,,0.30758158485937975,0.8991897817535834,72,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/B11/rest_difference_pp
+ASD,P0-C-s13,C2,ΔAUROC,0.008003574364612409,,-0.0022340630874046947,0.01898713937889745,757,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/C2/asd
+ASD,P0-C-s13,C2,ΔACC@0.5,0.0039996514464970545,,-0.014517253398396494,0.02249956430812151,757,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/C2/asd
+ADHD 站内,P0-C-s13,C2,ΔAUROC,-0.00746353817263512,,-0.02413976321069915,0.010358848044461454,277,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/C2/adhd
+ADHD 站内,P0-C-s13,C2,ΔACC@0.5,-6.734006733999376e-05,,-0.02499999999999991,0.02500150312650314,277,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/C2/adhd
+UCLA,P0-C-s13,C2,ΔAUROC,-0.0040999999999999925,,-0.021433333333333197,0.011879166666666625,171,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/C2/ucla
+UCLA,P0-C-s13,C2,ΔACC@0.5,0.006050420168067339,,-0.02319747899159673,0.035462184873949476,171,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/C2/ucla
+,P0-C-s13,C2,ΔREST2（百分点）,-1.5748758345773006,,-2.644982009982613,-0.7016414513754046,72,,,已验证,,task11-noon-1207.json#/P0-C-s13/controls/C2/rest_difference_pp
+ASD,P0-C-s12-half,,AUROC,0.7446308959201371,,,,757,1,,已验证,,task11-noon-1207.json#/P0-C-s12-half/tasks/asd
+ASD,P0-C-s12-half,,ACC@0.5,0.690972464273266,,,,757,1,,已验证,,task11-noon-1207.json#/P0-C-s12-half/tasks/asd
+ADHD 站内,P0-C-s12-half,,AUROC,0.613778456092432,,,,277,1,,已验证,,task11-noon-1207.json#/P0-C-s12-half/tasks/adhd
+ADHD 站内,P0-C-s12-half,,ACC@0.5,0.6278715728715728,,,,277,1,,已验证,,task11-noon-1207.json#/P0-C-s12-half/tasks/adhd
+UCLA,P0-C-s12-half,,AUROC,0.8305666666666667,,,,171,1,,已验证,,task11-noon-1207.json#/P0-C-s12-half/tasks/ucla
+UCLA,P0-C-s12-half,,ACC@0.5,0.7485714285714286,,,,171,1,,已验证,,task11-noon-1207.json#/P0-C-s12-half/tasks/ucla
+,P0-C-s12-half,,REST2 Pearson 解释率（%）,17.978759892690054,,,,72,1,,已验证,,task11-noon-1207.json#/P0-C-s12-half/reconstruction/rest
+,P0-C-s12-half,,固定验证 Pearson MSE,0.0053464291104248825,,,,191,1,,已验证,,task11-noon-1207.json#/P0-C-s12-half/reconstruction/mse
+ASD,P0-C-s12-half,B11,ΔAUROC,-0.0010202160768959523,,-0.0101912537672314,0.0077700727680270545,757,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/B11/asd
+ASD,P0-C-s12-half,B11,ΔACC@0.5,1.1102230246251565e-16,,-0.01715776402927855,0.01721854304635751,757,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/B11/asd
+ADHD 站内,P0-C-s12-half,B11,ΔAUROC,-0.0017442035671371148,,-0.021894295047690165,0.01766755756665222,277,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/B11/adhd
+ADHD 站内,P0-C-s12-half,B11,ΔACC@0.5,-0.014677729677729734,,-0.04344396344396329,0.010711940836940798,277,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/B11/adhd
+UCLA,P0-C-s12-half,B11,ΔAUROC,-0.013166666666666549,,-0.03613416666666647,0.008100833333333219,171,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/B11/ucla
+UCLA,P0-C-s12-half,B11,ΔACC@0.5,-0.02924369747899158,,-0.05865546218487394,0.0,171,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/B11/ucla
+,P0-C-s12-half,B11,ΔREST2（百分点）,1.4182763192144692,,0.48146431794854455,2.6398479737099243,72,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/B11/rest_difference_pp
+ASD,P0-C-s12-half,C2,ΔAUROC,0.004636277482837237,,-0.006195909671873173,0.015486882458114032,757,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/C2/asd
+ASD,P0-C-s12-half,C2,ΔACC@0.5,3.4855350296236765e-05,,-0.018447411990240633,0.018525618682467722,757,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/C2/asd
+ADHD 站内,P0-C-s12-half,C2,ΔAUROC,-0.011433299580801193,,-0.031159180009308306,0.007976725440836182,277,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/C2/adhd
+ADHD 站内,P0-C-s12-half,C2,ΔACC@0.5,-0.003831168831168852,,-0.029025974025974066,0.017922077922078006,277,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/C2/adhd
+UCLA,P0-C-s12-half,C2,ΔAUROC,-0.01079999999999992,,-0.02890083333333337,0.003967500000000108,171,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/C2/ucla
+UCLA,P0-C-s12-half,C2,ΔACC@0.5,-0.00588235294117645,,-0.01764705882352946,0.0,171,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/C2/ucla
+,P0-C-s12-half,C2,ΔREST2（百分点）,-0.7487073441094277,,-1.200238517642784,-0.29145472089202706,72,,,已验证,,task11-noon-1207.json#/P0-C-s12-half/controls/C2/rest_difference_pp
+ASD,P1a05-C,,AUROC,0.7492970031078798,,,,757,1,,已验证,,weekend-results.json#/eval/P1a05-C/asd
+ASD,P1a05-C,,ACC@0.5,0.700243987452074,,,,757,1,,已验证,,weekend-results.json#/eval/P1a05-C/asd
+ADHD 站内,P1a05-C,,AUROC,0.6190316520415686,,,,277,1,,已验证,,weekend-results.json#/eval/P1a05-C/adhd
+ADHD 站内,P1a05-C,,ACC@0.5,0.6459211159211159,,,,277,1,,已验证,,weekend-results.json#/eval/P1a05-C/adhd
+UCLA,P1a05-C,,AUROC,0.8429000000000001,,,,171,1,,已验证,,weekend-results.json#/eval/P1a05-C/ucla
+UCLA,P1a05-C,,ACC@0.5,0.7894117647058824,,,,171,1,,已验证,,weekend-results.json#/eval/P1a05-C/ucla
+,P1a05-C,,REST2 Pearson 解释率（%）,17.51145663190271,,,,72,1,,已验证,,weekend-results.json#/eval/P1a05-C/reconstruction/rest
+,P1a05-C,,固定验证 Pearson MSE,0.004926651843433919,,,,191,1,,已验证,,weekend-results.json#/eval/P1a05-C/reconstruction/mse
+ASD,P1a05-C-s12,,AUROC,0.742653278928926,,,,757,1,,已验证,,task11-noon-1207.json#/P1a05-C-s12/tasks/asd
+ASD,P1a05-C-s12,,ACC@0.5,0.6882973161380272,,,,757,1,,已验证,,task11-noon-1207.json#/P1a05-C-s12/tasks/asd
+ADHD 站内,P1a05-C-s12,,AUROC,0.6088659648777826,,,,277,1,,已验证,,task11-noon-1207.json#/P1a05-C-s12/tasks/adhd
+ADHD 站内,P1a05-C-s12,,ACC@0.5,0.60994708994709,,,,277,1,,已验证,,task11-noon-1207.json#/P1a05-C-s12/tasks/adhd
+UCLA,P1a05-C-s12,,AUROC,0.8314999999999999,,,,171,1,,已验证,,task11-noon-1207.json#/P1a05-C-s12/tasks/ucla
+UCLA,P1a05-C-s12,,ACC@0.5,0.7660504201680673,,,,171,1,,已验证,,task11-noon-1207.json#/P1a05-C-s12/tasks/ucla
+,P1a05-C-s12,,REST2 Pearson 解释率（%）,16.085452113477714,,,,72,1,,已验证,,task11-noon-1207.json#/P1a05-C-s12/reconstruction/rest
+,P1a05-C-s12,,固定验证 Pearson MSE,0.005566263818990709,,,,191,1,,已验证,,task11-noon-1207.json#/P1a05-C-s12/reconstruction/mse
+ASD,P1a05-C-s12,B11,ΔAUROC,-0.002997833068107081,,-0.015025690994989219,0.00855305365164898,757,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/B11/asd
+ASD,P1a05-C-s12,B11,ΔACC@0.5,-0.002675148135238614,,-0.02251655629139071,0.01716626002091326,757,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/B11/asd
+ADHD 站内,P1a05-C-s12,B11,ΔAUROC,-0.006656694781786543,,-0.02829719084608945,0.014374112222473437,277,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/B11/adhd
+ADHD 站内,P1a05-C-s12,B11,ΔACC@0.5,-0.03260221260221252,,-0.06143734968734976,-0.0038382635882636138,277,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/B11/adhd
+UCLA,P1a05-C-s12,B11,ΔAUROC,-0.012233333333333318,,-0.033535833333333306,0.007733333333333372,171,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/B11/ucla
+UCLA,P1a05-C-s12,B11,ΔACC@0.5,-0.011764705882352788,,-0.046722689075630264,0.01764705882352946,171,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/B11/ucla
+,P1a05-C-s12,B11,ΔREST2（百分点）,-0.4750314599978694,,-1.3326034297165699,0.489817672906468,72,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/B11/rest_difference_pp
+ASD,P1a05-C-s12,C2,ΔAUROC,0.002658660491626108,,-0.010879972821182499,0.015762482780237373,757,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/C2/asd
+ASD,P1a05-C-s12,C2,ΔACC@0.5,-0.0026402927849424884,,-0.023788994423143712,0.017209829208783556,757,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/C2/asd
+ADHD 站内,P1a05-C-s12,C2,ΔAUROC,-0.01634579079545062,,-0.038651952740859405,0.0040164982237455285,277,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/C2/adhd
+ADHD 站内,P1a05-C-s12,C2,ΔACC@0.5,-0.02175565175565164,,-0.05389387926887936,0.007610810485810183,277,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/C2/adhd
+UCLA,P1a05-C-s12,C2,ΔAUROC,-0.00986666666666669,,-0.03456750000000008,0.012600833333333273,171,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/C2/ucla
+UCLA,P1a05-C-s12,C2,ΔACC@0.5,0.011596638655462344,,-0.029579831932773026,0.05277310924369727,171,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/C2/ucla
+,P1a05-C-s12,C2,ΔREST2（百分点）,-2.6420151233217664,,-3.4371679750462647,-1.8586549400221282,72,,,已验证,,task11-noon-1207.json#/P1a05-C-s12/controls/C2/rest_difference_pp
+ASD,P1a05-C-s13,,AUROC,0.7582534586720195,,,,757,1,,已验证,,task11-noon-1207.json#/P1a05-C-s13/tasks/asd
+ASD,P1a05-C-s13,,ACC@0.5,0.7055507145346811,,,,757,1,,已验证,,task11-noon-1207.json#/P1a05-C-s13/tasks/asd
+ADHD 站内,P1a05-C-s13,,AUROC,0.6214182168551233,,,,277,1,,已验证,,task11-noon-1207.json#/P1a05-C-s13/tasks/adhd
+ADHD 站内,P1a05-C-s13,,ACC@0.5,0.6389105339105339,,,,277,1,,已验证,,task11-noon-1207.json#/P1a05-C-s13/tasks/adhd
+UCLA,P1a05-C-s13,,AUROC,0.8222666666666667,,,,171,1,,已验证,,task11-noon-1207.json#/P1a05-C-s13/tasks/ucla
+UCLA,P1a05-C-s13,,ACC@0.5,0.7484033613445379,,,,171,1,,已验证,,task11-noon-1207.json#/P1a05-C-s13/tasks/ucla
+,P1a05-C-s13,,REST2 Pearson 解释率（%）,17.129047698309428,,,,72,1,,已验证,,task11-noon-1207.json#/P1a05-C-s13/reconstruction/rest
+,P1a05-C-s13,,固定验证 Pearson MSE,0.0049654970440606155,,,,191,1,,已验证,,task11-noon-1207.json#/P1a05-C-s13/reconstruction/mse
+ASD,P1a05-C-s13,B11,ΔAUROC,0.012602346674986498,,0.0008818945597518309,0.023640636091219126,757,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/B11/asd
+ASD,P1a05-C-s13,B11,ΔACC@0.5,0.014578250261415238,,-0.0038778755663994636,0.031770651795050564,757,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/B11/asd
+ADHD 站内,P1a05-C-s13,B11,ΔAUROC,0.005895557195554235,,-0.011784219227392709,0.024680129285787226,277,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/B11/adhd
+ADHD 站内,P1a05-C-s13,B11,ΔACC@0.5,-0.0036387686387686635,,-0.028904942279942142,0.02169071669071665,277,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/B11/adhd
+UCLA,P1a05-C-s13,B11,ΔAUROC,-0.021466666666666523,,-0.04334416666666656,-6.500000000000193e-05,171,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/B11/ucla
+UCLA,P1a05-C-s13,B11,ΔACC@0.5,-0.02941176470588225,,-0.07042016806722684,0.011428571428571458,171,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/B11/ucla
+,P1a05-C-s13,B11,ΔREST2（百分点）,0.5685641248338312,,0.08577923304769297,1.1171408937304372,72,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/B11/rest_difference_pp
+ASD,P1a05-C-s13,C2,ΔAUROC,0.018258840234719687,,0.005327264132242155,0.0314614451855098,757,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/C2/asd
+ASD,P1a05-C-s13,C2,ΔACC@0.5,0.014613105611711363,,-0.005276228651097976,0.03445451376786335,757,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/C2/asd
+ADHD 站内,P1a05-C-s13,C2,ΔAUROC,-0.003793538818109843,,-0.021676750385536302,0.01531452758744943,277,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/C2/adhd
+ADHD 站内,P1a05-C-s13,C2,ΔACC@0.5,0.0072077922077922185,,-0.01798707311207312,0.029160714285714397,277,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/C2/adhd
+UCLA,P1a05-C-s13,C2,ΔAUROC,-0.019099999999999895,,-0.04333500000000011,0.0051341666666667625,171,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/C2/ucla
+UCLA,P1a05-C-s13,C2,ΔACC@0.5,-0.006050420168067117,,-0.047226890756302486,0.0352941176470587,171,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/C2/ucla
+,P1a05-C-s13,C2,ΔREST2（百分点）,-1.5984195384900657,,-2.468462690391986,-0.9098147538442296,72,,,已验证,,task11-noon-1207.json#/P1a05-C-s13/controls/C2/rest_difference_pp

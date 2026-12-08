@@ -1,0 +1,156 @@
+﻿cohort,model,reference,metric,value,seed_sd,ci_low,ci_high,n_people,n_seeds,registered,status,detail,source
+ASD,D0,,AUROC,0.7446446971797971,,,,757,1,,已验证,0 层,weekend-results.json#/eval/D0/asd
+ASD,D0,,ACC@0.5,0.6869728128267688,,,,757,1,,已验证,0 层,weekend-results.json#/eval/D0/asd
+ADHD 站内,D0,,AUROC,0.6123722804381794,,,,277,1,,已验证,0 层,weekend-results.json#/eval/D0/adhd
+ADHD 站内,D0,,ACC@0.5,0.5842857142857143,,,,277,1,,已验证,0 层,weekend-results.json#/eval/D0/adhd
+UCLA,D0,,AUROC,0.8181333333333332,,,,171,1,,已验证,0 层,weekend-results.json#/eval/D0/ucla
+UCLA,D0,,ACC@0.5,0.784033613445378,,,,171,1,,已验证,0 层,weekend-results.json#/eval/D0/ucla
+,D0,,REST2 Pearson 解释率（%）,-8.679941358302923,,,,72,1,,已验证,0 层,weekend-results.json#/eval/D0/reconstruction/rest
+,D0,,固定验证 Pearson MSE,0.009207982621762006,,,,191,1,,已验证,0 层,weekend-results.json#/eval/D0/reconstruction/mse
+ASD,C3,,AUROC,0.7401274737029773,,,,757,1,,已验证,1 层,weekend-results.json#/eval/C3/asd
+ASD,C3,,ACC@0.5,0.6750958522133148,,,,757,1,,已验证,1 层,weekend-results.json#/eval/C3/asd
+ADHD 站内,C3,,AUROC,0.625154154549028,,,,277,1,,已验证,1 层,weekend-results.json#/eval/C3/adhd
+ADHD 站内,C3,,ACC@0.5,0.6352092352092351,,,,277,1,,已验证,1 层,weekend-results.json#/eval/C3/adhd
+UCLA,C3,,AUROC,0.8221999999999999,,,,171,1,,已验证,1 层,weekend-results.json#/eval/C3/ucla
+UCLA,C3,,ACC@0.5,0.754453781512605,,,,171,1,,已验证,1 层,weekend-results.json#/eval/C3/ucla
+,C3,,REST2 Pearson 解释率（%）,29.32127653839335,,,,72,1,,已验证,1 层,weekend-results.json#/eval/C3/reconstruction/rest
+,C3,,固定验证 Pearson MSE,0.004812122274425876,,,,191,1,,已验证,1 层,weekend-results.json#/eval/C3/reconstruction/mse
+ASD,B11,,AUROC,0.745651111997033,,,,757,1,,已验证,2 层,weekend-results.json#/eval/B11/asd
+ASD,B11,,ACC@0.5,0.6909724642732659,,,,757,1,,已验证,2 层,weekend-results.json#/eval/B11/asd
+ADHD 站内,B11,,AUROC,0.6155226596595691,,,,277,1,,已验证,2 层,weekend-results.json#/eval/B11/adhd
+ADHD 站内,B11,,ACC@0.5,0.6425493025493025,,,,277,1,,已验证,2 层,weekend-results.json#/eval/B11/adhd
+UCLA,B11,,AUROC,0.8437333333333332,,,,171,1,,已验证,2 层,weekend-results.json#/eval/B11/ucla
+UCLA,B11,,ACC@0.5,0.7778151260504201,,,,171,1,,已验证,2 层,weekend-results.json#/eval/B11/ucla
+,B11,,REST2 Pearson 解释率（%）,16.560483573475594,,,,72,1,,已验证,2 层,weekend-results.json#/eval/B11/reconstruction/rest
+,B11,,固定验证 Pearson MSE,0.004860184398311362,,,,191,1,,已验证,2 层,weekend-results.json#/eval/B11/reconstruction/mse
+,C4,,状态,,,,,,,,待验证,原 4 层 E4 失稳停止，无 E20,M4.md
+ASD,C3-s11-half,,AUROC,0.7423600298462127,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3-s11-half/tasks/asd
+ASD,C3-s11-half,,ACC@0.5,0.6856570233530848,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3-s11-half/tasks/asd
+ADHD 站内,C3-s11-half,,AUROC,0.6204171355351015,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3-s11-half/tasks/adhd
+ADHD 站内,C3-s11-half,,ACC@0.5,0.6353415103415103,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3-s11-half/tasks/adhd
+UCLA,C3-s11-half,,AUROC,0.8455999999999999,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3-s11-half/tasks/ucla
+UCLA,C3-s11-half,,ACC@0.5,0.7603361344537816,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3-s11-half/tasks/ucla
+,C3-s11-half,,REST2 Pearson 解释率（%）,28.13070949844556,,,,72,1,,已验证,1 层,task11-noon-1207.json#/C3-s11-half/reconstruction/rest
+,C3-s11-half,,固定验证 Pearson MSE,0.005148811252723642,,,,191,1,,已验证,1 层,task11-noon-1207.json#/C3-s11-half/reconstruction/mse
+ASD,C3-s12-half,,AUROC,0.7444923399397794,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3-s12-half/tasks/asd
+ASD,C3-s12-half,,ACC@0.5,0.6830080167305681,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3-s12-half/tasks/asd
+ADHD 站内,C3-s12-half,,AUROC,0.6197918813669436,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3-s12-half/tasks/adhd
+ADHD 站内,C3-s12-half,,ACC@0.5,0.6423520923520922,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3-s12-half/tasks/adhd
+UCLA,C3-s12-half,,AUROC,0.8201333333333333,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3-s12-half/tasks/ucla
+UCLA,C3-s12-half,,ACC@0.5,0.7431932773109243,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3-s12-half/tasks/ucla
+,C3-s12-half,,REST2 Pearson 解释率（%）,28.409929596624238,,,,72,1,,已验证,1 层,task11-noon-1207.json#/C3-s12-half/reconstruction/rest
+,C3-s12-half,,固定验证 Pearson MSE,0.005182072763167204,,,,191,1,,已验证,1 层,task11-noon-1207.json#/C3-s12-half/reconstruction/mse
+ASD,C3-s13-half,,AUROC,0.7410491082728595,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3-s13-half/tasks/asd
+ASD,C3-s13-half,,ACC@0.5,0.6816835134193098,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3-s13-half/tasks/asd
+ADHD 站内,C3-s13-half,,AUROC,0.6239618378563525,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3-s13-half/tasks/adhd
+ADHD 站内,C3-s13-half,,ACC@0.5,0.6351443001443001,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3-s13-half/tasks/adhd
+UCLA,C3-s13-half,,AUROC,0.8239333333333333,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3-s13-half/tasks/ucla
+UCLA,C3-s13-half,,ACC@0.5,0.7603361344537815,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3-s13-half/tasks/ucla
+,C3-s13-half,,REST2 Pearson 解释率（%）,28.381495249876988,,,,72,1,,已验证,1 层,task11-noon-1207.json#/C3-s13-half/reconstruction/rest
+,C3-s13-half,,固定验证 Pearson MSE,0.005279847423980003,,,,191,1,,已验证,1 层,task11-noon-1207.json#/C3-s13-half/reconstruction/mse
+ASD,C3ns-s11-half,,AUROC,0.7438355210376182,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s11-half/tasks/asd
+ASD,C3ns-s11-half,,ACC@0.5,0.6988759149529453,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s11-half/tasks/asd
+ADHD 站内,C3ns-s11-half,,AUROC,0.6221652419261205,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s11-half/tasks/adhd
+ADHD 站内,C3ns-s11-half,,ACC@0.5,0.6497570947570948,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s11-half/tasks/adhd
+UCLA,C3ns-s11-half,,AUROC,0.8397,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s11-half/tasks/ucla
+UCLA,C3ns-s11-half,,ACC@0.5,0.7663865546218487,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s11-half/tasks/ucla
+,C3ns-s11-half,,REST2 Pearson 解释率（%）,29.935530003732847,,,,72,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s11-half/reconstruction/rest
+,C3ns-s11-half,,固定验证 Pearson MSE,0.005295928647339171,,,,191,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s11-half/reconstruction/mse
+ASD,C3ns-s12-half,,AUROC,0.7484646856958284,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s12-half/tasks/asd
+ASD,C3ns-s12-half,,ACC@0.5,0.6935866155454863,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s12-half/tasks/asd
+ADHD 站内,C3ns-s12-half,,AUROC,0.622932745331849,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s12-half/tasks/adhd
+ADHD 站内,C3ns-s12-half,,ACC@0.5,0.6390428090428091,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s12-half/tasks/adhd
+UCLA,C3ns-s12-half,,AUROC,0.8380666666666667,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s12-half/tasks/ucla
+UCLA,C3ns-s12-half,,ACC@0.5,0.7663865546218487,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s12-half/tasks/ucla
+,C3ns-s12-half,,REST2 Pearson 解释率（%）,29.76586042233884,,,,72,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s12-half/reconstruction/rest
+,C3ns-s12-half,,固定验证 Pearson MSE,0.005285485156860191,,,,191,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s12-half/reconstruction/mse
+ASD,C3ns-s13-half,,AUROC,0.7445307296584633,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s13-half/tasks/asd
+ASD,C3ns-s13-half,,ACC@0.5,0.6909288950853956,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s13-half/tasks/asd
+ADHD 站内,C3ns-s13-half,,AUROC,0.6243663146931029,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s13-half/tasks/adhd
+ADHD 站内,C3ns-s13-half,,ACC@0.5,0.6568999518999519,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s13-half/tasks/adhd
+UCLA,C3ns-s13-half,,AUROC,0.8189,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s13-half/tasks/ucla
+UCLA,C3ns-s13-half,,ACC@0.5,0.766218487394958,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s13-half/tasks/ucla
+,C3ns-s13-half,,REST2 Pearson 解释率（%）,26.96585441840074,,,,72,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s13-half/reconstruction/rest
+,C3ns-s13-half,,固定验证 Pearson MSE,0.005088396488325216,,,,191,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s13-half/reconstruction/mse
+,C3ns-s13-half,,固定验证 MSE 偏离轮,7,,,,,,,已验证,,task11-noon-1207.json#/task15_seeds/C3ns-s13-half/mse_jumps
+ASD,C3ns-s14-half,,AUROC,0.7453791938220982,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s14-half/tasks/asd
+ASD,C3ns-s14-half,,ACC@0.5,0.6909201812478216,,,,757,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s14-half/tasks/asd
+ADHD 站内,C3ns-s14-half,,AUROC,0.6262346722237444,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s14-half/tasks/adhd
+ADHD 站内,C3ns-s14-half,,ACC@0.5,0.649954304954305,,,,277,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s14-half/tasks/adhd
+UCLA,C3ns-s14-half,,AUROC,0.8380666666666665,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s14-half/tasks/ucla
+UCLA,C3ns-s14-half,,ACC@0.5,0.7603361344537816,,,,171,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s14-half/tasks/ucla
+,C3ns-s14-half,,REST2 Pearson 解释率（%）,29.43914155820291,,,,72,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s14-half/reconstruction/rest
+,C3ns-s14-half,,固定验证 Pearson MSE,0.005278496577984773,,,,191,1,,已验证,1 层,task11-noon-1207.json#/C3ns-s14-half/reconstruction/mse
+,TG1-tgt-C3ns,,状态,,,,,,,,已验证,accepted,task11-noon-1207.json#/task15_tg1/TG1-tgt-C3ns
+,TG1-tgt-C3ns,,已保存轮,20,,,,,,,已验证,,task11-noon-1207.json#/task15_tg1/TG1-tgt-C3ns/epoch
+,TG1-tgt-C3ns,,固定验证切空间 MSE,0.8216003551430233,,,,191,,,已验证,对应已保存轮，E20 后才作正式终点,task11-noon-1207.json#/task15_tg1/TG1-tgt-C3ns/tangent_mse
+ASD,TG1-tgt-C3ns,,AUROC,0.7432878823770879,,,,757,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3ns/tasks/asd
+ASD,TG1-tgt-C3ns,,ACC@0.5,0.68042000697107,,,,757,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3ns/tasks/asd
+ADHD 站内,TG1-tgt-C3ns,,AUROC,0.6185663896720849,,,,277,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3ns/tasks/adhd
+ADHD 站内,TG1-tgt-C3ns,,ACC@0.5,0.6315728715728716,,,,277,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3ns/tasks/adhd
+UCLA,TG1-tgt-C3ns,,AUROC,0.8394333333333333,,,,171,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3ns/tasks/ucla
+UCLA,TG1-tgt-C3ns,,ACC@0.5,0.7951260504201682,,,,171,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3ns/tasks/ucla
+,TG1-tgt-C3ns,,REST2 Pearson 解释率（%）,-4.931044900194292,,,,72,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3ns/reconstruction/rest
+,TG1-tgt-C3ns,,固定验证 Pearson MSE,0.05951552286578559,,,,191,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3ns/reconstruction/mse
+,TG1-tgt-C3ns,,REST2 切空间解释率（%）,7.123600181215151,,6.269438946161232,7.885636814581181,72,,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3ns/rest_tangent
+ASD,TG1-tgt-C3ns,C3ns-s11-half,ΔAUROC,-0.0005476386605303141,,-0.009184556373245067,0.00774427875366741,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s11-half/asd
+ASD,TG1-tgt-C3ns,C3ns-s11-half,ΔACC@0.5,-0.018455907981875352,,-0.03433273788776587,-0.0025877919135586748,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s11-half/asd
+ADHD 站内,TG1-tgt-C3ns,C3ns-s11-half,ΔAUROC,-0.003598852254035667,,-0.028153450147270123,0.020642637546564677,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s11-half/adhd
+ADHD 站内,TG1-tgt-C3ns,C3ns-s11-half,ΔACC@0.5,-0.01818422318422319,,-0.047617063492063495,0.010776936026936024,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s11-half/adhd
+UCLA,TG1-tgt-C3ns,C3ns-s11-half,ΔAUROC,-0.0002666666666667483,,-0.03236916666666665,0.030611666666666783,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s11-half/ucla
+UCLA,TG1-tgt-C3ns,C3ns-s11-half,ΔACC@0.5,0.02873949579831947,,-0.006050420168067228,0.06369747899159661,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s11-half/ucla
+,TG1-tgt-C3ns,C3ns-s11-half,ΔREST2（百分点）,-34.866574903927145,,-45.81324913814431,-22.548253457040204,72,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s11-half/rest_difference_pp
+ASD,TG1-tgt-C3ns,C3ns-s12-half,ΔAUROC,-0.005176803318740486,,-0.013608426503013221,0.0031192833793076986,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s12-half/asd
+ASD,TG1-tgt-C3ns,C3ns-s12-half,ΔACC@0.5,-0.013166608574416316,,-0.02908700766817713,0.001460439177413623,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s12-half/asd
+ADHD 站内,TG1-tgt-C3ns,C3ns-s12-half,ΔAUROC,-0.004366355659764065,,-0.030558452181614484,0.02130548332267197,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s12-half/adhd
+ADHD 站内,TG1-tgt-C3ns,C3ns-s12-half,ΔACC@0.5,-0.007469937469937515,,-0.03663305675805681,0.02110311447811432,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s12-half/adhd
+UCLA,TG1-tgt-C3ns,C3ns-s12-half,ΔAUROC,0.0013666666666665162,,-0.030901666666666817,0.030871666666666894,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s12-half/ucla
+UCLA,TG1-tgt-C3ns,C3ns-s12-half,ΔACC@0.5,0.02873949579831947,,-0.006050420168067228,0.06369747899159661,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s12-half/ucla
+,TG1-tgt-C3ns,C3ns-s12-half,ΔREST2（百分点）,-34.69690532253313,,-45.65497060489105,-22.418261415769564,72,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s12-half/rest_difference_pp
+ASD,TG1-tgt-C3ns,C3ns-s13-half,ΔAUROC,-0.0012428472813754698,,-0.00981135027906523,0.006984880295309181,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s13-half/asd
+ASD,TG1-tgt-C3ns,C3ns-s13-half,ΔACC@0.5,-0.010508888114325599,,-0.0276838619728127,0.00536772394562568,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s13-half/asd
+ADHD 站内,TG1-tgt-C3ns,C3ns-s13-half,ΔAUROC,-0.005799925021018004,,-0.03243620139430528,0.02001966746961313,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s13-half/adhd
+ADHD 站内,TG1-tgt-C3ns,C3ns-s13-half,ΔACC@0.5,-0.02532708032708031,,-0.05773448773448775,0.004430375180374933,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s13-half/adhd
+UCLA,TG1-tgt-C3ns,C3ns-s13-half,ΔAUROC,0.020533333333333292,,-0.017668333333333276,0.06084249999999991,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s13-half/ucla
+UCLA,TG1-tgt-C3ns,C3ns-s13-half,ΔACC@0.5,0.028907563025210137,,-0.011932773109243566,0.06991596638655462,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s13-half/ucla
+,TG1-tgt-C3ns,C3ns-s13-half,ΔREST2（百分点）,-31.89689931859502,,-43.55692556057513,-18.658197995103556,72,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s13-half/rest_difference_pp
+ASD,TG1-tgt-C3ns,C3ns-s14-half,ΔAUROC,-0.002091311445010291,,-0.010527337636932647,0.006377624904666989,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s14-half/asd
+ASD,TG1-tgt-C3ns,C3ns-s14-half,ΔACC@0.5,-0.01050017427675165,,-0.026377004182641946,0.005350514116417017,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s14-half/asd
+ADHD 站内,TG1-tgt-C3ns,C3ns-s14-half,ΔAUROC,-0.007668282551659522,,-0.032906565437047446,0.015420329810600172,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s14-half/adhd
+ADHD 站内,TG1-tgt-C3ns,C3ns-s14-half,ΔACC@0.5,-0.018381433381433387,,-0.04741618566618572,0.010523388648388605,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s14-half/adhd
+UCLA,TG1-tgt-C3ns,C3ns-s14-half,ΔAUROC,0.0013666666666667382,,-0.030834999999999828,0.031504166666666514,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s14-half/ucla
+UCLA,TG1-tgt-C3ns,C3ns-s14-half,ΔACC@0.5,0.034789915966386586,,0.005546218487395005,0.06974789915966384,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s14-half/ucla
+,TG1-tgt-C3ns,C3ns-s14-half,ΔREST2（百分点）,-34.37018645839721,,-45.53609488570166,-21.828851408490173,72,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3ns/controls/C3ns-s14-half/rest_difference_pp
+,TG1-tgt-C3,,状态,,,,,,,,已验证,accepted,task11-noon-1207.json#/task15_tg1/TG1-tgt-C3
+,TG1-tgt-C3,,已保存轮,20,,,,,,,已验证,,task11-noon-1207.json#/task15_tg1/TG1-tgt-C3/epoch
+,TG1-tgt-C3,,固定验证切空间 MSE,0.8229635591748024,,,,191,,,已验证,对应已保存轮，E20 后才作正式终点,task11-noon-1207.json#/task15_tg1/TG1-tgt-C3/tangent_mse
+ASD,TG1-tgt-C3,,AUROC,0.7458294835625725,,,,757,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3/tasks/asd
+ASD,TG1-tgt-C3,,ACC@0.5,0.6843586615545486,,,,757,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3/tasks/asd
+ADHD 站内,TG1-tgt-C3,,AUROC,0.6216450552540342,,,,277,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3/tasks/adhd
+ADHD 站内,TG1-tgt-C3,,ACC@0.5,0.646058201058201,,,,277,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3/tasks/adhd
+UCLA,TG1-tgt-C3,,AUROC,0.8471666666666666,,,,171,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3/tasks/ucla
+UCLA,TG1-tgt-C3,,ACC@0.5,0.8010084033613445,,,,171,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3/tasks/ucla
+,TG1-tgt-C3,,REST2 Pearson 解释率（%）,-1.4093721670845216,,,,72,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3/reconstruction/rest
+,TG1-tgt-C3,,固定验证 Pearson MSE,0.06018209016160995,,,,191,1,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3/reconstruction/mse
+,TG1-tgt-C3,,REST2 切空间解释率（%）,7.140174670535604,,6.267091868307104,7.929772095838057,72,,,已验证,1 层，单种子初步,task11-noon-1207.json#/TG1-tgt-C3/rest_tangent
+ASD,TG1-tgt-C3,C3-s11-half,ΔAUROC,0.0034694537163597605,,-0.005135978157486265,0.012104372120754027,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s11-half/asd
+ASD,TG1-tgt-C3,C3-s11-half,ΔACC@0.5,-0.0012983617985361517,,-0.01716647786685261,0.015885325897525122,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s11-half/asd
+ADHD 站内,TG1-tgt-C3,C3-s11-half,ΔAUROC,0.0012279197189327684,,-0.024377254640173845,0.02699725241098788,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s11-half/adhd
+ADHD 站内,TG1-tgt-C3,C3-s11-half,ΔACC@0.5,0.01071669071669068,,-0.018452080327080327,0.039813371813371835,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s11-half/adhd
+UCLA,TG1-tgt-C3,C3-s11-half,ΔAUROC,0.0015666666666667162,,-0.026534999999999965,0.03123666666666676,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s11-half/ucla
+UCLA,TG1-tgt-C3,C3-s11-half,ΔACC@0.5,0.040672268907562925,,-0.0003361344537815558,0.08739915966386555,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s11-half/ucla
+,TG1-tgt-C3,C3-s11-half,ΔREST2（百分点）,-29.540081665530064,,-39.33816351666777,-18.54962269594745,72,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s11-half/rest_difference_pp
+ASD,TG1-tgt-C3,C3-s12-half,ΔAUROC,0.0013371436227931355,,-0.007054988166615037,0.009842630526281402,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s12-half/asd
+ASD,TG1-tgt-C3,C3-s12-half,ΔACC@0.5,0.001350644823980507,,-0.014517471244336064,0.017235970721505733,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s12-half/asd
+ADHD 站内,TG1-tgt-C3,C3-s12-half,ΔAUROC,0.001853173887090609,,-0.02319115511296897,0.026679897774191313,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s12-half/adhd
+ADHD 站内,TG1-tgt-C3,C3-s12-half,ΔACC@0.5,0.0037061087061087683,,-0.0285705266955267,0.032801887926887846,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s12-half/adhd
+UCLA,TG1-tgt-C3,C3-s12-half,ΔAUROC,0.027033333333333354,,-0.008069166666666776,0.0646708333333334,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s12-half/ucla
+UCLA,TG1-tgt-C3,C3-s12-half,ΔACC@0.5,0.05781512605042016,,0.011428571428571344,0.10991596638655454,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s12-half/ucla
+,TG1-tgt-C3,C3-s12-half,ΔREST2（百分点）,-29.819301763708733,,-39.67635263195067,-18.606136562195527,72,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s12-half/rest_difference_pp
+ASD,TG1-tgt-C3,C3-s13-half,ΔAUROC,0.004780375289712979,,-0.004295124943185407,0.013446530023534608,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s13-half/asd
+ASD,TG1-tgt-C3,C3-s13-half,ΔACC@0.5,0.002675148135238836,,-0.014491111885674535,0.019841408156151874,757,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s13-half/asd
+ADHD 站内,TG1-tgt-C3,C3-s13-half,ΔAUROC,-0.002316782602318268,,-0.030012120611246508,0.02302271818693949,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s13-half/adhd
+ADHD 站内,TG1-tgt-C3,C3-s13-half,ΔACC@0.5,0.010913900913900876,,-0.021098304473304547,0.040078523328523394,277,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s13-half/adhd
+UCLA,TG1-tgt-C3,C3-s13-half,ΔAUROC,0.023233333333333328,,-0.008035833333333442,0.0571783333333333,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s13-half/ucla
+UCLA,TG1-tgt-C3,C3-s13-half,ΔACC@0.5,0.040672268907563036,,-0.00033613445378144756,0.08739495798319319,171,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s13-half/ucla
+,TG1-tgt-C3,C3-s13-half,ΔREST2（百分点）,-29.79086741696149,,-39.57472903361672,-18.696853946115564,72,,,已验证,同配方 Pearson 目标参照,task11-noon-1207.json#/TG1-tgt-C3/controls/C3-s13-half/rest_difference_pp

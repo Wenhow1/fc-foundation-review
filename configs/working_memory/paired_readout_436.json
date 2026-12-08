@@ -1,0 +1,5 @@
+{
+  "primary": "Cosine of raw 32-dimensional ROI readouts; mean diagonal minus mean of all ordered distinct-person pairings (exact random derangement expectation). Paired gain = WM gap minus uniform gap. Fixed 436, no fitting or labels. Site-matched mismatch sensitivity uses all other people at same site weighted equally within person, omitting singleton sites from both arms. Interval: 2000 paired participant bootstraps stratified by original fold, exclude all repeated identities from off-diagonal baseline. Seed 1114.",
+  "Glasser": "fc61d6a7115f855c92edbbf340161469579751eef546caacd487ce095a361c17",
+  "Power": "397c8694116daa4d83c482f7c6ceef10e8680246a9a68117b00f86ebcfb071e1"
+}

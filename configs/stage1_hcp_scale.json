@@ -1,0 +1,14 @@
+{
+  "seed": 11,
+  "model": {
+    "width": 32,
+    "layers": 2,
+    "heads": 4
+  },
+  "mask_ratio": 0.5,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "epochs": 1,
+  "purpose": "HCP first full training pass, participant-disjoint Aging validation",
+  "train_probe_people": 24
+}

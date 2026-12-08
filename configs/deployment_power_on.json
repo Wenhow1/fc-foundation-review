@@ -1,0 +1,22 @@
+{
+  "seed_labels": {
+    "1": 11,
+    "2": 23,
+    "3": 37
+  },
+  "split": "a8d2ab02c5a193d18f83cc6bd9fc43b6805478d915035475b7ceb5d3a71f5df0",
+  "training": "Repeat the verified HCP trajectory with each actual seed controlling initialization, order and masks. Match train and validation subjects, 10 epochs, 1668 updates per epoch, fixed epoch 0 and 10 comparison.",
+  "seed_primary": "Glasser360 AUROC difference, ten minus zero, per seed and mean across three. Same 436 participants, outer folds, nested C, calibrated logistic as the raw pair. Joint bootstrap participants within outer fold and diagnosis with the same weights across seeds. Also report C=1 and within-site concordance sensitivity on unchanged scores.",
+  "deployment": "Raw FC and original seed-11 epoch-10 frozen node readouts, separately. Fit each atlas on every available outer-training person, using identical within-person shared stratified inner folds before restricting to available views. Rank views on the common complete cases of the outer-training fold by selected C uncalibrated inner OOF log loss; ties by inventory order. Calibrate using all available training OOF logits. Equal calibrated-logit average, no extra temperature. Reuse single head exactly for singleton.",
+  "deployment_primary": "570 people with 2-4 views, mean paired single minus fusion log loss (positive favors fusion); conditionally bootstrap people within fold and diagnosis. Check all 30 singleton predictions bitwise; report 436 complete separately, coverage over 1102 and per-combination counts. Models may already have been developed on ABIDE.",
+  "mapping": "Only Power changes. Frozen 79-member mapping, same eligibility, ranking rule, C and calibrated logit averaging; rerank available single views on outer-training evidence as before.",
+  "primary_comparisons": [
+    "Old minus new fused log loss among 2-4 view Power holders",
+    "Exact equality of old/new predictions without Power",
+    "New single minus new fusion log loss for all 570"
+  ],
+  "interval": "2000 paired person bootstrap draws within outer-fold and diagnosis; positive = loss reduction.",
+  "power_map_sha256": "d60ba43ae11f765e7ea1dd7ca9f9f26e598e89d30bfa9e728a80aeb6f0442134",
+  "prior_result_sha256": "0ed3b16202158a7c98add8f3ddf2f65b513ad50f9437951add33934895440641",
+  "checkpoint_sha256": "3c565565a2dc0dfa7f2da7ff092ff1a78401ac1bbec3047dd3b675cd94c8ae99"
+}

@@ -1,0 +1,52 @@
+{
+  "release": "Verified coordinate-layout restoration and FC label order for HCP BN246/Schaefer416. Original author columns preserved for audit. Eligible seed-11 controls are defined in layout_review/audit.json; shared ABIDE historical extraction exceptions are documented.",
+  "coordinates": "MNI mm; per-row author_* is original lookup; Power author_* is published sphere center, distance to discretized support centroid",
+  "shared_geometry": {
+    "/data2/project-user/neurostorm_2d/fc_foundation/fusion_linear_b678ce9/geometry.npz": "ccd6d0623a4cf170211cdf89885d1d1810ebac96f39c2ab5379d433aa36ff031"
+  },
+  "support_sources": {
+    "/data2/project-user/neurostorm_2d/fc_foundation/atlas_registry_20261110/official/HCP_Tijhuis2022/Schaefer/100regions7networks/annotation/Schaefer2018_100Parcels_7Networks_Tian_Subcortex_S1_3T_positions.txt": "91e4a6324dc76164147e2258d73e23bbf7ff92eece44e6fca766f77e853878e2",
+    "/data2/project-user/neurostorm_2d/fc_foundation/atlas_registry_20261110/official/HCP_Tijhuis2022/Schaefer/100regions7networks/annotation/Schaefer2018_100Parcels_7Networks_Tian_Subcortex_S1_3T_region_names_short.txt": "ceb58c80c7b9b514204e239664d932d3b7c329cc94b3027dc41c87f7d9ea265f",
+    "/data2/project-user/neurostorm_2d/fc_foundation/atlas_registry_20261110/official/HCP_Tijhuis2022/Brainnetome/annotation/BNA246_region_names_positions.txt": "444ae06de9496b826089e9440bb51e4277a580a595e4ef438ed1b4d7d35efebc",
+    "/data2/project-user/neurostorm_2d/fc_foundation/atlas_registry_20261110/official/HCP_Tijhuis2022/Brainnetome/annotation/BNA246_region_names_short.txt": "90fcc52e23e1af4f88da76f128f616ddae999a3b57e59abea39c0631b9f496da",
+    "/data2/project-user/neurostorm_2d/fc_foundation/atlas_registry_20261110/official/HCP_Tijhuis2022/Gordon/annotation/Gordon333_Tian_Subcortex_S1_3T_positions.txt": "508a9f018ad568ece33016b6210e61b5a767b90ca20e7b82540661451af789d3",
+    "/data2/project-user/neurostorm_2d/fc_foundation/atlas_registry_20261110/official/HCP_Tijhuis2022/Gordon/annotation/Gordon333_Tian_Subcortex_S1_3T_region_names_full.txt": "38ae8e8389e9dbe45929178af54b8bdcb1ec3fe7acd4638ecca657fa625950c6",
+    "/data2/project-user/neurostorm_2d/fc_foundation/atlas_registry_20261110/official/HCP_Tijhuis2022/Glasser/annotation/GlasserFreesurfer_positions.txt": "9e66deebe5a1ce9b4baa55dbad26b755548f853553a457c6dbf1863b47771098",
+    "/data2/project-user/neurostorm_2d/fc_foundation/atlas_registry_20261110/official/HCP_Tijhuis2022/Glasser/annotation/GlasserFreesurfer_region_names_short.txt": "b3a64d4c165e142cd48b9da8d903eb176f7e68bbf45387854d8c0060ff9697db",
+    "/data2/project-user/neurostorm_2d/fc_foundation/atlas_registry_20261110/official/HCP_Tijhuis2022/Schaefer/400regions7networks/annotation/Schaefer2018_400Parcels_7Networks_Tian_Subcortex_S1_3T_positions.txt": "734c84cfcc8d11236fd4532af604492a6b19778df944ca9d85fee0c7cf826205",
+    "/data2/project-user/neurostorm_2d/fc_foundation/atlas_registry_20261110/official/HCP_Tijhuis2022/Schaefer/400regions7networks/annotation/Schaefer2018_400Parcels_7Networks_Tian_Subcortex_S1_3T_region_names_short.txt": "9783a229648db862ae04ec0dff1b63d0c4744356ee7ff68642a93d71ce505f94",
+    "/data2/project-user/neurostorm_2d/fc_foundation/coordinates_templates_20261117/aal.nii.gz": "40b1edfa68bccf06f608661b79655726f59485498b665bd9bac7f86394d6b9c2",
+    "/data2/project-user/neurostorm_2d/fc_foundation/coordinates_templates_20261117/CC200.nii.gz": "dd444ad89dd6b84ab44555eb8b319cb52661612e3f318905fc75466090b8e626",
+    "/data2/project-user/neurostorm_2d/fc_foundation/coordinates_templates_20261117/MMP_in_MNI_corr.nii.gz": "407918a9777d3104f838a6d2b18d860e9bc268592c3edc96186e1f256b324aba",
+    "/data2/project-user/neurostorm_2d/fc_foundation/coordinates_templates_20261117/Power264_5mm_MNI2mm.npz": "86748730a47f2a52ef382b36ab2aef8030ed9d8b9a24144c9e763e400236900e",
+    "/data2/project-user/neurostorm_2d/fc_foundation/atlas_registry_20261110/derived/BN246/volume_centroids_by_atlas_key.tsv": "989928c8d32cb2ba0e9d43efea9491dcd34dcd1dd2899746f9b9638683ede5de"
+  },
+  "local_reference_sha256": {
+    "configs/glasser_cabnp/cortical_rows.tsv": "f0816e1ab8152fe0f3528260f6cc4ce573d477a6126576959e4f9e4e886da310",
+    "configs/abide_raw_pair/power_2011.csv": "a052a4231d727348a44f8ba55e6663cb8beedc4f5b0415b3563beb82f16f9564"
+  },
+  "masks": {
+    "HCP": "row_{cohort}_{nodes}[grayordinate] == fc_row; vertex is fsLR zero-based and voxel_ijk indexes native 2 mm MNI grid. BN coordinates use the keyed volume while complete support corresponds to the original FC dlabel. Others use complete support centroid.",
+    "ABIDE": "voxel labels as indicated; Power NPZ stores zero-based IJK for closed 5 mm sphere on the 2 mm reference, plus affine and shape. Individual resampled BOLD masks depend on grid.",
+    "ABIDE shared AAL/Glasser": "reference extraction geometry, not proven original producing mask. AAL PCP official sorted key version is distinguished.",
+    "hemisphere": "L/R by named parcel or support; CC200 crossing x=0 tagged bilateral; anatomic hemisphere unspecified for Power, reported hemisphere from reference coordinate."
+  },
+  "coordinate_table_sha256": {
+    "A01_BN246.tsv": "dfbf439ec1327cf340c417c0c7091d90a71bcfbb9774a5343c8a4e7b157c9c3a",
+    "A01_Glasser379.tsv": "676818ec8734aaa946b2342ac329664e41ccd56e16cc6037e6bb34d52bd58cf5",
+    "A01_Gordon349.tsv": "db4803eaf9cd37d13676d2e21a6933e277c736320789f4c7d0a6caa1e16aa14f",
+    "A01_Schaefer116.tsv": "4412babb8416f7883ef7804a476f3ae1bfea76a0cfc96cf4d8d41a6054a63aed",
+    "A01_Schaefer416.tsv": "5457b109df817fc7b88ad67ebefabe3c93a7f8291473ae562c9c8f229cf126a8",
+    "A02_BN246.tsv": "7bda438f967e951c32fb19f15436cb6987667fad94c4da5003eb84bbc4dba0c8",
+    "A02_Glasser379.tsv": "9de48f8ba3f41d1d0feacc07fc0bb1f743ee1b1bad2ac60bad8745ceaa11fd86",
+    "A02_Gordon349.tsv": "e70aec6125aacb531ce4dd3c13f0138ba36afe8afd5540264a91e6896f0b6ddc",
+    "A02_Schaefer116.tsv": "89554b2fd8d4fe8fa991fe5fb933a8af2489444fce446548d7272cdafee35f4f",
+    "A02_Schaefer416.tsv": "c166c9f1270477ab583c27c0bbeaf9365ccf192f72b15c617cf708a4dea12bd7",
+    "ABIDE_AAL116.tsv": "3473987ae6707fe8c760395ff1957f97e70874f8e75ab914d1ac352e34ca0395",
+    "ABIDE_CC200.tsv": "d00c158bceb1cb0a03340404b433116ba34f76cc1ae48ec87865b3117cb6461c",
+    "ABIDE_Glasser360.tsv": "c46f68654aa970464f5e62903da7d32f179d02f76c0a18775f32ad85472c609c",
+    "ABIDE_Power264.tsv": "016d8658796662c2753dd5b7d0f3e43cf795e522c1090def9a2ec47f15fe374f"
+  },
+  "server_support_check": "All five complete-support files verified by SHA-256 on server 2026-11-17.",
+  "layout_review": "layout_review/coordinate_reference_check.tsv"
+}

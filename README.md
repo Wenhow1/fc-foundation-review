@@ -16,3 +16,5 @@
 - [多图谱方法文献核对](docs/meetings/2026-12-04/literature/01-multi-atlas-fusion.md)与[未见图谱比较](docs/meetings/2026-12-04/literature/02-unseen-atlas-input.md)
 
 资料按固定提交导出。代码文件用于核查实现，章节内部分相对链接指向原项目。外部测试用于泛化报告。本文的可学习融合指分类损失参与训练的表示层或网络内组合。
+
+[源码、任务单和指标追溯指南](source-guide.md) · [公开源码与报告文件索引](public-source-index.txt)

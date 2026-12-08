@@ -1,0 +1,91 @@
+﻿cohort,model,reference,metric,value,seed_sd,ci_low,ci_high,n_people,n_seeds,registered,status,detail,source
+ASD,C3-half,,AUROC,0.7426338260196172,0.0017378677557420958,,,757,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/asd
+ASD,C3-half,,ACC@0.5,0.6834495178343211,0.002023212227353541,,,757,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/asd
+ASD,C3-half,,平衡准确率,0.6820992221495876,0.002061850301531188,,,757,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/asd
+ASD,C3-half,,敏感度,0.6536124152321334,0.002797362392339898,,,757,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/asd
+ASD,C3-half,,特异度,0.7105860290670417,0.0014437056251267945,,,757,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/asd
+ADHD 站内,C3-half,,AUROC,0.6213902849194658,0.0022488661752331075,,,277,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/adhd
+ADHD 站内,C3-half,,ACC@0.5,0.6376126342793009,0.004105675350448657,,,277,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/adhd
+ADHD 站内,C3-half,,平衡准确率,0.5649415204678362,0.007278796283006511,,,277,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/adhd
+ADHD 站内,C3-half,,敏感度,0.30718462823725984,0.01979157122684164,,,277,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/adhd
+ADHD 站内,C3-half,,特异度,0.8226984126984126,0.006598288790738659,,,277,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/adhd
+UCLA,C3-half,,AUROC,0.8298888888888888,0.013738240762894594,,,171,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/ucla
+UCLA,C3-half,,ACC@0.5,0.7546218487394958,0.009897433186107796,,,171,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/ucla
+UCLA,C3-half,,平衡准确率,0.6743333333333333,0.006928203230275548,,,171,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/ucla
+UCLA,C3-half,,敏感度,0.48000000000000004,6.798699777552591e-17,,,171,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/ucla
+UCLA,C3-half,,特异度,0.8686666666666666,0.013856406460550967,,,171,3,3,已验证,,task11-noon-1207.json#/review15_development/means/C3-half/ucla
+ASD,C3ns-half,,AUROC,0.7455525325535021,0.0020414775647516537,,,757,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/asd
+ASD,C3ns-half,,ACC@0.5,0.6935779017079122,0.0037483211533357484,,,757,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/asd
+ASD,C3ns-half,,平衡准确率,0.6920198860572404,0.003891061812318377,,,757,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/asd
+ASD,C3ns-half,,敏感度,0.6579029733959312,0.006995804038465286,,,757,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/asd
+ASD,C3ns-half,,特异度,0.7261367987185497,0.0025473357356198363,,,757,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/asd
+ADHD 站内,C3ns-half,,AUROC,0.6239247435437041,0.0017898474778088342,,,277,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/adhd
+ADHD 站内,C3ns-half,,ACC@0.5,0.6489135401635402,0.007371315599069782,,,277,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/adhd
+ADHD 站内,C3ns-half,,平衡准确率,0.5788982873851294,0.0058648881329931846,,,277,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/adhd
+ADHD 站内,C3ns-half,,敏感度,0.3303759398496241,0.008685575664743574,,,277,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/adhd
+ADHD 站内,C3ns-half,,特异度,0.827420634920635,0.01356957195134777,,,277,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/adhd
+UCLA,C3ns-half,,AUROC,0.8336833333333333,0.009885586215031205,,,171,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/ucla
+UCLA,C3ns-half,,ACC@0.5,0.7648319327731092,0.002998245844522883,,,171,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/ucla
+UCLA,C3ns-half,,平衡准确率,0.6785416666666668,0.006816883995448796,,,171,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/ucla
+UCLA,C3ns-half,,敏感度,0.4700000000000001,0.019999999999999962,,,171,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/ucla
+UCLA,C3ns-half,,特异度,0.8870833333333333,0.007978559231302829,,,171,4,4,已验证,,task11-noon-1207.json#/review15_development/means/C3ns-half/ucla
+ASD,B,,AUROC,0.7431663320156391,0.0021538486339499965,,,757,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/asd
+ASD,B,,ACC@0.5,0.685671546415708,0.006062992336909658,,,757,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/asd
+ASD,B,,平衡准确率,0.6841776719073623,0.00606223379920656,,,757,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/asd
+ASD,B,,敏感度,0.6536124152321335,0.005594724784679796,,,757,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/asd
+ASD,B,,特异度,0.714742928582591,0.006692146402996824,,,757,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/asd
+ADHD 站内,B,,AUROC,0.6168682499515228,0.0030276785566230994,,,277,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/adhd
+ADHD 站内,B,,ACC@0.5,0.6328932178932178,0.008362676147128935,,,277,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/adhd
+ADHD 站内,B,,平衡准确率,0.564551656920078,0.0059153080998288875,,,277,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/adhd
+ADHD 站内,B,,敏感度,0.3215371762740184,0.006656168516973122,,,277,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/adhd
+ADHD 站内,B,,特异度,0.8075661375661376,0.014999230124975902,,,277,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/adhd
+UCLA,B,,AUROC,0.8406888888888888,0.0045977450189478635,,,171,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/ucla
+UCLA,B,,ACC@0.5,0.758375350140056,0.016835549507873707,,,171,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/ucla
+UCLA,B,,平衡准确率,0.6651666666666667,0.02286251177024189,,,171,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/ucla
+UCLA,B,,敏感度,0.44,0.03999999999999998,,,171,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/ucla
+UCLA,B,,特异度,0.8903333333333333,0.012547686816479177,,,171,3,3,已验证,,task11-noon-1207.json#/review15_development/means/B/ucla
+ASD,原始 Pearson,,AUROC,0.7391586706714738,,,,757,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/asd
+ASD,原始 Pearson,,ACC@0.5,0.6936301847333566,,,,757,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/asd
+ASD,原始 Pearson,,平衡准确率,0.6925730500364273,,,,757,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/asd
+ASD,原始 Pearson,,敏感度,0.6702660406885759,,,,757,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/asd
+ASD,原始 Pearson,,特异度,0.7148800593842788,,,,757,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/asd
+ADHD 站内,原始 Pearson,,AUROC,0.6023611385054842,,,,277,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/adhd
+ADHD 站内,原始 Pearson,,ACC@0.5,0.5953294853294853,,,,277,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/adhd
+ADHD 站内,原始 Pearson,,平衡准确率,0.5278696741854636,,,,277,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/adhd
+ADHD 站内,原始 Pearson,,敏感度,0.2876441102756892,,,,277,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/adhd
+ADHD 站内,原始 Pearson,,特异度,0.768095238095238,,,,277,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/adhd
+UCLA,原始 Pearson,,AUROC,0.7977333333333333,,,,171,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/ucla
+UCLA,原始 Pearson,,ACC@0.5,0.7490756302521009,,,,171,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/ucla
+UCLA,原始 Pearson,,平衡准确率,0.6761666666666667,,,,171,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/ucla
+UCLA,原始 Pearson,,敏感度,0.5,,,,171,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/ucla
+UCLA,原始 Pearson,,特异度,0.8523333333333334,,,,171,1,1,已验证,,task11-noon-1207.json#/review15_development/means/原始 Pearson + LR/ucla
+ASD,切空间,,AUROC,0.738500647383284,,,,757,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/asd
+ASD,切空间,,ACC@0.5,0.6909463227605437,,,,757,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/asd
+ASD,切空间,,平衡准确率,0.6887570213435638,,,,757,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/asd
+ASD,切空间,,敏感度,0.6455399061032864,,,,757,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/asd
+ASD,切空间,,特异度,0.7319741365838411,,,,757,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/asd
+ADHD 站内,切空间,,AUROC,0.6824557225330027,,,,277,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/adhd
+ADHD 站内,切空间,,ACC@0.5,0.6715848965848965,,,,277,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/adhd
+ADHD 站内,切空间,,平衡准确率,0.5754093567251463,,,,277,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/adhd
+ADHD 站内,切空间,,敏感度,0.2295488721804511,,,,277,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/adhd
+ADHD 站内,切空间,,特异度,0.9212698412698412,,,,277,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/adhd
+UCLA,切空间,,AUROC,0.8755,,,,171,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/ucla
+UCLA,切空间,,ACC@0.5,0.7368067226890757,,,,171,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/ucla
+UCLA,切空间,,平衡准确率,0.5558333333333334,,,,171,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/ucla
+UCLA,切空间,,敏感度,0.12,,,,171,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/ucla
+UCLA,切空间,,特异度,0.9916666666666668,,,,171,1,1,已验证,,task11-noon-1207.json#/review15_development/means/切空间（折内参考点）+ LR/ucla
+ASD,B11,,AUROC,0.745651111997033,,,,757,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/asd
+ASD,B11,,ACC@0.5,0.6909724642732659,,,,757,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/asd
+ASD,B11,,平衡准确率,0.689505410726588,,,,757,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/asd
+ASD,B11,,敏感度,0.6591940532081376,,,,757,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/asd
+ASD,B11,,特异度,0.7198167682450383,,,,757,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/asd
+ADHD 站内,B11,,AUROC,0.6155226596595691,,,,277,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/adhd
+ADHD 站内,B11,,ACC@0.5,0.6425493025493025,,,,277,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/adhd
+ADHD 站内,B11,,平衡准确率,0.5711487050960735,,,,277,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/adhd
+ADHD 站内,B11,,敏感度,0.3176942355889724,,,,277,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/adhd
+ADHD 站内,B11,,特异度,0.8246031746031747,,,,277,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/adhd
+UCLA,B11,,AUROC,0.8437333333333333,,,,171,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/ucla
+UCLA,B11,,ACC@0.5,0.77781512605042,,,,171,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/ucla
+UCLA,B11,,平衡准确率,0.6906666666666668,,,,171,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/ucla
+UCLA,B11,,敏感度,0.48,,,,171,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/ucla
+UCLA,B11,,特异度,0.9013333333333333,,,,171,1,,已验证,,task11-noon-1207.json#/review15_development/runs/B11/ucla

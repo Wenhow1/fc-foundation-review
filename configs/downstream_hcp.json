@@ -1,0 +1,16 @@
+{
+  "target": "CogFluidComp_Unadj",
+  "atlas": "Schaefer2018_100Parcels_7Networks_Tian_Subcortex_S1_3T",
+  "fisher_clip": 0.999999,
+  "backbone_sha256": "863cdffae6211b0f3880830116d645301217fb697856f9acd624e1c001a58730",
+  "split_seed": 20261111,
+  "folds": 5,
+  "repeats": 10,
+  "random_encoder_seeds": [11, 23, 37],
+  "ridge_alpha": 10.0,
+  "logistic_C": 1.0,
+  "label_permutation_seed": 53011,
+  "age_year_divisor": 12,
+  "design": "One stratified-on-sex fivefold partition per repeat and target, identical across arms. YA sensitivity repeats once. Fixed regularization, train-only feature scaling, train-only OLS on age band and sex for cognition. Primary mean of outer-fold metrics, random arm averaged over three metrics. Entirely held-out HCP test excluded.",
+  "abide": "Hash UTF-8 seed|institution with SHA256, smallest first, accumulate whole institutions until at least 25 percent of 698 complete AAL baseline people. Keep acquisition group sealed across all analyses. No outcome in selection."
+}

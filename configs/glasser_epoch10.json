@@ -1,0 +1,12 @@
+{
+  "seed": 11, "network": "canonical CAB-NP true mapping only",
+  "initialization": "exact active 17-channel random seed-11 backbone from the preceding frozen experiment",
+  "epochs": 10, "read_epochs": [0,1,5,10], "train_people":1668, "updates_per_epoch":1668,
+  "abide": "436, original person-split five folds, 360 cortical ROI-major x32, original fold scaling and L2 logistic C=1; ASD positive",
+  "hcp": "same private development split and target-specific stratified 5 folds x 10 repeats; HCP Glasser379 encoder, ordered 360 cortical outputs; YA fluid cognition residualized in train, YA sex, Aging sex and age; C=1, ridge alpha=10",
+  "primary": "ABIDE mean fold AUROC, epoch 10 minus epoch 0; conditional paired subject bootstrap 2000 drawn within outer fold and diagnosis; epochs 1 and 5 describe trajectory only.",
+  "decision": "If the primary point difference is <=0, stop and reconsider the pretraining objective with the PI. If positive with interval crossing 0, label inconclusive and do not extend automatically. A positive difference with interval wholly above 0 supports a development gain on this split only. Compare direct FC summaries as a separate reference. HCP endpoints are corroborative, reported separately, not used to choose the epoch. No training beyond epoch 10.",
+  "hcp_primary_support": "YA fluid cognition Pearson r; sex AUROC and Aging age MAE plus r as secondary. YA people were seen in self-supervised training; the 73 HCP reserved test people stay excluded.",
+  "abide_split":"a8d2ab02c5a193d18f83cc6bd9fc43b6805478d915035475b7ceb5d3a71f5df0",
+  "mapping":"f0816e1ab8152fe0f3528260f6cc4ce573d477a6126576959e4f9e4e886da310"
+}

@@ -1,0 +1,17 @@
+{
+  "parent_commit": "830f9fadc4d130840b325acaf7f0182453ca5660",
+  "split_sha256": "a8d2ab02c5a193d18f83cc6bd9fc43b6805478d915035475b7ceb5d3a71f5df0",
+  "n": 436, "asd": 206, "control": 230, "atlases": ["Glasser360", "Power264"],
+  "input": "Verified Pearson FC, off-diagonal upper triangle, Fisher z clipped at +/-0.999999; no encoder.",
+  "outer": "Original fixed people5 outer folds restricted to complete-five cohort; identical people in both arms.",
+  "inner": "5 stratified folds within each outer train, shuffled random_state=20261112+outer_fold, shared by both atlases.",
+  "C_grid": [0.00001, 0.0001, 0.001, 0.01, 0.1, 1.0],
+  "selection": "Minimize pooled inner OOF binary log loss for each atlas; exact tie favors smaller C.",
+  "classification": "Within each fitting partition StandardScaler + L2 logistic, intercept, no class weighting. Equivalent row-space factorization allowed. Platt slope/intercept on inner OOF logits for selected C, then apply to outer predictions. No final temperature fitting.",
+  "comparison": "Identical calibrated Glasser logit alone vs arithmetic mean of the same logit and calibrated Power logit. No learned atlas weight.",
+  "primary": "Five outer-fold mean paired AUROC delta (Glasser+Power minus Glasser). Balanced accuracy at p>=0.5 and subject-mean log loss secondary. Power alone descriptive; same folds fixed C=1 uncalibrated single-view predictions as historical anchors.",
+  "bootstrap_draws": 2000, "bootstrap_seed": 7711,
+  "decision": "Improvement on this development cohort if positive paired 95% interval excludes zero. Interval includes zero = inconclusive; negative interval = evidence of deterioration for this rule. No post hoc change to fusion or cohort.",
+  "provenance": "Same FILE_ID, frames, both FC replays; compare leading 48 frames of each local atlas time series with matching C-PAC filt_global functional derivative, registered MMP volume and 5mm Power spheres in MNI, versus time-shift/wrong-person spatial controls. Record what can be confirmed separately from exact extraction pipeline/version.",
+  "power_reference": "nilearn/datasets/data/power_2011.csv Git blob 4c6469f02e81a05eb9e081466e63c92b3ad0f09f"
+}

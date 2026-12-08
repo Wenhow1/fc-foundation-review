@@ -1,0 +1,14 @@
+{
+  "atlas_priority": ["AAL116", "CC200", "Power264", "Power300", "Glasser360"],
+  "nodes": [116,200,264,300,360],
+  "subject_split_seed": 20261111,
+  "folds": 5,
+  "encoding": "frozen HCP stage1 last + stage2 attention/standardization/projection, complete FC, no masking, L2-normalized equal-weight available-view mean",
+  "seeds": [11,23,37],
+  "classifier_C": 1.0,
+  "threshold": 0.5,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 7711,
+  "primary": "all 1036, full available mean vs one preselected atlas per person by fixed priority, AAL116 first; mean outer-fold AUROC, mean over three readout seeds",
+  "secondary": "balanced accuracy, per-fold differences, matched AAL116 subset and complete five-view subset with classifiers separately fitted on the same training subset, availability-only control, multiview-only OOF subgroup of primary"
+}

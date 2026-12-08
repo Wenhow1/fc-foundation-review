@@ -1,0 +1,239 @@
+﻿cohort,model,reference,metric,value,seed_sd,ci_low,ci_high,n_people,n_seeds,registered,status,detail,source
+ABCD / Shen268,训练 FC,,whole_r,0.3198404597886899,,,,9092,,,已验证,"IQR [0.21798323295152552, 0.45509241935791345]",task11-noon-1207.json#/task19/distribution/groups/0/whole_r
+ABCD / Shen268,训练 FC,,edge_sd,0.30230835022819447,,,,9092,,,已验证,"IQR [0.28589417408620027, 0.3200107093749326]",task11-noon-1207.json#/task19/distribution/groups/0/edge_sd
+ABCD / Shen268,训练 FC,,median_row_r,0.3537275756882375,,,,9092,,,已验证,"IQR [0.2405171261861404, 0.5007513695466681]",task11-noon-1207.json#/task19/distribution/groups/0/median_row_r
+ABCD / Shen268,训练 FC,,low_rows,10.0,,,,9092,,,已验证,"IQR [5.0, 18.0]",task11-noon-1207.json#/task19/distribution/groups/0/low_rows
+ABCD / Shen268,训练 FC,,至少一行低均值比例,0.9750329960404751,,,,9092,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/0
+ABIDE-I / AAL116,训练 FC,,whole_r,0.28525717608324386,,,,722,,,已验证,"IQR [0.224642287232217, 0.3604538086631418]",task11-noon-1207.json#/task19/distribution/groups/1/whole_r
+ABIDE-I / AAL116,训练 FC,,edge_sd,0.2217672122564795,,,,722,,,已验证,"IQR [0.2090713727429798, 0.23623837040165052]",task11-noon-1207.json#/task19/distribution/groups/1/edge_sd
+ABIDE-I / AAL116,训练 FC,,median_row_r,0.3055316097821797,,,,722,,,已验证,"IQR [0.2374906418873825, 0.3857422888745898]",task11-noon-1207.json#/task19/distribution/groups/1/median_row_r
+ABIDE-I / AAL116,训练 FC,,low_rows,2.0,,,,722,,,已验证,"IQR [1.0, 5.0]",task11-noon-1207.json#/task19/distribution/groups/1/low_rows
+ABIDE-I / AAL116,训练 FC,,至少一行低均值比例,0.7853185595567868,,,,722,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/1
+ABIDE-I / CC200,训练 FC,,whole_r,0.24836235409985186,,,,686,,,已验证,"IQR [0.18892958340399615, 0.3303249621380009]",task11-noon-1207.json#/task19/distribution/groups/2/whole_r
+ABIDE-I / CC200,训练 FC,,edge_sd,0.2105606806695779,,,,686,,,已验证,"IQR [0.19596799569955292, 0.22395607609978707]",task11-noon-1207.json#/task19/distribution/groups/2/edge_sd
+ABIDE-I / CC200,训练 FC,,median_row_r,0.25595138850007626,,,,686,,,已验证,"IQR [0.19541871434728764, 0.3437457294528017]",task11-noon-1207.json#/task19/distribution/groups/2/median_row_r
+ABIDE-I / CC200,训练 FC,,low_rows,2.0,,,,686,,,已验证,"IQR [1.0, 4.75]",task11-noon-1207.json#/task19/distribution/groups/2/low_rows
+ABIDE-I / CC200,训练 FC,,至少一行低均值比例,0.7842565597667639,,,,686,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/2
+ADHD-200 / AAL116sphere,训练 FC,,whole_r,0.020792641460339146,,,,186,,,已验证,"IQR [0.01526758699060215, 0.02739105126650107]",task11-noon-1207.json#/task19/distribution/groups/3/whole_r
+ADHD-200 / AAL116sphere,训练 FC,,edge_sd,0.2533251568222068,,,,186,,,已验证,"IQR [0.23997624556842231, 0.2694935854629743]",task11-noon-1207.json#/task19/distribution/groups/3/edge_sd
+ADHD-200 / AAL116sphere,训练 FC,,median_row_r,0.024325114683217734,,,,186,,,已验证,"IQR [0.017985785181024214, 0.03518968497405496]",task11-noon-1207.json#/task19/distribution/groups/3/median_row_r
+ADHD-200 / AAL116sphere,训练 FC,,low_rows,0.0,,,,186,,,已验证,"IQR [0.0, 0.0]",task11-noon-1207.json#/task19/distribution/groups/3/low_rows
+ADHD-200 / AAL116sphere,训练 FC,,至少一行低均值比例,0.22043010752688172,,,,186,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/3
+ADHD-200 / CC200sphere,训练 FC,,whole_r,0.014022753322210316,,,,186,,,已验证,"IQR [0.009081794141333954, 0.021143019741991256]",task11-noon-1207.json#/task19/distribution/groups/4/whole_r
+ADHD-200 / CC200sphere,训练 FC,,edge_sd,0.2569146521927265,,,,186,,,已验证,"IQR [0.24285554120671, 0.2689760197128373]",task11-noon-1207.json#/task19/distribution/groups/4/edge_sd
+ADHD-200 / CC200sphere,训练 FC,,median_row_r,0.0164321329513092,,,,186,,,已验证,"IQR [0.010656565655016718, 0.024423895995403372]",task11-noon-1207.json#/task19/distribution/groups/4/median_row_r
+ADHD-200 / CC200sphere,训练 FC,,low_rows,0.0,,,,186,,,已验证,"IQR [0.0, 0.0]",task11-noon-1207.json#/task19/distribution/groups/4/low_rows
+ADHD-200 / CC200sphere,训练 FC,,至少一行低均值比例,0.11827956989247312,,,,186,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/4
+ADHD-200 / Power264,训练 FC,,whole_r,0.015461900937424385,,,,397,,,已验证,"IQR [0.009807269357851698, 0.023797318483501632]",task11-noon-1207.json#/task19/distribution/groups/5/whole_r
+ADHD-200 / Power264,训练 FC,,edge_sd,0.26722419298418526,,,,397,,,已验证,"IQR [0.2525380197263795, 0.2839362994845968]",task11-noon-1207.json#/task19/distribution/groups/5/edge_sd
+ADHD-200 / Power264,训练 FC,,median_row_r,0.018066125373331035,,,,397,,,已验证,"IQR [0.011578065517934805, 0.026801604374989994]",task11-noon-1207.json#/task19/distribution/groups/5/median_row_r
+ADHD-200 / Power264,训练 FC,,low_rows,0.0,,,,397,,,已验证,"IQR [0.0, 0.0]",task11-noon-1207.json#/task19/distribution/groups/5/low_rows
+ADHD-200 / Power264,训练 FC,,至少一行低均值比例,0.24937027707808565,,,,397,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/5
+ADNI2 / AAL116sphere,训练 FC,,whole_r,0.28155093960433675,,,,216,,,已验证,"IQR [0.17760739433387146, 0.530028068981693]",task11-noon-1207.json#/task19/distribution/groups/6/whole_r
+ADNI2 / AAL116sphere,训练 FC,,edge_sd,0.24593199268691834,,,,216,,,已验证,"IQR [0.19008121223111796, 0.301334305303557]",task11-noon-1207.json#/task19/distribution/groups/6/edge_sd
+ADNI2 / AAL116sphere,训练 FC,,median_row_r,0.303769446650277,,,,216,,,已验证,"IQR [0.2032993252890225, 0.5589660723703791]",task11-noon-1207.json#/task19/distribution/groups/6/median_row_r
+ADNI2 / AAL116sphere,训练 FC,,low_rows,3.0,,,,216,,,已验证,"IQR [0.0, 10.0]",task11-noon-1207.json#/task19/distribution/groups/6/low_rows
+ADNI2 / AAL116sphere,训练 FC,,至少一行低均值比例,0.7453703703703703,,,,216,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/6
+ADNI2 / Power264,训练 FC,,whole_r,0.31408672093635004,,,,216,,,已验证,"IQR [0.2181124740652156, 0.5447609138322854]",task11-noon-1207.json#/task19/distribution/groups/7/whole_r
+ADNI2 / Power264,训练 FC,,edge_sd,0.24918511690770723,,,,216,,,已验证,"IQR [0.19527134373064753, 0.30038197436232283]",task11-noon-1207.json#/task19/distribution/groups/7/edge_sd
+ADNI2 / Power264,训练 FC,,median_row_r,0.3396118508902831,,,,216,,,已验证,"IQR [0.23880392881389315, 0.5963949443861627]",task11-noon-1207.json#/task19/distribution/groups/7/median_row_r
+ADNI2 / Power264,训练 FC,,low_rows,10.5,,,,216,,,已验证,"IQR [3.0, 24.0]",task11-noon-1207.json#/task19/distribution/groups/7/low_rows
+ADNI2 / Power264,训练 FC,,至少一行低均值比例,0.875,,,,216,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/7
+HCP-Aging / BN246,训练 FC,,whole_r,0.10424024074850285,,,,551,,,已验证,"IQR [0.07786738024286927, 0.14679523282706836]",task11-noon-1207.json#/task19/distribution/groups/8/whole_r
+HCP-Aging / BN246,训练 FC,,edge_sd,0.1631179280388675,,,,551,,,已验证,"IQR [0.14641786411869903, 0.1853043737699402]",task11-noon-1207.json#/task19/distribution/groups/8/edge_sd
+HCP-Aging / BN246,训练 FC,,median_row_r,0.11020657384221699,,,,551,,,已验证,"IQR [0.0787244513348738, 0.1590766791951883]",task11-noon-1207.json#/task19/distribution/groups/8/median_row_r
+HCP-Aging / BN246,训练 FC,,low_rows,0.0,,,,551,,,已验证,"IQR [0.0, 0.0]",task11-noon-1207.json#/task19/distribution/groups/8/low_rows
+HCP-Aging / BN246,训练 FC,,至少一行低均值比例,0.23411978221415608,,,,551,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/8
+HCP-Aging / Glasser379,训练 FC,,whole_r,0.0970403409889352,,,,551,,,已验证,"IQR [0.07151727089692331, 0.1425824602338825]",task11-noon-1207.json#/task19/distribution/groups/9/whole_r
+HCP-Aging / Glasser379,训练 FC,,edge_sd,0.1613547520605029,,,,551,,,已验证,"IQR [0.1442805593942301, 0.18271361107642892]",task11-noon-1207.json#/task19/distribution/groups/9/edge_sd
+HCP-Aging / Glasser379,训练 FC,,median_row_r,0.10011881374151609,,,,551,,,已验证,"IQR [0.07050138663144315, 0.14924843782724112]",task11-noon-1207.json#/task19/distribution/groups/9/median_row_r
+HCP-Aging / Glasser379,训练 FC,,low_rows,0.0,,,,551,,,已验证,"IQR [0.0, 2.0]",task11-noon-1207.json#/task19/distribution/groups/9/low_rows
+HCP-Aging / Glasser379,训练 FC,,至少一行低均值比例,0.37749546279491836,,,,551,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/9
+HCP-Aging / Gordon349,训练 FC,,whole_r,0.07629955907725687,,,,551,,,已验证,"IQR [0.05303096255619932, 0.11095454361947557]",task11-noon-1207.json#/task19/distribution/groups/10/whole_r
+HCP-Aging / Gordon349,训练 FC,,edge_sd,0.1449807147848076,,,,551,,,已验证,"IQR [0.12576663387894121, 0.1656273942609049]",task11-noon-1207.json#/task19/distribution/groups/10/edge_sd
+HCP-Aging / Gordon349,训练 FC,,median_row_r,0.07705097019588093,,,,551,,,已验证,"IQR [0.05253296552402243, 0.11655498863409117]",task11-noon-1207.json#/task19/distribution/groups/10/median_row_r
+HCP-Aging / Gordon349,训练 FC,,low_rows,0.0,,,,551,,,已验证,"IQR [0.0, 1.0]",task11-noon-1207.json#/task19/distribution/groups/10/low_rows
+HCP-Aging / Gordon349,训练 FC,,至少一行低均值比例,0.27041742286751363,,,,551,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/10
+HCP-Aging / Schaefer116,训练 FC,,whole_r,0.16343586163146293,,,,551,,,已验证,"IQR [0.12452078109652676, 0.22173019635876612]",task11-noon-1207.json#/task19/distribution/groups/11/whole_r
+HCP-Aging / Schaefer116,训练 FC,,edge_sd,0.20085535123255743,,,,551,,,已验证,"IQR [0.1835503715712654, 0.218967907350049]",task11-noon-1207.json#/task19/distribution/groups/11/edge_sd
+HCP-Aging / Schaefer116,训练 FC,,median_row_r,0.17617210808739003,,,,551,,,已验证,"IQR [0.12961161992713205, 0.24011121316909104]",task11-noon-1207.json#/task19/distribution/groups/11/median_row_r
+HCP-Aging / Schaefer116,训练 FC,,low_rows,0.0,,,,551,,,已验证,"IQR [0.0, 3.0]",task11-noon-1207.json#/task19/distribution/groups/11/low_rows
+HCP-Aging / Schaefer116,训练 FC,,至少一行低均值比例,0.47186932849364793,,,,551,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/11
+HCP-Aging / Schaefer416,训练 FC,,whole_r,0.1005264274744245,,,,551,,,已验证,"IQR [0.0733659149702321, 0.14427208473969788]",task11-noon-1207.json#/task19/distribution/groups/12/whole_r
+HCP-Aging / Schaefer416,训练 FC,,edge_sd,0.16470658430851343,,,,551,,,已验证,"IQR [0.145648996618087, 0.18459284920017305]",task11-noon-1207.json#/task19/distribution/groups/12/edge_sd
+HCP-Aging / Schaefer416,训练 FC,,median_row_r,0.10729149978288313,,,,551,,,已验证,"IQR [0.07447816292384143, 0.15267826100652343]",task11-noon-1207.json#/task19/distribution/groups/12/median_row_r
+HCP-Aging / Schaefer416,训练 FC,,low_rows,1.0,,,,551,,,已验证,"IQR [0.0, 4.0]",task11-noon-1207.json#/task19/distribution/groups/12/low_rows
+HCP-Aging / Schaefer416,训练 FC,,至少一行低均值比例,0.5136116152450091,,,,551,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/12
+HCP-YA / BN246,训练 FC,,whole_r,0.15302337070984817,,,,1034,,,已验证,"IQR [0.1111724149715961, 0.20944423764747583]",task11-noon-1207.json#/task19/distribution/groups/13/whole_r
+HCP-YA / BN246,训练 FC,,edge_sd,0.15616356851052388,,,,1034,,,已验证,"IQR [0.13988817048575913, 0.173382383756162]",task11-noon-1207.json#/task19/distribution/groups/13/edge_sd
+HCP-YA / BN246,训练 FC,,median_row_r,0.16204120463917948,,,,1034,,,已验证,"IQR [0.11472533386671116, 0.2246619746842266]",task11-noon-1207.json#/task19/distribution/groups/13/median_row_r
+HCP-YA / BN246,训练 FC,,low_rows,0.0,,,,1034,,,已验证,"IQR [0.0, 0.0]",task11-noon-1207.json#/task19/distribution/groups/13/low_rows
+HCP-YA / BN246,训练 FC,,至少一行低均值比例,0.1895551257253385,,,,1034,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/13
+HCP-YA / Glasser379,训练 FC,,whole_r,0.143670566371183,,,,1034,,,已验证,"IQR [0.10116658035382736, 0.20246521019523558]",task11-noon-1207.json#/task19/distribution/groups/14/whole_r
+HCP-YA / Glasser379,训练 FC,,edge_sd,0.14945098267375168,,,,1034,,,已验证,"IQR [0.13683442334134016, 0.16289351956891185]",task11-noon-1207.json#/task19/distribution/groups/14/edge_sd
+HCP-YA / Glasser379,训练 FC,,median_row_r,0.1469972954720977,,,,1034,,,已验证,"IQR [0.10134673318537704, 0.20892925545999474]",task11-noon-1207.json#/task19/distribution/groups/14/median_row_r
+HCP-YA / Glasser379,训练 FC,,low_rows,0.0,,,,1034,,,已验证,"IQR [0.0, 1.0]",task11-noon-1207.json#/task19/distribution/groups/14/low_rows
+HCP-YA / Glasser379,训练 FC,,至少一行低均值比例,0.2978723404255319,,,,1034,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/14
+HCP-YA / Gordon349,训练 FC,,whole_r,0.11116771038277243,,,,1034,,,已验证,"IQR [0.07723504609447523, 0.1617781713049457]",task11-noon-1207.json#/task19/distribution/groups/15/whole_r
+HCP-YA / Gordon349,训练 FC,,edge_sd,0.13404165037828553,,,,1034,,,已验证,"IQR [0.12064046432434075, 0.15071948101786228]",task11-noon-1207.json#/task19/distribution/groups/15/edge_sd
+HCP-YA / Gordon349,训练 FC,,median_row_r,0.11260855357268783,,,,1034,,,已验证,"IQR [0.07682089816246625, 0.16735466249476053]",task11-noon-1207.json#/task19/distribution/groups/15/median_row_r
+HCP-YA / Gordon349,训练 FC,,low_rows,0.0,,,,1034,,,已验证,"IQR [0.0, 0.0]",task11-noon-1207.json#/task19/distribution/groups/15/low_rows
+HCP-YA / Gordon349,训练 FC,,至少一行低均值比例,0.19632495164410058,,,,1034,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/15
+HCP-YA / Schaefer116,训练 FC,,whole_r,0.22419807668096048,,,,1034,,,已验证,"IQR [0.16821948282806876, 0.29683405080596786]",task11-noon-1207.json#/task19/distribution/groups/16/whole_r
+HCP-YA / Schaefer116,训练 FC,,edge_sd,0.18426943951929692,,,,1034,,,已验证,"IQR [0.1718403165952339, 0.19776627336440927]",task11-noon-1207.json#/task19/distribution/groups/16/edge_sd
+HCP-YA / Schaefer116,训练 FC,,median_row_r,0.23803451553761512,,,,1034,,,已验证,"IQR [0.176197069893438, 0.31752099437160175]",task11-noon-1207.json#/task19/distribution/groups/16/median_row_r
+HCP-YA / Schaefer116,训练 FC,,low_rows,1.0,,,,1034,,,已验证,"IQR [0.0, 4.0]",task11-noon-1207.json#/task19/distribution/groups/16/low_rows
+HCP-YA / Schaefer116,训练 FC,,至少一行低均值比例,0.5560928433268859,,,,1034,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/16
+HCP-YA / Schaefer416,训练 FC,,whole_r,0.1467763787737692,,,,1034,,,已验证,"IQR [0.10246355668426799, 0.20672456581139836]",task11-noon-1207.json#/task19/distribution/groups/17/whole_r
+HCP-YA / Schaefer416,训练 FC,,edge_sd,0.14872179570167987,,,,1034,,,已验证,"IQR [0.13601365362058465, 0.1636091000018307]",task11-noon-1207.json#/task19/distribution/groups/17/edge_sd
+HCP-YA / Schaefer416,训练 FC,,median_row_r,0.1526162733065181,,,,1034,,,已验证,"IQR [0.10498657754589044, 0.2173210311991093]",task11-noon-1207.json#/task19/distribution/groups/17/median_row_r
+HCP-YA / Schaefer416,训练 FC,,low_rows,0.0,,,,1034,,,已验证,"IQR [0.0, 3.0]",task11-noon-1207.json#/task19/distribution/groups/17/low_rows
+HCP-YA / Schaefer416,训练 FC,,至少一行低均值比例,0.4700193423597679,,,,1034,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/17
+LEMON / iPA391,训练 FC,,whole_r,0.25123652526265383,,,,129,,,已验证,"IQR [0.1967315326204054, 0.3162599660743145]",task11-noon-1207.json#/task19/distribution/groups/18/whole_r
+LEMON / iPA391,训练 FC,,edge_sd,0.2425283636646687,,,,129,,,已验证,"IQR [0.22925515458898577, 0.25820470421302294]",task11-noon-1207.json#/task19/distribution/groups/18/edge_sd
+LEMON / iPA391,训练 FC,,median_row_r,0.26054507421078876,,,,129,,,已验证,"IQR [0.2030026654727781, 0.3315086872806438]",task11-noon-1207.json#/task19/distribution/groups/18/median_row_r
+LEMON / iPA391,训练 FC,,low_rows,3.0,,,,129,,,已验证,"IQR [1.0, 7.0]",task11-noon-1207.json#/task19/distribution/groups/18/low_rows
+LEMON / iPA391,训练 FC,,至少一行低均值比例,0.813953488372093,,,,129,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/18
+MS-A12 / MS-A12_AAL116,训练 FC,,whole_r,0.0696978323322284,,,,57,,,已验证,"IQR [0.05497213440554916, 0.08138107608818879]",task11-noon-1207.json#/task19/distribution/groups/19/whole_r
+MS-A12 / MS-A12_AAL116,训练 FC,,edge_sd,0.20860390150853333,,,,57,,,已验证,"IQR [0.19566850378743142, 0.21570573904676094]",task11-noon-1207.json#/task19/distribution/groups/19/edge_sd
+MS-A12 / MS-A12_AAL116,训练 FC,,median_row_r,0.07313176849006002,,,,57,,,已验证,"IQR [0.05500788127993355, 0.08489159653545358]",task11-noon-1207.json#/task19/distribution/groups/19/median_row_r
+MS-A12 / MS-A12_AAL116,训练 FC,,low_rows,0.0,,,,57,,,已验证,"IQR [0.0, 1.0]",task11-noon-1207.json#/task19/distribution/groups/19/low_rows
+MS-A12 / MS-A12_AAL116,训练 FC,,至少一行低均值比例,0.3157894736842105,,,,57,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/19
+OWN-A24 / OWN-A24_AAL116,训练 FC,,whole_r,0.29105428348858303,,,,60,,,已验证,"IQR [0.24655180368682264, 0.34746828997138807]",task11-noon-1207.json#/task19/distribution/groups/20/whole_r
+OWN-A24 / OWN-A24_AAL116,训练 FC,,edge_sd,0.25077995202638115,,,,60,,,已验证,"IQR [0.2252769867191871, 0.2797571472629793]",task11-noon-1207.json#/task19/distribution/groups/20/edge_sd
+OWN-A24 / OWN-A24_AAL116,训练 FC,,median_row_r,0.3249575627745008,,,,60,,,已验证,"IQR [0.2757004128220022, 0.3953597096905983]",task11-noon-1207.json#/task19/distribution/groups/20/median_row_r
+OWN-A24 / OWN-A24_AAL116,训练 FC,,low_rows,6.0,,,,60,,,已验证,"IQR [3.0, 9.0]",task11-noon-1207.json#/task19/distribution/groups/20/low_rows
+OWN-A24 / OWN-A24_AAL116,训练 FC,,至少一行低均值比例,0.9666666666666667,,,,60,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/20
+SZ_UCLA / AAL116sphere,训练 FC,,whole_r,0.28280455744970445,,,,162,,,已验证,"IQR [0.21600938820548712, 0.38304550863769304]",task11-noon-1207.json#/task19/distribution/groups/21/whole_r
+SZ_UCLA / AAL116sphere,训练 FC,,edge_sd,0.2213154417595961,,,,162,,,已验证,"IQR [0.19931094598447632, 0.2625609039360524]",task11-noon-1207.json#/task19/distribution/groups/21/edge_sd
+SZ_UCLA / AAL116sphere,训练 FC,,median_row_r,0.29723555952836966,,,,162,,,已验证,"IQR [0.2270820249785649, 0.42031204949244455]",task11-noon-1207.json#/task19/distribution/groups/21/median_row_r
+SZ_UCLA / AAL116sphere,训练 FC,,low_rows,2.0,,,,162,,,已验证,"IQR [1.0, 6.0]",task11-noon-1207.json#/task19/distribution/groups/21/low_rows
+SZ_UCLA / AAL116sphere,训练 FC,,至少一行低均值比例,0.7839506172839507,,,,162,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/21
+SZ_UCLA / Power264,训练 FC,,whole_r,0.2989894091304475,,,,162,,,已验证,"IQR [0.2399395761698344, 0.4212266910829959]",task11-noon-1207.json#/task19/distribution/groups/22/whole_r
+SZ_UCLA / Power264,训练 FC,,edge_sd,0.21827167889847976,,,,162,,,已验证,"IQR [0.1941240691441956, 0.24676850563876374]",task11-noon-1207.json#/task19/distribution/groups/22/edge_sd
+SZ_UCLA / Power264,训练 FC,,median_row_r,0.3148809491517066,,,,162,,,已验证,"IQR [0.2536341089939215, 0.45053413232459144]",task11-noon-1207.json#/task19/distribution/groups/22/median_row_r
+SZ_UCLA / Power264,训练 FC,,low_rows,6.0,,,,162,,,已验证,"IQR [3.0, 13.0]",task11-noon-1207.json#/task19/distribution/groups/22/low_rows
+SZ_UCLA / Power264,训练 FC,,至少一行低均值比例,0.8888888888888888,,,,162,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/22
+YaleNeuroConnect / Shen268,训练 FC,,whole_r,-0.001160152506596246,,,,389,,,已验证,"IQR [-0.0017236637299237595, -0.00037152535851361635]",task11-noon-1207.json#/task19/distribution/groups/23/whole_r
+YaleNeuroConnect / Shen268,训练 FC,,edge_sd,0.19478959598360676,,,,389,,,已验证,"IQR [0.1830587779640486, 0.2070565324090272]",task11-noon-1207.json#/task19/distribution/groups/23/edge_sd
+YaleNeuroConnect / Shen268,训练 FC,,median_row_r,3.183956773801661e-05,,,,389,,,已验证,"IQR [-0.001015600683557808, 0.0015577668939326446]",task11-noon-1207.json#/task19/distribution/groups/23/median_row_r
+YaleNeuroConnect / Shen268,训练 FC,,low_rows,0.0,,,,389,,,已验证,"IQR [0.0, 2.0]",task11-noon-1207.json#/task19/distribution/groups/23/low_rows
+YaleNeuroConnect / Shen268,训练 FC,,至少一行低均值比例,0.40359897172236503,,,,389,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/23
+YaleNeuroConnect / Shen368,训练 FC,,whole_r,0.001617233061101768,,,,389,,,已验证,"IQR [0.00040957509455107787, 0.0035500935455278116]",task11-noon-1207.json#/task19/distribution/groups/24/whole_r
+YaleNeuroConnect / Shen368,训练 FC,,edge_sd,0.2182541912851813,,,,389,,,已验证,"IQR [0.20549116569667095, 0.2307782676301608]",task11-noon-1207.json#/task19/distribution/groups/24/edge_sd
+YaleNeuroConnect / Shen368,训练 FC,,median_row_r,0.0027697514348977584,,,,389,,,已验证,"IQR [0.0009529808327534572, 0.005897409956879982]",task11-noon-1207.json#/task19/distribution/groups/24/median_row_r
+YaleNeuroConnect / Shen368,训练 FC,,low_rows,0.0,,,,389,,,已验证,"IQR [0.0, 2.0]",task11-noon-1207.json#/task19/distribution/groups/24/low_rows
+YaleNeuroConnect / Shen368,训练 FC,,至少一行低均值比例,0.4473007712082262,,,,389,,,已验证,,task11-noon-1207.json#/task19/distribution/groups/24
+UCLA / AAL116sphere,J5-B,C2,线性 CKA,0.8689614774919489,,,,171,,,已验证,,task11-noon-1207.json#/task19/cka/atlas/AAL116sphere/cka
+UCLA / Power264,J5-B,C2,线性 CKA,0.8997447511210274,,,,171,,,已验证,,task11-noon-1207.json#/task19/cka/atlas/Power264/cka
+ABIDE-I,C2,,固定验证分库 MSE,0.0068687209572104125,,,,35,,,已验证,,task11-noon-1207.json#/task19/fixed/models/C2/ABIDE-I
+ADHD-200,C2,,固定验证分库 MSE,0.007833982542843005,,,,19,,,已验证,,task11-noon-1207.json#/task19/fixed/models/C2/ADHD-200
+ADNI2,C2,,固定验证分库 MSE,0.006782351591278982,,,,11,,,已验证,,task11-noon-1207.json#/task19/fixed/models/C2/ADNI2
+HCP-Aging,C2,,固定验证分库 MSE,0.0023604059570335872,,,,29,,,已验证,,task11-noon-1207.json#/task19/fixed/models/C2/HCP-Aging
+HCP-YA,C2,,固定验证分库 MSE,0.0017447686676977394,,,,54,,,已验证,,task11-noon-1207.json#/task19/fixed/models/C2/HCP-YA
+LEMON,C2,,固定验证分库 MSE,0.004610691840869642,,,,7,,,已验证,,task11-noon-1207.json#/task19/fixed/models/C2/LEMON
+MS-A12,C2,,固定验证分库 MSE,0.007153231251473983,,,,3,,,已验证,,task11-noon-1207.json#/task19/fixed/models/C2/MS-A12
+OWN-A24,C2,,固定验证分库 MSE,0.005861336535592159,,,,3,,,已验证,,task11-noon-1207.json#/task19/fixed/models/C2/OWN-A24
+SZ_UCLA,C2,,固定验证分库 MSE,0.00668072241073806,,,,9,,,已验证,,task11-noon-1207.json#/task19/fixed/models/C2/SZ_UCLA
+YaleNeuroConnect,C2,,固定验证分库 MSE,0.005115737237008172,,,,21,,,已验证,,task11-noon-1207.json#/task19/fixed/models/C2/YaleNeuroConnect
+ABIDE-I,J5-B,,固定验证分库 MSE,0.008284514561404976,,,,35,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-B/ABIDE-I
+ADHD-200,J5-B,,固定验证分库 MSE,0.013924685335469995,,,,19,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-B/ADHD-200
+ADNI2,J5-B,,固定验证分库 MSE,0.006753793566469036,,,,11,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-B/ADNI2
+HCP-Aging,J5-B,,固定验证分库 MSE,0.002694009571219866,,,,29,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-B/HCP-Aging
+HCP-YA,J5-B,,固定验证分库 MSE,0.0019351222528176978,,,,54,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-B/HCP-YA
+LEMON,J5-B,,固定验证分库 MSE,0.0062445239707277595,,,,7,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-B/LEMON
+MS-A12,J5-B,,固定验证分库 MSE,0.012402815064295566,,,,3,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-B/MS-A12
+OWN-A24,J5-B,,固定验证分库 MSE,0.007214414142327969,,,,3,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-B/OWN-A24
+SZ_UCLA,J5-B,,固定验证分库 MSE,0.0065689304104402735,,,,9,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-B/SZ_UCLA
+YaleNeuroConnect,J5-B,,固定验证分库 MSE,0.008374392718764442,,,,21,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-B/YaleNeuroConnect
+ABIDE-I,J5-temp,,固定验证分库 MSE,0.01043106745913295,,,,35,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-temp/ABIDE-I
+ADHD-200,J5-temp,,固定验证分库 MSE,0.017597720481261757,,,,19,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-temp/ADHD-200
+ADNI2,J5-temp,,固定验证分库 MSE,0.0074387755441996,,,,11,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-temp/ADNI2
+HCP-Aging,J5-temp,,固定验证分库 MSE,0.0035961143671446134,,,,29,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-temp/HCP-Aging
+HCP-YA,J5-temp,,固定验证分库 MSE,0.00272719270837185,,,,54,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-temp/HCP-YA
+LEMON,J5-temp,,固定验证分库 MSE,0.00866330180456768,,,,7,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-temp/LEMON
+MS-A12,J5-temp,,固定验证分库 MSE,0.013305155900620489,,,,3,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-temp/MS-A12
+OWN-A24,J5-temp,,固定验证分库 MSE,0.008546915854621638,,,,3,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-temp/OWN-A24
+SZ_UCLA,J5-temp,,固定验证分库 MSE,0.007915387645736552,,,,9,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-temp/SZ_UCLA
+YaleNeuroConnect,J5-temp,,固定验证分库 MSE,0.010137642116614805,,,,21,,,已验证,,task11-noon-1207.json#/task19/fixed/models/J5-temp/YaleNeuroConnect
+ASD,C2,,AUROC,0.7399946184372999,,,,757,1,,已验证,旧配方,weekend-results.json#/eval/C2/asd
+ASD,C2,,ACC@0.5,0.6909376089229697,,,,757,1,,已验证,旧配方,weekend-results.json#/eval/C2/asd
+ADHD 站内,C2,,AUROC,0.6252117556732332,,,,277,1,,已验证,旧配方,weekend-results.json#/eval/C2/adhd
+ADHD 站内,C2,,ACC@0.5,0.6317027417027417,,,,277,1,,已验证,旧配方,weekend-results.json#/eval/C2/adhd
+UCLA,C2,,AUROC,0.8413666666666666,,,,171,1,,已验证,旧配方,weekend-results.json#/eval/C2/ucla
+UCLA,C2,,ACC@0.5,0.754453781512605,,,,171,1,,已验证,旧配方,weekend-results.json#/eval/C2/ucla
+,C2,,REST2 Pearson 解释率（%）,18.727467236799498,,,,72,1,,已验证,旧配方,weekend-results.json#/eval/C2/reconstruction/rest
+,C2,,固定验证 Pearson MSE,0.004530898324875405,,,,191,1,,已验证,旧配方,weekend-results.json#/eval/C2/reconstruction/mse
+ASD,J5-B,,AUROC,0.7066022956381829,,,,757,1,,已验证,旧配方,weekend-results.json#/eval/J5-B/asd
+ASD,J5-B,,ACC@0.5,0.667148832345765,,,,757,1,,已验证,旧配方,weekend-results.json#/eval/J5-B/asd
+ADHD 站内,J5-B,,AUROC,0.5941816100057774,,,,277,1,,已验证,旧配方,weekend-results.json#/eval/J5-B/adhd
+ADHD 站内,J5-B,,ACC@0.5,0.5957263107263107,,,,277,1,,已验证,旧配方,weekend-results.json#/eval/J5-B/adhd
+UCLA,J5-B,,AUROC,0.7047666666666668,,,,171,1,,已验证,旧配方,weekend-results.json#/eval/J5-B/ucla
+UCLA,J5-B,,ACC@0.5,0.6954621848739496,,,,171,1,,已验证,旧配方,weekend-results.json#/eval/J5-B/ucla
+,J5-B,,REST2 Pearson 解释率（%）,24.518446196650235,,,,72,1,,已验证,旧配方,weekend-results.json#/eval/J5-B/reconstruction/rest
+,J5-B,,固定验证 Pearson MSE,0.006015641966883644,,,,191,1,,已验证,旧配方,weekend-results.json#/eval/J5-B/reconstruction/mse
+ASD,J5-temp,,AUROC,0.6718849611184846,,,,757,1,,已验证,旧配方,task11-noon-1207.json#/J5-temp/tasks/asd
+ASD,J5-temp,,ACC@0.5,0.6248780062739631,,,,757,1,,已验证,旧配方,task11-noon-1207.json#/J5-temp/tasks/asd
+ADHD 站内,J5-temp,,AUROC,0.6089885691024645,,,,277,1,,已验证,旧配方,task11-noon-1207.json#/J5-temp/tasks/adhd
+ADHD 站内,J5-temp,,ACC@0.5,0.5881265031265032,,,,277,1,,已验证,旧配方,task11-noon-1207.json#/J5-temp/tasks/adhd
+UCLA,J5-temp,,AUROC,0.7291666666666666,,,,171,1,,已验证,旧配方,task11-noon-1207.json#/J5-temp/tasks/ucla
+UCLA,J5-temp,,ACC@0.5,0.7131092436974791,,,,171,1,,已验证,旧配方,task11-noon-1207.json#/J5-temp/tasks/ucla
+,J5-temp,,REST2 Pearson 解释率（%）,20.200732137901312,,,,72,1,,已验证,旧配方,task11-noon-1207.json#/J5-temp/reconstruction/rest
+,J5-temp,,固定验证 Pearson MSE,0.0075557832735986185,,,,191,1,,已验证,旧配方,task11-noon-1207.json#/J5-temp/reconstruction/mse
+ASD,C3ns-s11-half,,AUROC,0.7438355210376182,,,,757,1,,已验证,"2×2 Clean / 4,660 步参照",task11-noon-1207.json#/C3ns-s11-half/tasks/asd
+ASD,C3ns-s11-half,,ACC@0.5,0.6988759149529453,,,,757,1,,已验证,"2×2 Clean / 4,660 步参照",task11-noon-1207.json#/C3ns-s11-half/tasks/asd
+ADHD 站内,C3ns-s11-half,,AUROC,0.6221652419261205,,,,277,1,,已验证,"2×2 Clean / 4,660 步参照",task11-noon-1207.json#/C3ns-s11-half/tasks/adhd
+ADHD 站内,C3ns-s11-half,,ACC@0.5,0.6497570947570948,,,,277,1,,已验证,"2×2 Clean / 4,660 步参照",task11-noon-1207.json#/C3ns-s11-half/tasks/adhd
+UCLA,C3ns-s11-half,,AUROC,0.8397,,,,171,1,,已验证,"2×2 Clean / 4,660 步参照",task11-noon-1207.json#/C3ns-s11-half/tasks/ucla
+UCLA,C3ns-s11-half,,ACC@0.5,0.7663865546218487,,,,171,1,,已验证,"2×2 Clean / 4,660 步参照",task11-noon-1207.json#/C3ns-s11-half/tasks/ucla
+,C3ns-s11-half,,REST2 Pearson 解释率（%）,29.935530003732847,,,,72,1,,已验证,"2×2 Clean / 4,660 步参照",task11-noon-1207.json#/C3ns-s11-half/reconstruction/rest
+,C3ns-s11-half,,固定验证 Pearson MSE,0.005295928647339171,,,,191,1,,已验证,"2×2 Clean / 4,660 步参照",task11-noon-1207.json#/C3ns-s11-half/reconstruction/mse
+,J5-eq,,状态,,,,,,,,待验证,旧臂 E10 偏离，结果作废,ABCD.md
+,J5-eq-half,,状态,,,,,,,,已验证,读出已验收,task11-noon-1207.json#/task19/arms/J5-eq-half
+,J5-eq-half,,训练人数,12809,,,,,,,已验证,登记值,task11-noon-1207.json#/task19/arms/J5-eq-half/spec/people
+,J5-eq-half,,登记总步数,4660,,,,,,,已验证,登记值,task11-noon-1207.json#/task19/arms/J5-eq-half/spec/total
+,J5-eq-half,,已保存轮,20,,,,,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/completed_blocks
+,J5-eq-half,,已更新步数,4650,,,,,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/budget_updates
+ASD,J5-eq-half,,AUROC,0.743818923758994,,,,757,1,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/disease/asd
+ASD,J5-eq-half,,ACC@0.5,0.6896218194492854,,,,757,1,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/disease/asd
+ADHD 站内,J5-eq-half,,AUROC,0.6197259430275642,,,,277,1,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/disease/adhd
+ADHD 站内,J5-eq-half,,ACC@0.5,0.6316378066378066,,,,277,1,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/disease/adhd
+UCLA,J5-eq-half,,AUROC,0.8364666666666667,,,,171,1,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/disease/ucla
+UCLA,J5-eq-half,,ACC@0.5,0.7603361344537816,,,,171,1,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/disease/ucla
+,J5-eq-half,,REST2 Pearson 解释率（%）,27.16844694044822,,,,72,1,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/reconstruction/rest
+,J5-eq-half,,固定验证 Pearson MSE,0.005536651638853382,,,,191,1,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/reconstruction/mse
+ASD,J5-eq-half,C3ns-s11-half,ΔAUROC,-1.659727862413085e-05,,-0.0047003417574323384,0.004870034229049876,757,,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/paired/asd
+ASD,J5-eq-half,C3ns-s11-half,ΔACC@0.5,-0.009254095503659965,,-0.019823980481003756,0.001315789473684162,757,,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/paired/asd
+ADHD 站内,J5-eq-half,C3ns-s11-half,ΔAUROC,-0.002439298898556319,,-0.01587985569843275,0.011405915016359533,277,,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/paired/adhd
+ADHD 站内,J5-eq-half,C3ns-s11-half,ΔACC@0.5,-0.0181192881192882,,-0.03617364117364119,-0.00019715007215007386,277,,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/paired/adhd
+UCLA,J5-eq-half,C3ns-s11-half,ΔAUROC,-0.0032333333333333103,,-0.015012499999999908,0.006767500000000133,171,,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/paired/ucla
+UCLA,J5-eq-half,C3ns-s11-half,ΔACC@0.5,-0.006050420168067117,,-0.023697478991596577,0.011428571428571455,171,,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/paired/ucla
+,J5-eq-half,C3ns-s11-half,ΔREST2（百分点）,-2.7670830632846326,,-3.610799204359579,-1.9669131719483903,72,,,已验证,单种子初步,task11-noon-1207.json#/task19/arms/J5-eq-half/paired/rest_difference_pp
+ABIDE-I,J5-eq-half,,固定验证分库 MSE,0.007843066250276764,,,,35,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/ABIDE-I/mse
+ABIDE-I,J5-eq-half,C3ns-s11-half,Δ固定验证分库 MSE,0.0005562966921125904,,,,35,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/ABIDE-I/delta_vs_base
+ADHD-200,J5-eq-half,,固定验证分库 MSE,0.009053412474852177,,,,19,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/ADHD-200/mse
+ADHD-200,J5-eq-half,C3ns-s11-half,Δ固定验证分库 MSE,0.0007586734661666428,,,,19,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/ADHD-200/delta_vs_base
+ADNI2,J5-eq-half,,固定验证分库 MSE,0.013700032639128217,,,,11,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/ADNI2/mse
+ADNI2,J5-eq-half,C3ns-s11-half,Δ固定验证分库 MSE,-0.001962001751981141,,,,11,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/ADNI2/delta_vs_base
+HCP-Aging,J5-eq-half,,固定验证分库 MSE,0.002684674191699998,,,,29,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/HCP-Aging/mse
+HCP-Aging,J5-eq-half,C3ns-s11-half,Δ固定验证分库 MSE,0.00027934773643953993,,,,29,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/HCP-Aging/delta_vs_base
+HCP-YA,J5-eq-half,,固定验证分库 MSE,0.0021136328636981805,,,,54,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/HCP-YA/mse
+HCP-YA,J5-eq-half,C3ns-s11-half,Δ固定验证分库 MSE,0.00019433860426088263,,,,54,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/HCP-YA/delta_vs_base
+LEMON,J5-eq-half,,固定验证分库 MSE,0.00415429283736296,,,,7,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/LEMON/mse
+LEMON,J5-eq-half,C3ns-s11-half,Δ固定验证分库 MSE,-0.00010167122877794367,,,,7,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/LEMON/delta_vs_base
+MS-A12,J5-eq-half,,固定验证分库 MSE,0.00840280462351353,,,,3,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/MS-A12/mse
+MS-A12,J5-eq-half,C3ns-s11-half,Δ固定验证分库 MSE,0.0011043356460152885,,,,3,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/MS-A12/delta_vs_base
+OWN-A24,J5-eq-half,,固定验证分库 MSE,0.006904103025882159,,,,3,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/OWN-A24/mse
+OWN-A24,J5-eq-half,C3ns-s11-half,Δ固定验证分库 MSE,0.0008540725471593618,,,,3,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/OWN-A24/delta_vs_base
+SZ_UCLA,J5-eq-half,,固定验证分库 MSE,0.007749630166807032,,,,9,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/SZ_UCLA/mse
+SZ_UCLA,J5-eq-half,C3ns-s11-half,Δ固定验证分库 MSE,-0.0003324512683565877,,,,9,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/SZ_UCLA/delta_vs_base
+YaleNeuroConnect,J5-eq-half,,固定验证分库 MSE,0.005882798938034029,,,,21,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/YaleNeuroConnect/mse
+YaleNeuroConnect,J5-eq-half,C3ns-s11-half,Δ固定验证分库 MSE,0.0006146712866760182,,,,21,,,已验证,,task11-noon-1207.json#/task19/arms/J5-eq-half/by_dataset/YaleNeuroConnect/delta_vs_base
+,C3ns-long-half,,状态,,,,,,,,进行中,在跑,task11-noon-1207.json#/task19/arms/C3ns-long-half
+,C3ns-long-half,,训练人数,3717,,,,,,,进行中,登记值,task11-noon-1207.json#/task19/arms/C3ns-long-half/spec/people
+,C3ns-long-half,,登记总步数,16020,,,,,,,进行中,登记值,task11-noon-1207.json#/task19/arms/C3ns-long-half/spec/total
+,C3ns-long-half,,已保存轮,16,,,,,,,进行中,,task11-noon-1207.json#/task19/arms/C3ns-long-half/completed_blocks
+,J5-full-half,,状态,,,,,,,,进行中,在跑,task11-noon-1207.json#/task19/arms/J5-full-half
+,J5-full-half,,训练人数,12809,,,,,,,进行中,登记值,task11-noon-1207.json#/task19/arms/J5-full-half/spec/people
+,J5-full-half,,登记总步数,16020,,,,,,,进行中,登记值,task11-noon-1207.json#/task19/arms/J5-full-half/spec/total
+,J5-full-half,,已保存轮,13,,,,,,,进行中,,task11-noon-1207.json#/task19/arms/J5-full-half/completed_blocks

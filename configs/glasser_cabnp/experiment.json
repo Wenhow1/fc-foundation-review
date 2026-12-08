@@ -1,0 +1,14 @@
+{
+  "design": "Matched to the previous Glasser360 ROI-major flattened-node probe. Only cortical Glasser target networks contribute new inputs. The HCP encoder is retrained from its original seed with identical budget; extra input weights start at zero.",
+  "split_sha256": "a8d2ab02c5a193d18f83cc6bd9fc43b6805478d915035475b7ceb5d3a71f5df0",
+  "subjects": 436,
+  "positive": "ASD",
+  "primary_readout": "ROI-major flattened 360 x 32 final nodes",
+  "secondary_readout": "node mean, no learned HCP readout",
+  "C": 1.0,
+  "threshold": 0.5,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 7711,
+  "network_source": "ColeLab/ColeAnticevicNetPartition e4ea9fd709ead8616843924b717c6abce62ea05c: cortical label key and cortex_parcel_network_assignments.txt",
+  "ABIDE_order_policy": "Primary = canonical 360-row correspondence independently recovered in both full-length multi-site samples. Also test every distinct whole-cohort pooled alternative from full runs and leading 64 frames, keeping HCP checkpoint fixed. No diagnosis or probe score selects an assignment."
+}
