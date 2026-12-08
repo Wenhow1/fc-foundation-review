@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-08T22:05:52",
+    "observed": "2026-12-08T22:06:09",
     "utc_offset": "+08:00",
-    "gpu": "96, 2639, 32607, 59",
+    "gpu": "98, 2639, 32607, 59",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -16,7 +16,7 @@
         "external_complete": false,
         "outer_fold": 3,
         "inner_fold": 1,
-        "epochs": 34
+        "epochs": 42
       },
       "adhd": {
         "development_folds_complete": 0,
@@ -1222,7 +1222,7 @@
     },
     "ft25-ucla-progress": {
       "atlas": "Power264",
-      "inner_fold": 1,
+      "inner_fold": 2,
       "method": "encoder-tenth",
       "outer_fold": 1,
       "rate": 0.0005,
