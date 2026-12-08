@@ -21,6 +21,7 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 - fixed-overlap-s12-ucla
 - fixed-overlap-s13-adhd
 - fixed-overlap-s13-asd
+- fixed-overlap-s13-ucla
 - interaction
 - residual-adhd-euclidean
 - residual-adhd-tangent
