@@ -4,6 +4,8 @@
 
 [原始录音与本次提供的第七版 PPT](https://github.com/Wenhow1/fc-foundation-review/releases/tag/meeting-2026-12-08) · [按时间回听的机器转写](transcript.md) · [下周方向与 Claude 讨论提纲](next-week.md)
 
+分段回听与阅读 · [00:00–12:00](transcript/00-12.md) · [12:00–24:00](transcript/12-24.md) · [24:00–36:00](transcript/24-36.md) · [36:00–48:00](transcript/36-48.md) · [48:00–55:36](transcript/48-56.md)
+
 ## 现场讨论按录音顺序
 
 时间从 55 分 36 秒原录音的起点计算。页码指随录音提供的 51 页 PPT 中内容相符的位置，实际翻页时刻没有屏幕记录。以下是讨论意译，提问和举例均按原意保留。
