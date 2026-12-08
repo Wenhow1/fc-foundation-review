@@ -1,6 +1,8 @@
 # 12 月 8 日组会 · FC 基座模型
 
+[两页现场手记、原图与时间对照](notes.md)
 
+[原始录音与本次提供的第七版 PPT](https://github.com/Wenhow1/fc-foundation-review/releases/tag/meeting-2026-12-08) · [按时间回听的机器转写](transcript.md) · [下周方向与 Claude 讨论提纲](next-week.md)
 
 ## 现场讨论按录音顺序
 
@@ -28,6 +30,9 @@
 
 ## 归档信息
 
+| Release 附件 | 原件 | 字节 | SHA-256 |
 |---|---|---:|---|
+| meeting-1208-original.m4a | 12 月 8 日会议录音 | 55,563,948 | 0521e35281e8a8bb10a053103e6457a821da6d80ce51a497c8cabd2dd5abc8ee |
+| meeting-1208-v7.pptx | 1208汇报_7.pptx | 556,371 | 03b59d9a428a98efa5455f193d99dd5265f0880bb408b84f16db1376950c27a8 |
 
 音频为双声道 AAC、48 kHz、55:36.448。机器转写由本机 MLX Whisper large-v3-turbo 分段产生。页码与技术术语按随附 PPT 和项目代码核对；录音中的外文缩写、重叠发言及零碎数字应结合时间点回听。

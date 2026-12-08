@@ -20,3 +20,5 @@
 [源码、任务单和指标追溯指南](source-guide.md) · [公开源码与报告文件索引](public-source-index.txt)
 
 [模型权重和 SHA-256](model-weights.md)
+
+[组会后研究问题、ICML 原文与下一步对照](fc-direction-review.md)
