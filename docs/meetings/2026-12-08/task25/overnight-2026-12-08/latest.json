@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-08T22:06:09",
+    "observed": "2026-12-08T22:08:13",
     "utc_offset": "+08:00",
-    "gpu": "98, 2639, 32607, 59",
+    "gpu": "96, 2639, 32607, 60",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -12,11 +12,11 @@
     "BrainGFM_prompt": {
       "asd": {
         "development_folds_complete": 2,
-        "inner_folds_complete": 6,
+        "inner_folds_complete": 7,
         "external_complete": false,
         "outer_fold": 3,
-        "inner_fold": 1,
-        "epochs": 42
+        "inner_fold": 2,
+        "epochs": 22
       },
       "adhd": {
         "development_folds_complete": 0,
@@ -887,8 +887,8 @@
       "total": 277
     },
     "residual-progress-adhd-tangent": {
-      "current": 168,
-      "fold": 3,
+      "current": 222,
+      "fold": 4,
       "stage": "adhd-tangent",
       "total": 277
     },
@@ -899,8 +899,8 @@
       "total": 757
     },
     "residual-progress-asd-tangent": {
-      "current": 152,
-      "fold": 1,
+      "current": 304,
+      "fold": 2,
       "stage": "asd-tangent",
       "total": 757
     },
@@ -1225,7 +1225,7 @@
       "inner_fold": 2,
       "method": "encoder-tenth",
       "outer_fold": 1,
-      "rate": 0.0005,
+      "rate": 0.0002,
       "state": "fitting"
     }
   }
