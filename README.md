@@ -24,3 +24,5 @@
 [组会后研究问题、ICML 原文与下一步对照](fc-direction-review.md)
 
 [Gemini 文献评审与留给 Claude 的复核题](gemini-review-for-claude.md)
+
+[12 月 8 日 21:42 AutoDL 实况、后续排班与 Gemini 待决项](docs/meetings/2026-12-08/task25/queue-snapshot.md)
