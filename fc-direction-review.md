@@ -8,6 +8,8 @@
 - 现行主干为一层 GraphGPS，坐标、网络特征、原生 FC 轮廓三段输入，由逐边解码器进行对称遮挡重建。对照分别有 [现行冻结读出](docs/meetings/2026-12-08/results/公共区读出.md)、[拆开读出和训练/随机初始化](docs/meetings/2026-12-08/results/追问排查.md)、[重建矩阵接分类头](docs/meetings/2026-12-08/results/重建FC.md)、[TG1 切空间目标](docs/meetings/2026-12-08/results/TG1.md)、[D1 与分类头](docs/meetings/2026-12-08/task25/README.md)。
 - 已发表 FC 模型的可比性分开看。[同队列结果与覆盖](docs/meetings/2026-12-08/results/对照可行性.md)。BrainGFM 冻结七项齐，提示微调另记，ABIDE-I、ADHD-200 的作者预训练暴露限制需要披露。BrainMass 等同次 BOLD 重提 Schaefer100，MV-BrainFM 与 AREION 尚无已核实可用于本项目实测的作者公开权重。
 
+BrainIAC 可用于参照少样本微调及从头训练的对照设计。其原生输入是 T1w、T2w、FLAIR 或 T1ce 的 3D 结构 MRI，需要单列输入模态。 [BrainIAC 正式原文](https://www.nature.com/articles/s41593-026-02202-6)
+
 ## ICML 原文怎样读
 
 Lane 等，*Scaling Vision Transformers for Functional MRI with Flat Maps*，ICML 2026，PMLR 306，62560–62582。先并读 §5.4、图 8、附录 B.4、表 15。疾病诊断的结果来自各自冻结表示和单独训练的逻辑回归，用 100 次随机分割后的 BA 比较。原始 FC 基线直接用 Pearson FC 边和逻辑回归。论文的结论是在所测临床任务上，已有模型难以**稳定**超过这一强基线。另一个结果是认知状态解码使用不同输入与读出协议，CortexMAE 表现更有优势。两种实验分别支持不同论点。 [PMLR 正式版](https://proceedings.mlr.press/v306/lane26a.html) · [原文图 8 与 §5.4](https://arxiv.org/html/2510.13768v3#S5.F8) · [作者 Brainmarks 评测代码](https://github.com/MedARC-AI/Brainmarks)
