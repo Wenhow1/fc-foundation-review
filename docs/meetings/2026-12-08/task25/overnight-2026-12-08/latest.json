@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-08T22:52:26",
+    "observed": "2026-12-08T22:54:31",
     "utc_offset": "+08:00",
-    "gpu": "96, 4269, 32607, 64",
+    "gpu": "97, 4269, 32607, 66",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -16,12 +16,12 @@
         "external_complete": true
       },
       "adhd": {
-        "development_folds_complete": 2,
-        "inner_folds_complete": 8,
+        "development_folds_complete": 3,
+        "inner_folds_complete": 9,
         "external_complete": false,
-        "outer_fold": 3,
-        "inner_fold": 3,
-        "epochs": 20
+        "outer_fold": 4,
+        "inner_fold": 1,
+        "epochs": 68
       },
       "ucla": {
         "development_folds_complete": 0,
@@ -2296,7 +2296,7 @@
       "inner_fold": 1,
       "method": "last-gps",
       "outer_fold": 2,
-      "rate": 0.0005,
+      "rate": 0.0002,
       "state": "fitting"
     },
     "ft25-ucla-first-lr": {
