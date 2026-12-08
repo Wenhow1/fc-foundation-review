@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-08T22:27:34",
+    "observed": "2026-12-08T22:29:39",
     "utc_offset": "+08:00",
-    "gpu": "89, 2705, 32607, 58",
+    "gpu": "91, 2705, 32607, 59",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -12,11 +12,11 @@
     "BrainGFM_prompt": {
       "asd": {
         "development_folds_complete": 4,
-        "inner_folds_complete": 13,
+        "inner_folds_complete": 14,
         "external_complete": false,
         "outer_fold": 5,
-        "inner_fold": 2,
-        "epochs": 70
+        "inner_fold": 3,
+        "epochs": 50
       },
       "adhd": {
         "development_folds_complete": 0,
@@ -1363,8 +1363,8 @@
       "total": 277
     },
     "residual-progress-adhd-tangent": {
-      "current": 277,
-      "fold": 5,
+      "current": 56,
+      "fold": 1,
       "stage": "adhd-tangent",
       "total": 277
     },
@@ -1387,8 +1387,8 @@
       "total": 171
     },
     "residual-progress-ucla-tangent": {
-      "current": 35,
-      "fold": 1,
+      "current": 103,
+      "fold": 3,
       "stage": "ucla-tangent",
       "total": 171
     },
@@ -1703,7 +1703,7 @@
       "inner_fold": 2,
       "method": "last-gps",
       "outer_fold": 1,
-      "rate": 0.001,
+      "rate": 0.0005,
       "state": "fitting"
     },
     "ft25-ucla-first-lr": {
