@@ -1,0 +1,37 @@
+{
+  "device": "RTX 5090",
+  "cpu_asd_seconds_per_epoch": 72,
+  "peak_unit": "MiB (torch.cuda.max_memory_reserved)",
+  "epochs": [
+    {
+      "task": "asd",
+      "source_epoch": 50,
+      "seconds": 2.8005754947662354,
+      "peak_mib": 654.0,
+      "train_n": 403,
+      "valid_n": 202,
+      "start": 1796729831.3953717,
+      "end": 1796729834.196088
+    },
+    {
+      "task": "adhd",
+      "source_epoch": 0,
+      "seconds": 1.0693399906158447,
+      "peak_mib": 1538.0,
+      "train_n": 147,
+      "valid_n": 74,
+      "start": 1796729835.6670961,
+      "end": 1796729836.7365706
+    },
+    {
+      "task": "ucla",
+      "source_epoch": 0,
+      "seconds": 0.7117042541503906,
+      "peak_mib": 1646.0,
+      "train_n": 90,
+      "valid_n": 46,
+      "start": 1796729838.061665,
+      "end": 1796729838.7737656
+    }
+  ]
+}
