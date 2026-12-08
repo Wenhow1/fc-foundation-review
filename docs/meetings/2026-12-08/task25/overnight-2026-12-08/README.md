@@ -8,11 +8,20 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 已同步的汇总项
 
 - Y1-noYaleABCD25-result
+- Y1-verified
+- brain-gfm-dev-adhd-frozen
 - brain-gfm-dev-adhd-prompt
+- brain-gfm-dev-asd-frozen
 - brain-gfm-dev-asd-prompt
+- brain-gfm-dev-ucla-frozen
+- brain-gfm-dev-ucla-prompt
+- brain-gfm-external-adhd-frozen
 - brain-gfm-external-adhd-prompt
+- brain-gfm-external-asd-frozen
 - brain-gfm-external-asd-prompt
+- brain-gfm-external-nyu-frozen
 - brain-gfm-external-nyu-prompt
+- brain-gfm-external-ucla-frozen
 - fixed-overlap-s11-adhd
 - fixed-overlap-s11-asd
 - fixed-overlap-s11-ucla
@@ -22,6 +31,7 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 - fixed-overlap-s13-adhd
 - fixed-overlap-s13-asd
 - fixed-overlap-s13-ucla
+- fixed-overlap-s14-adhd
 - fixed-overlap-s14-asd
 - interaction
 - residual-adhd-euclidean
