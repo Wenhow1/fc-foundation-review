@@ -22,3 +22,5 @@
 [模型权重和 SHA-256](model-weights.md)
 
 [组会后研究问题、ICML 原文与下一步对照](fc-direction-review.md)
+
+[Gemini 文献评审与留给 Claude 的复核题](gemini-review-for-claude.md)
