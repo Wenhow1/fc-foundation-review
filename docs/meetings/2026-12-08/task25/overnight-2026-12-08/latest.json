@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-09T10:43:43",
+    "observed": "2026-12-09T10:48:49",
     "utc_offset": "+08:00",
-    "gpu": "9, 1360, 32607, 42",
+    "gpu": "9, 1360, 32607, 41",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -9494,7 +9494,7 @@
       "inner_fold": 2,
       "method": "last-gps",
       "outer_fold": 5,
-      "rate": 0.001,
+      "rate": 0.0005,
       "state": "fitting"
     },
     "ft25-asd-first-lr": {
