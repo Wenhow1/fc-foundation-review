@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-09T11:04:08",
+    "observed": "2026-12-09T11:09:14",
     "utc_offset": "+08:00",
-    "gpu": "22, 1122, 32607, 44",
+    "gpu": "45, 1128, 32607, 46",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -9770,10 +9770,10 @@
     },
     "rand-ft25-ucla-progress": {
       "atlas": "Power264",
-      "inner_fold": 1,
+      "inner_fold": 2,
       "method": "encoder-tenth",
       "outer_fold": 1,
-      "rate": 0.0005,
+      "rate": 0.0001,
       "state": "fitting"
     },
     "rand-ft25-ucla-first-lr": {
