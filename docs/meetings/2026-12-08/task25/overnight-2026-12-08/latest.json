@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-09T11:29:37",
+    "observed": "2026-12-09T11:34:43",
     "utc_offset": "+08:00",
-    "gpu": "25, 1298, 32607, 46",
+    "gpu": "32, 1298, 32607, 44",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -9773,7 +9773,7 @@
       "inner_fold": 3,
       "method": "encoder-tenth",
       "outer_fold": 2,
-      "rate": 0.0002,
+      "rate": 5e-05,
       "state": "fitting"
     },
     "rand-ft25-ucla-first-lr": {
