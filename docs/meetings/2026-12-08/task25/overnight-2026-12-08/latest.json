@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-09T08:06:11",
+    "observed": "2026-12-09T08:08:16",
     "utc_offset": "+08:00",
-    "gpu": "9, 1358, 32607, 39",
+    "gpu": "9, 1358, 32607, 40",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -9491,10 +9491,10 @@
     },
     "ft25-asd-progress": {
       "atlas": "AAL116",
-      "inner_fold": 3,
+      "inner_fold": 2,
       "method": "last-gps",
       "outer_fold": 1,
-      "rate": 0.0005,
+      "rate": 0.0002,
       "state": "fitting"
     },
     "ft25-asd-first-lr": {
