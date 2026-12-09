@@ -44,10 +44,13 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 - fixed-overlap-s14-ucla
 - ft25-adhd-paired
 - ft25-asd-paired
+- ft25-initialization-adhd-encoder-tenth
+- ft25-initialization-adhd-last-gps
 - ft25-initialization-ucla-encoder-tenth
 - ft25-initialization-ucla-last-gps
 - ft25-ucla-paired
 - interaction
+- rand-ft25-adhd-paired
 - rand-ft25-ucla-paired
 - residual-adhd-euclidean
 - residual-adhd-tangent
@@ -68,4 +71,5 @@ AutoDL 原始状态按北京时间记录。Y1、BrainGFM 和后续 GPU 票据分
 - rand-ft25-ucla-warmup-cpu-smoke
 - rand-ft25-adhd-first-lr
 - rand-ft25-adhd-warmup-cpu-smoke
+- rand-ft25-asd-first-lr
 - rand-ft25-asd-warmup-cpu-smoke
