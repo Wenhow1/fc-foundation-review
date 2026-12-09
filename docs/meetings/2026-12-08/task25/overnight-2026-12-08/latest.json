@@ -1,8 +1,8 @@
 {
   "status": {
-    "observed": "2026-12-09T14:39:32",
+    "observed": "2026-12-09T14:44:39",
     "utc_offset": "+08:00",
-    "gpu": "42, 1296, 32607, 47",
+    "gpu": "22, 1296, 32607, 47",
     "Y1": {
       "epoch": 20,
       "updates": 4660,
@@ -10144,7 +10144,7 @@
       "inner_fold": 3,
       "method": "last-gps",
       "outer_fold": 4,
-      "rate": 0.001,
+      "rate": 0.0002,
       "state": "fitting"
     },
     "rand-ft25-adhd-first-lr": {
