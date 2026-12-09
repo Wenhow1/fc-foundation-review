@@ -1,0 +1,42 @@
+{
+  "completed": 0,
+  "expected": 3,
+  "results": {},
+  "paired_initialization": {},
+  "protocol": {
+    "lr_warmup_epochs": 1,
+    "linear_probe_epochs": 0,
+    "supersedes": "FT25-ucla run begun at 22:03 without LR warmup"
+  },
+  "tickets": {
+    "asd": "queued",
+    "adhd": "queued",
+    "ucla": "queued"
+  },
+  "progress": {
+    "rand-ft25-adhd-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
+    },
+    "rand-ft25-asd-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
+    },
+    "rand-ft25-ucla-warmup-cpu-smoke": {
+      "epochs": 2,
+      "methods": [
+        "encoder-tenth",
+        "last-gps"
+      ],
+      "outside_people": 0
+    }
+  }
+}
